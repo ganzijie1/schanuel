@@ -58,13 +58,20 @@ PREDECLARED HARDY/BERGMAN ANALYTIC OWNER:                CONSTRUCTED
 POST-HOC NONZERO ANALYTIC POINT NEEDED:                  FALSE
 COMMON ORBIT ADELIC DETERMINANT LINE:                    CONSTRUCTED
 DIRECT HARDY/A_fin COMPARISON COST o(nU):                IMPOSSIBLE
-CANONICAL GEOMETRIC ADELIC-DEGREE UPPER BOUND:           OPEN
+UNCONDITIONAL BARE-ORBIT DEGREE UPPER o(nU):             FALSE_TARGET
+RELATION-CONDITIONED EXPONENTIAL EXCESS DEGREE:          OPEN
+KHOVANSKII INVARIANT HASSE FORMAL LEAF:                  CONSTRUCTED
+COMPLETE KOSZUL JACOBIAN REPETITION (ell>1):             CANCELLED
+FINITE-WINDOW RELATIVE HASSE--KOSZUL HALO LIFT:          OPEN
 LOW-ORIGIN FINITE/ANALYTIC TRANSITION:                   EXPLICIT_BUT_POWER_COLLAPSE
 BLACK-BOX TURAN--NAZAROV/REMEZ INVERSE BUDGET:           SUPERCRITICAL
 EXACT HANKEL EXTERIOR WEIGHT/JORDAN PROFILE:             PROVED
 GENERIC DETERMINANT-SPECIFIC ODE ORDER:                  N^(3+o(1))
 LINEAR-PROFILE ROY SELECTION WITH M_ext=o(nU):           FALSE_BY_FARKAS
 EXCEPTIONAL NONLINEAR EXTERIOR ROY SELECTOR:             OPEN
+EXCEPTIONAL SELECTOR LOCUS DIMENSION <=M-q+2n-2:         PROVED
+NEAR-MINIMAL SELECTOR M=q+o(N^(17/10)):                 IMPOSSIBLE_CURRENT_ENTROPY
+REMAINING SELECTOR WINDOW q+N^(17/10)<=M=o(N^(39/20)):  NONEMPTY
 FINITE LABELLED T4 CHAIN-LIFT CRITERION:                 PROVED
 DECLARED ADJACENT-LABEL SMALL-PACKET T4 LIFT:            CONSTRUCTED
 GROWING CHANNEL-TO-T4 LABEL IDENTIFICATION:              OPEN
@@ -610,10 +617,33 @@ deg_hat=log(|det A_fin|/H)
 Exterior primal/dual Cauchy--Schwarz proves that every direct Hilbert or
 period comparison has at least this cost.  Consequently the former target
 of an `o(nU)` direct Hardy-to-`A_fin` transition is false.  A viable
-two-sided Arakelov route now needs a genuinely independent
-`CanonicalRoyOrbitDegreeBound`, supplied by a canonical algebraic or
-exponential-geometric family, giving `deg_hat=o(nU)`; ordinary determinant
-formalism only records (5.1).
+two-sided Arakelov route cannot ask for an unconditional
+`CanonicalRoyOrbitDegreeBound`: the Roy-small polynomial, exact order,
+derivative orbit, selected prime, literal `A_fin`, Hardy owner and the large
+degree (5.1) all exist without assuming a Schanuel counterexample.  A
+universal `deg_hat=o(nU)` theorem on that bare line would contradict these
+unconditional statements.  The first counterexample-dependent datum is the
+low-transcendence-degree relation ideal `q_x=I_Q(y,e^y)`, together with its
+Khovanskii certificate.  The corrected target is therefore a new
+`RelationConditionedExponentialExcessDegree`: it must construct a relation
+quotient or relative perfect complex from `(y,K,q_x,V_x,P)`, realize the
+literal Hardy and `A_fin` owners, and prove the opposite subcritical degree
+bound on that new object.  Ordinary determinant formalism only records
+(5.1), and irregular Hodge or Bost slope formalism does not manufacture the
+missing relation map.
+
+There is now an exact algebraic prefix for that corrected target.  On
+`G_a^ell x G_m^ell`, the commuting invariant derivations
+`D_j=partial_Xj+Y_j partial_Yj` turn a Khovanskii certificate into a truncated
+Hasse leaf.  After localizing at the nonzero exponential Jacobian
+`J=det(D_j F_i)`, its Hasse coordinates form a formal coordinate
+automorphism.  A naive truncation repeats `J` with exact exponent
+`binom(ell+T,ell+1)`, but the complete Koszul determinant cancels this
+repetition for `ell>1`.  This is a genuine new multiplicity-accounting tool,
+not yet the required arithmetic endpoint: finite truncation creates top
+halo homology.  What remains is a window-stable relative Hasse--Koszul lift
+carrying the selected derivative/`A_fin` packet and retaining the boundary
+owner exactly once.
 
 Two natural shortcuts are now ruled out.  Retaining the low origin jets gives
 an exact block-antitriangular transition, but its normalized exterior is
@@ -638,6 +668,25 @@ nonuniform, block and random supports therefore cannot close the gate.  The
 remaining possibility is an `ExceptionalExteriorRoySelector` forcing the
 actual Roy point onto a nonlinear cancellation locus with only a logarithmic
 little-oh margin; exact contact rules out a fixed power margin.
+
+The exceptional locus now has a sharp dimension ledger.  For
+`tau_n=det(f^(i+j))` and exact contact `q=n(nu-n+1)`, the
+highest-derivative recurrence makes every nondegenerate fixed-`tau_n` fibre
+at most `2n-2` dimensional.  Confluent Vandermonde coordinates show that
+order `q` independently consumes `q` dimensions in a fixed output profile
+of order `M`; hence
+
+```text
+dim X_(M,q) <= M-q+2n-2.
+```
+
+With the present Waldschmidt counting entropy, a selector must satisfy
+`M-q+2n >= N^(2u-1-o(1))`.  At the active parameters this rules out every
+near-minimal family `M=q+o(N^(17/10))`, including fixed Wronski fibres,
+bounded secants and an `O(n)` Toda fibre.  It does not close the route:
+`q+N^(17/10+o(1)) <= M=o(N^(39/20))` is a nonempty residual window.  The
+remaining theorem is a `RoyKrylovSparseTransversality` result in that window,
+or an explicit auxiliary construction that bypasses the entropy argument.
 
 The chain-lift question is also sharper.  For declared finite free complexes,
 all maps `J_1,J_2,J_3` are governed by one integer system `Lx=b(J_0)`;
@@ -679,8 +728,11 @@ specialize literally to `A_fin` in the declared bases.  The closest new
 tool target is an exponential/irregular-Hodge adelic determinant comparison
 whose complex realization is exactly the fixed Hardy exterior and whose
 finite realization is exactly the repeated-T2 owner.  Its substantive new
-content must be a canonical geometric degree upper bound, not a renamed
-comparison period.
+content must be a relation-ideal-dependent quotient map and degree drop, not
+a universal geometric upper bound or a renamed comparison period.  Moreover,
+a positive-weight treatment of the chosen complex branch over the generally
+positive-transcendence-degree counterexample field needs a separate height
+theorem; a single embedding has zero mass in the standard adelic measure.
 
 ## 6. Immediate decision tests
 
@@ -689,20 +741,22 @@ comparison period.
    bounded-stencil integral lift `J_0,J_1,J_2,J_3`?  Finite liftability is
    decidable and one left packet lifts, but labelwise translation fails over
    `Q` for every growing window and halo deletion is not window-natural.
-2. Can a canonical arithmetic/exponential-geometric family identify the
-   constructed common Hardy/`A_fin` adelic line and prove the independent
-   upper bound `deg_hat=o(rU)`?  The predeclared Hardy owner and common line
-   are constructed, while a direct subcritical comparison is now proved
-   impossible by exterior duality.
+2. Can the counterexample relation ideal and Khovanskii certificate construct
+   a new relative perfect complex or quotient map whose realizations contain
+   the literal Hardy/`A_fin` owners and whose degree is `o(rU)`?  The bare
+   orbit version of this upper bound is false; the invariant Hasse leaf and
+   complete Koszul cancellation are constructed, while the finite-window
+   halo lift, height bound and zero estimate remain open.
 3. Can the old `F_T` owner, the relative `F_L/F_T` charge, the orbit Smith
    index, the labelled chain lift and the actual Roy metric be booked once on
    that same exterior section?  The full `2r` repeated-line bottom consumer
    itself is proved.
-4. Can an `ExceptionalExteriorRoySelector` place the actual Roy point on a
-   nonlinear exterior-cancellation locus with `M_ext=o(nU)` while preserving
-   the labelled `A_fin` coordinate?  Every predeclared linear sparse or
-   nonuniform profile is ruled out by the Roy-capacity Farkas certificate;
-   only a logarithmic, not fixed-power, margin is compatible with contact.
+4. Can a `RoyKrylovSparseTransversality` theorem place the actual Roy point
+   in the remaining exceptional window
+   `q+N^(17/10+o(1))<=M=o(N^(39/20))` while preserving the labelled `A_fin`
+   coordinate?  Every predeclared linear profile and every near-minimal
+   exceptional family `M=q+o(N^(17/10))` is now ruled out by the capacity and
+   locus-dimension ledgers.
 5. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
@@ -766,6 +820,10 @@ admissible orbit packet ends the current literal exterior route.
 * `T4-ACTUAL-ROY-EXTERIOR-PROFILE-SELECTION-FARKAS-AUDIT.md`
 * `T4-PREDECLARED-ANALYTIC-METRIC-OWNER-AUDIT.md`
 * `T4-HARDY-FINITE-ADELIC-DETERMINANT-PERIOD-COMPARISON-AUDIT.md`
+* `T4-CANONICAL-ROY-ORBIT-DEGREE-BOUND-QUANTIFIER-IRREGULAR-HODGE-AUDIT.md`
+* `T4-CERTIFICATE-CONDITIONED-ADELIC-DEGREE-LOGICAL-PREFIX-AUDIT.md`
+* `T4-KHOVANSKII-INVARIANT-HASSE-LEAF-KOSZUL-AUDIT.md`
+* `T4-EXCEPTIONAL-EXTERIOR-ROY-SELECTOR-ALGEBRAIC-LOCUS-AUDIT.md`
 * `T4-MULTIAUXILIARY-TWOCHANNEL-REPEATED-LINE-REPLACEMENT-AUDIT.md`
 * `T4-COEFFICIENT-FIBRE-AFIN-LITERAL-CHAIN-LIFT-AUDIT.md`
 * `T4-GROWING-LABEL-TRANSLATION-EQUIVARIANCE-NOGO-AUDIT.md`
