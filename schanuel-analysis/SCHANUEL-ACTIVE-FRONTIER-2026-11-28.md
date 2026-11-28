@@ -23,7 +23,15 @@ SAME-PLANE RELATIVE SMITH DIVISOR FORMULA:              PROVED
 SAME-PLANE RELATIVE SMITH--SCHUR COVOLUME:              PROVED
 SELECTED KERNEL EXTERIOR-CONTRACTION SECTION:           PROVED
 SHORT INTEGRAL KERNEL BASIS NEEDED BY DET CONSUMER:     FALSE
+NORMALIZED MIXED-DETERMINANT/SCHUR IDENTITY:            PROVED
+CURRENT MARGINAL DATA FORCE SUBCRITICAL MIXED DET:      FALSE
+BLOCK-TRIANGULAR SCHUR METRIC COVARIANCE:               PROVED
+GLOBAL LABELLED ROY/WEIGHTED-T2 GRAM BRIDGE:            OPEN
 SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
+FILTERED CLEAN/BOUNDARY COMMON-LABEL LEMMA:             PROVED
+OVERCOMPLETE RETURN/NORMAL HERMITE PAIRS ON S_SHORT:    PROVED
+FULL-POOL HERMITE TO CLEAN INTERTWINER:                 FALSE_BY_RANK
+RANK-r FILTERED CLEAN/BOUNDARY SURVIVAL:                OPEN
 ACTUAL SAME-LABEL PAIRED ROY FRAME:                     OPEN
 ADJACENT IMAGE-LATTICE PLATEAU COMPILER:                PROVED
 ADJACENT DETERMINANT-LINE EXTENSION BYPASS:              PROVED
@@ -84,6 +92,28 @@ tested packets.  This positive statement stops at the ambient origin kernel:
 general `TruncatedLogTailSurjectivity` and, decisively, the same paired rank
 on the actual Roy-short span remain open.
 
+The paired-rank obstruction now has a positive overcomplete formulation.
+At `K` distinct return levels, take all `q=A+1` coefficient rows of the
+value and first normal derivative.  Confluent Hermite interpolation gives
+ambient rank `2qK`; restriction first to the origin kernel and then to the
+actual short span leaves rank at least `2qK-T-C`.  For `k=qK` labelled
+pairs, linear matroid parity has matching number at least `rho-k`, hence
+
+```text
+nu_pair>=qK-T-C.                                      (1.2a)
+```
+
+The active window `1/2<log_N K<3/5` makes the right side much larger than
+`r`.  Thus actual `S_short` unconditionally contains `r` complete
+return/normal Hermite pairs.  This is not yet (1.2): the product-formula
+consumer uses the specific truncated-log clean/boundary rows.  An injective
+intertwiner for the whole pool is impossible because its value half has rank
+`qK`, whereas all actual clean rows factor through only the next `A` jets.
+The viable interface is a rank-`r` projection/survival theorem.  At one
+depth `h=r`, a filtered common-label lemma reduces it to next-jet rank
+`(NJ_r)` on `S_short` and boundary-tail rank `(BT_r)` on
+`S_short intersect Lambda_(T+r)`; both actual restricted ranks remain open.
+
 For the different adjacent map `J_[T,T+q):F_T/F_(T+q)->Q^q`, rational
 splitting is now explicit.  Its integral image index is the determinantal
 divisor ratio `Delta_(T+q)/Delta_T`, so a unit integral right inverse is false
@@ -140,6 +170,24 @@ is the primitive boundary Pluecker norm times the clean exterior norm, or a
 sharper direct normalized mixed-determinant bound, together with the metric
 bridge.
 
+That normalized quantity now has one exact same-object formula.  With
+`H=X^t G_Roy X`, `A=R_I X`, `B=L_I X`, and `C_H` the conditional Schur
+matrix of `B` after projecting away the `H`-row space of `A`,
+
+```text
+|det[A;B]|/Delta_r(A)
+ =covol_H(ker_Z A) sqrt(det C_H).                    (1.3c)
+```
+
+This combines the primitive boundary norm and clean conditional angle; they
+must not be bounded as unrelated costs.  A sharp same-marginals model keeps
+the short frame, both separate row Grams, contents and ranks fixed while
+changing (1.3c) from `1` to `H_0^r`.  Therefore current marginal Roy heights,
+Cauchy--Binet/Hadamard, successive minima, or average Bost slopes cannot
+prove a subcritical bound.  The missing analytic theorem is a direct
+same-object conditional Schur/projected-slope estimate, or an equivalent
+signed mixed-determinant bound.
+
 The literal endpoint forces a second change.  Integral four-face elimination
 reduces it exactly to
 
@@ -160,6 +208,16 @@ divided out exactly: the finite shift `r v_p(g_x)` and the Archimedean factor
 transported Schur quotient after the integral unit pairs are removed.  What
 remains open is identification of the Roy/weighted-T2 norm with that same
 Schur-metrized line, retaining the selected row labels.
+
+There is nevertheless no determinant-line cost from a flag-preserving block
+shear.  If `G'=U^t G U` with `U=[[A,B],[0,D]]`, exact Schur covariance gives
+`S_(G')=D^t S_G D`; the arbitrarily large off-diagonal block `B` disappears.
+Moreover `sqrt(det(D^t S_G D))/Delta(D)=sqrt(det S_G)` for square integral
+`D`.  On the actual unlabelled two-node `B=5` plane this cancels the bottom
+index `24` against the pulled-back Gram factor `24^2` and the top shear has
+determinant one.  This deletes duplicate finite/metric charges, but does not
+construct the label-preserving growing Roy/T2 map or its global weighted
+Gram.
 
 For a DVR restriction `M`, let `K_j(M)` be the residual vectors that lift to
 contact order at least `j`.  Smith theory gives the exact certificate
@@ -314,6 +372,10 @@ been routed to the exact gates.
   levels change the row maps.  The exact missing same-label theorem is the
   matroid-parity condition `Omega_N(z)^r!=0` for
   `Omega_N=sum_i z_i(L_i wedge R_i)` on `S_short`.
+  Overcomplete Hermite value/normal pairs now beat the short-space defect:
+  `qK` labels give at least `qK-T-C` complete pairs.  A full-pool transport
+  to `(L_i,R_i)` is rank-impossible; what remains is the filtered
+  rank-`r` `(NJ_r)+(BT_r)` route on those actual rows.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -361,24 +423,30 @@ SUBJECTIVE CHANCE THIS CURRENT ROUTE CLOSES:   about 8--20 percent
 These are not statistical probabilities.  The literal contact obstruction
 removed one proposed closure mechanism; same-line Arakelov saturation
 recovered its fixed scalar part, and adaptive selected-prime rank removed a
-different gate.  The risk is now concentrated in same-label paired analytic
-ownership, the primitive boundary/mixed-determinant bound, and the Roy/T2
-Schur-metric bridge.  Individual short-kernel lifting is no longer a gate
-for the actual determinant consumer.
+different gate.  Overcomplete parity compression and exact Schur covariance
+remove the abstract pair-count and block-shear losses.  The risk is now
+concentrated in filtered rank-`r` Hermite-to-clean/boundary survival,
+the same-object conditional Schur/mixed-determinant bound, and the global
+Roy/weighted-T2 Gram comparison.  Individual short-kernel lifting is no
+longer a gate for the actual determinant consumer.
 
 ## 6. Immediate decision tests
 
 1. Is there a row-labelled `I`, `|I|=r`, for which `(R_I,L_I)` has rank
    `2r` on the actual Roy-short span, equivalently
-   `Omega_N(z)^r!=0` for the same-label parity form?
+   `Omega_N(z)^r!=0` for the same-label parity form?  Concretely, can the
+   proved overcomplete return/normal Hermite pool retain a common rank-`r`
+   set after the actual projections, equivalently can `(NJ_r)` and `(BT_r)`
+   be proved?
 2. Can the actual Roy/weighted-T2 norm be identified with the transported
    Schur metric on the literal saturated line, or can its determinant ratio
    be booked subcritically?
 3. Does the actual Roy lattice project to `source/ker(Phi_q)` with
    subcritical relative divisor
    `Delta_(2r)([R_I;L_I])/Delta_r(R_I)` uniformly in `N`, or can the exact
-   normalized mixed determinant be bounded directly on the exterior-
-   contraction section, with any ambient content charged adelically?
+   normalized mixed determinant be bounded directly through its exact
+   conditional Schur identity (1.3c), with any ambient content charged
+   adelically?
 4. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
@@ -407,6 +475,10 @@ Failure of the second question ends the current literal exterior route.
 * `T4-MULTISCALE-SHORT-SHELL-MIXED-FORNEY-DETERMINANT-AUDIT.md`
 * `T4-ROY-SELECTED-EXTERIOR-KERNEL-CONTRACTION-BYPASS-AUDIT.md`
 * `T4-ROY-SAME-LABEL-TWO-THETA-PAIRED-FRAME-AUDIT.md`
+* `T4-ACTUAL-SAME-LABEL-FILTERED-MATROID-INTERSECTION-AUDIT.md`
+* `T4-OVERCOMPLETE-HERMITE-PAIR-PARITY-COMPRESSION-AUDIT.md`
+* `T4-ROY-SELECTED-PRIMITIVE-BOUNDARY-SCHUR-ENERGY-AUDIT.md`
+* `T4-ROY-LITERAL-T2-DETERMINANT-METRIC-BLOCK-SHEAR-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
 * `AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md`

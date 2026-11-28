@@ -326,9 +326,12 @@ The updated catalogue yields four exact tasks, in order:
    bounding the distinguished discriminant-class theta minimum in (1.7).
 2. Prove the same-label matroid-parity condition
    `Omega_N(z)^r!=0`, `Omega_N=sum_i z_i(L_i wedge R_i)`, on the actual
-   Roy-short space.  Two scalar theta values reveal this paired channel only
-   if they use the same labels, source, columns, and local lattices; existing
-   complete-return levels do not.
+   Roy-short space.  Overcomplete value/normal Hermite pairs now give at
+   least `qK-T-C` complete labels on that actual space when
+   `qK>T+C`.  A full-pool intertwiner to the clean rows is impossible by
+   their rank-`A` cap; the missing step is rank-`r` survival under the actual
+   clean/boundary projections, for example the filtered `(NJ_r)+(BT_r)`
+   theorem.
 3. Build the metrized `LciContactDeterminantTriangle` and verify that the
    literal Roy/T2 comparison realizes equations (2.3)--(2.4) with `g=g_x`.
 4. On the resulting `2r` Roy-small frame, use primitive exterior contraction
@@ -351,6 +354,22 @@ Exterior contraction now supplies an exact integral determinant section and
 deletes the integral-lift covering-radius clause for this consumer.  The
 primitive boundary Pluecker/mixed determinant and Roy-to-literal metric
 transport remain independent clauses.
+
+The primitive boundary and conditional clean terms now combine exactly:
+
+```text
+|det[R_I X;L_I X]|/Delta_r(R_I X)
+ =covol_H(ker_Z(R_I X)) sqrt(det C_H).
+```
+
+A sharp same-marginals countermodel shows that present separate height,
+content, rank and Gram data do not bound this quantity.  Average Bost slopes
+and Hadamard estimates therefore cannot replace an actual projected-slope or
+signed mixed-determinant theorem.  Conversely, flag-preserving block shears
+have zero Schur determinant cost, and a square Smith index cancels exactly
+against its pulled-back Gram determinant.  The actual unlabelled `B=5`
+comparison realizes this once-payment for index `24`; the global labelled
+Roy/weighted-T2 map and Gram remain open.
 
 Arakelov geometry closes the bookkeeping of the fixed scalar factor.  It
 does not yet close the metric bridge or the residual contact theorem.
@@ -471,6 +490,19 @@ complete-return levels do not meet that same-channel condition.  See
 `T4-HALF-RATE-HERMITE-CORE-DEPTH-ONE-PRIMORIAL-AUDIT.md`,
 `T4-ROY-SELECTED-EXTERIOR-KERNEL-CONTRACTION-BYPASS-AUDIT.md`, and
 `T4-ROY-SAME-LABEL-TWO-THETA-PAIRED-FRAME-AUDIT.md`.
+
+The next refinement separates abstract parity from typed transport.
+Confluent Hermite interpolation plus parity compression proves
+`qK-T-C` complete return/normal pairs on the actual short span in the active
+multilevel window.  A filtered matroid-intersection lemma separately reduces
+the literal clean/boundary parity gate to `(NJ_r)` and `(BT_r)`.  On any
+resulting frame, the normalized mixed determinant has the exact conditional
+Schur formula above, while block Schur covariance deletes all
+flag-preserving shear cost and duplicate square-index Gram charges.  See
+`T4-OVERCOMPLETE-HERMITE-PAIR-PARITY-COMPRESSION-AUDIT.md`,
+`T4-ACTUAL-SAME-LABEL-FILTERED-MATROID-INTERSECTION-AUDIT.md`,
+`T4-ROY-SELECTED-PRIMITIVE-BOUNDARY-SCHUR-ENERGY-AUDIT.md`, and
+`T4-ROY-LITERAL-T2-DETERMINANT-METRIC-BLOCK-SHEAR-AUDIT.md`.
 
 ## 7. Reproduction
 

@@ -14,6 +14,8 @@ before localization.
 | selected derivative factors `p^(T-h)` | adaptive row-labelled evaluation minor | proved and retained |
 | multinode same-level clean Vandermonde | literal origin-kernel next-jet flag | locally unit; Roy restriction open |
 | fixed conormal content `g_x^r` | literal T4 saturated determinant line | cancels exactly adelically |
+| flag-preserving block shear | transported Schur quotient | zero determinant-line cost |
+| square quotient Smith index versus pulled-back Gram | one normalized determinant section | cancels exactly; charge once |
 | residual Smith/Fitting depth of `Phi_q X_N` | projection of the actual Roy lattice to `source/ker Phi_q` | open |
 | Archimedean comparison determinant | Roy/T2 norm versus transported literal Schur metric | open |
 
@@ -38,6 +40,26 @@ After integral unit elimination the metric on the residual line is the
 Schur quotient of the transported literal Gram.  Replacing it by a visible
 coordinate block or a newly declared identity metric changes the object and
 introduces an unbooked determinant.
+
+For a flag-preserving based change `U=[[A,B],[0,D]]`, this quotient obeys
+
+```text
+S_(U^t G U)=D^t S_G D.
+```
+
+Thus the off-diagonal shear `B` contributes no quotient determinant loss.
+For square integral `D`,
+
+```text
+sqrt(det(D^t S_G D))/Delta(D)=sqrt(det S_G),
+```
+
+so its finite Smith index and pulled-back Gram determinant are one charge.
+In the actual unlabelled two-node `B=5` square this removes a duplicate
+`log 24`: the bottom determinant is `24`, its Gram factor is `24^2`, and
+the top shear determinant is one.  The statement becomes a global Roy/T2
+bridge only after the labels, growing based map and weighted Gram are
+emitted on that same object.
 
 ## 2. The two terms that remain open
 
@@ -66,6 +88,21 @@ RoyKernelTransversality:
 
 A bounded Bockstein contracting homotopy is equivalent to this bound and
 does not bypass it.
+
+For a selected paired frame this local and real obstruction has an exact
+combined expression.  If `A=R_I X`, `B=L_I X` and
+`H=X^t G_Roy X`, then
+
+```text
+|det[A;B]|/Delta_r(A)
+ =covol_H(ker_Z A) sqrt(det C_H),
+```
+
+with `C_H` the conditional Schur Gram of `B` after removing `A`.  Existing
+separate height and marginal-Gram estimates do not bound this product:
+the same marginals admit normalized determinants `1` and `H_0^r`.  The open
+inequality is therefore a same-object projected-slope/conditional-angle
+bound, not another independent estimate for the two factors.
 
 ## 3. Optimized arithmetic-geometric routing
 
