@@ -17,7 +17,9 @@ FIXED PRESCRIBED-ROW GATE ON THIS ROUTE:                DELETED
 UNNORMALIZED LITERAL SHARED-CONTACT BOUND:              FALSE
 LITERAL FIXED-SCALAR SATURATION COMPARISON:             PROVED
 ROY/T2 SCHUR-METRIC COMPARISON:                         OPEN
-LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
+OLD-T4 LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:       OPEN
+HIGH-PRECISION COEFFICIENT-FIBRE OWNERSHIP:             PROVED
+HIGH-PRECISION ROW TRANSPORT TO LITERAL T4/T2:          OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
 SAME-PLANE RELATIVE SMITH DIVISOR FORMULA:              PROVED
 SAME-PLANE RELATIVE SMITH--SCHUR COVOLUME:              PROVED
@@ -31,8 +33,9 @@ SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
 FILTERED CLEAN/BOUNDARY COMMON-LABEL LEMMA:             PROVED
 OVERCOMPLETE RETURN/NORMAL HERMITE PAIRS ON S_SHORT:    PROVED
 FULL-POOL HERMITE TO CLEAN INTERTWINER:                 FALSE_BY_RANK
-RANK-r FILTERED CLEAN/BOUNDARY SURVIVAL:                OPEN
-ACTUAL SAME-LABEL PAIRED ROY FRAME:                     OPEN
+OLD L=T FILTERED CLEAN/BOUNDARY SURVIVAL:               FALSE_IN_GENERAL
+HIGH-PRECISION DERIVATIVE-ORBIT PAIRED RANK:            PROVED
+LITERAL-T4 SAME-LABEL PAIRED ROY FRAME:                 OPEN
 ADJACENT IMAGE-LATTICE PLATEAU COMPILER:                PROVED
 ADJACENT DETERMINANT-LINE EXTENSION BYPASS:              PROVED
 CURRENT CHAIN RETAINS COMPLETE DEEP-KERNEL DETERMINANT: FALSE
@@ -120,6 +123,21 @@ pool of at least `B` distinct prime labels proves that boundary rank is
 exactly `dim E_r(S_short intersect Lambda_(T+r))`; hence prime selection and
 matroid intersection add no further loss, but this restricted-tail dimension
 bound remains open.
+
+There is now a stronger redesigned packet.  Select an original Roy-small
+generator `P` of exact order `nu`, put `T=nu-2r+1`, and take the consecutive
+orbit `P,DP,...,D^(2r-1)P`.  The clean next-jet half is reverse triangular.
+If the logarithmic truncation precision is raised from `T` to `L=nu+1`, the
+deep half has distinct boundary-tail orders `r-1,...,0`; evaluation on
+`B+2r` distinct nodes therefore gives same-label paired rank `2r`.  This
+closes rank and selection inside the enlarged same-node coefficient fibre.
+It does not close the old literal T4 row problem: the precision-`L` row is
+generically outside both the old one-dimensional conormal line and the span
+of all old derivative-conormal rows at that node, and its boundary target is
+larger by `2r` cells.  A new based transport must preserve labels, prime
+factors, primitive exterior content and Gram.  Until that transport and its
+height ledger are proved, (1.2) remains open for the emitted old T4 maps even
+though its redesigned high-precision analogue is proved.
 
 For the different adjacent map `J_[T,T+q):F_T/F_(T+q)->Q^q`, rational
 splitting is now explicit.  Its integral image index is the determinantal
@@ -405,20 +423,24 @@ been routed to the exact gates.
   lifts; it still does not prove the actual paired frame, bound its mixed
   determinant, or identify the Roy metric with the literal T4/T2 metric.
 * Two scalar theta values recover paired rank exactly only on the same
-  labels and source: `rank[Q_theta0;Q_theta1]=rank[L;R]`.  The existing
-  adaptive Gamma theorem supplies only `theta=1`, while complete-return
-  levels change the row maps.  The exact missing same-label theorem is the
-  matroid-parity condition `Omega_N(z)^r!=0` for
-  `Omega_N=sum_i z_i(L_i wedge R_i)` on `S_short`.
-  Overcomplete Hermite value/normal pairs now beat the short-space defect:
-  `qK` labels give at least `qK-T-C` complete pairs.  A full-pool transport
-  to `(L_i,R_i)` is rank-impossible.  The former filtered
-  rank-`r` `(NJ_r)+(BT_r)` route is also impossible at the conservative
-  origin cutoff because its clean block is zero.  A repaired version must
-  re-anchor at the actual common-order edge, prove an `r`-step flag drop, and
-  then prove `dim E_r(S_short intersect Lambda_(T+r))>=r`.  Once the latter
-  holds, a pool of at least `B` distinct primes gives exact same-label
-  selection with no additional matroid loss.
+  labels and source: `rank[Q_theta0;Q_theta1]=rank[L;R]`.  The conservative
+  fixed-cutoff `(NJ_r)` target is false because its clean block is zero, and
+  the old truncated-log precision `L=T` can also collapse the boundary
+  derivative orbit.  The repaired moving construction is now algebraic:
+  choose an actual short generator `P` of exact order `nu`, put
+  `T=nu-2r+1`, and use `P,DP,...,D^(2r-1)P`.  The last `r` derivatives give
+  a reverse-triangular clean next-jet block, while raising truncated-log
+  precision to `L>=nu+1` makes the first `r` derivatives have distinct tail
+  orders `r-1,...,0`.  Evaluation at at least `B+2r` distinct nodes then
+  gives a same-label rank-`2r` frame.  The seed can be an original
+  affine-box generator with `T_cons<=nu<=C_short`; differentiation costs only
+  `o(N)` in coefficient height and `o(U)` in Cauchy smallness.  Thus the
+  adaptive rank and matroid-selection gates are closed for this redesigned
+  packet.  What remains is a based `HighPrecisionThetaT4Transport` into the
+  literal T4/T2 determinant line and a subcritical primitive/adelic ledger
+  for the common `(L-1)!`, node factors, leading jet content and conditional
+  Gram.  Charging the factorial independently on all `r` rows is critical
+  or supercritical and is not an admissible closure.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -454,7 +476,9 @@ been routed to the exact gates.
 ## 5. Research assessment
 
 The exact models and diagnostic toolchain are mature enough to reject false
-closures quickly, but the proof chain still lacks a genuinely new theorem.
+closures quickly.  The derivative-orbit/high-precision theta theorem is a
+genuinely new rank mechanism, but the proof chain still lacks its integral
+height and same-determinant-line theorem.
 A reasonable internal planning assessment remains
 
 ```text
@@ -465,33 +489,33 @@ SUBJECTIVE CHANCE THIS CURRENT ROUTE CLOSES:   about 8--20 percent
 
 These are not statistical probabilities.  The literal contact obstruction
 removed one proposed closure mechanism; same-line Arakelov saturation
-recovered its fixed scalar part, and adaptive selected-prime rank removed a
-different gate.  Overcomplete parity compression and exact Schur covariance
-remove the abstract pair-count and block-shear losses.  The risk is now
-concentrated in constructing an adaptive boundary with rank-`r` flag drop
-and restricted truncated-tail survival,
-the same-object conditional Schur/mixed-determinant bound, and the global
-Roy/weighted-T2 Gram comparison.  Individual short-kernel lifting is no
-longer a gate for the actual determinant consumer.
+recovered its fixed scalar part.  The moving exact-order derivative orbit
+and high-precision truncated logarithm now remove the adaptive boundary-rank
+and same-label pair-selection gates for a redesigned packet.  Exterior
+contraction also shows that an integral graph chart exists without
+denominators and without constructing a tall complement; its irreducible
+cost is the intrinsic relative determinant, which on the consecutive orbit
+reduces to leading-jet content.  The risk is therefore concentrated in the
+high-precision T4/T2 transport, primitive cancellation of common factorial,
+node and leading-content factors, the same-object conditional Schur bound,
+and the global Roy/weighted-T2 Gram comparison.  Individual short-kernel
+lifting and abstract paired rank are no longer gates for this packet.
 
 ## 6. Immediate decision tests
 
-1. Is there a row-labelled `I`, `|I|=r`, for which `(R_I,L_I)` has rank
-   `2r` on the actual Roy-short span, equivalently
-   `Omega_N(z)^r!=0` for the same-label parity form?  Concretely, can the
-   proved overcomplete return/normal Hermite pool retain a common rank-`r`
-   set after the actual projections?  The conservative `(NJ_r)` formulation
-   is now excluded; the replacement is an intrinsic/adaptive `r`-step flag
-   drop followed by `dim E_r(S_short intersect Lambda_(T+r))>=r`.
+1. Can `HighPrecisionThetaT4Transport` carry the selected `L=nu+1`
+   derivative-orbit rows, their same labels, primitive clearing and Gram to
+   the literal T4/T2 determinant line?  The redesigned packet already has
+   rank `2r`; a transport that changes the source, labels, lattice or metric
+   does not consume that theorem.
 2. Can the actual Roy/weighted-T2 norm be identified with the transported
    Schur metric on the literal saturated line, or can its determinant ratio
    be booked subcritically?
-3. Does the actual Roy lattice project to `source/ker(Phi_q)` with
-   subcritical relative divisor
-   `Delta_(2r)([R_I;L_I])/Delta_r(R_I)` uniformly in `N`, or can the exact
-   normalized mixed determinant be bounded directly through its exact
-   conditional Schur identity (1.3c), with any ambient content charged
-   adelically?
+3. After primitive same-line cancellation, is the combined cost of the
+   common `(L-1)!`, evaluation nodes and leading derivative content `c`
+   subcritical?  Equivalently, can the actual normalized mixed determinant
+   be bounded through its conditional Schur identity while charging each
+   finite-place factor exactly once rather than once per selected row?
 4. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
@@ -528,6 +552,11 @@ Failure of the second question ends the current literal exterior route.
 * `T4-ROY-SELECTED-PRIMITIVE-BOUNDARY-SCHUR-ENERGY-AUDIT.md`
 * `T4-ROY-LITERAL-CONDITIONAL-SCHUR-STRUCTURE-AUDIT.md`
 * `T4-ROY-LITERAL-T2-DETERMINANT-METRIC-BLOCK-SHEAR-AUDIT.md`
+* `T4-ADAPTIVE-EXACT-ORDER-CYCLIC-NEXT-JET-FRAME-AUDIT.md`
+* `T4-MULTIDEPTH-TRUNCATED-LOG-TAIL-BUNDLE-Rainbow-AUDIT.md`
+* `T4-DERIVATIVE-ORBIT-HIGH-PRECISION-THETA-PAIRING-AUDIT.md`
+* `T4-HIGH-PRECISION-CONORMAL-LEGALITY-AND-CLEARING-AUDIT.md`
+* `T4-ROY-CONTROLLED-INTEGRAL-GRAPH-NORMAL-FORM-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
 * `AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md`
