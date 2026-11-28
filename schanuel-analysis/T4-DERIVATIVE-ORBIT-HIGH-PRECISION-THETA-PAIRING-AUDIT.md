@@ -270,22 +270,48 @@ DerivativeOrbitHighPrecisionHeight:
   determinant after this cancellation.
 ```
 
-The sharper exact-order audit also rules out the narrower target
+The sharper exact-order audit rules out the narrower target
 `nu=T_cons+O(r polylog N)`: Cauchy integrality forces every raw generator to
 vanish through the Lambert-W boundary
 `K_C=U/W(U/(eR))+O(1)`, whose gap above `T_cons` is much larger than `r`.
-The still viable statement is `nu=O(U/log U)`, or more precisely a jet-escape
-theorem in a window of width `O(r polylog N)` after `K_C`.
+An exact-jet colour refinement gives a stronger negative result.  The current
+existence-only affine-box module does not force either escape within
+`O(r polylog N)` after `K_C` or a universal `nu=O(U/log U)`: one may refine
+the colour classes by all those exact jet values while retaining a huge Roy
+fibre.  A positive route now needs an `AntiConcentratedRoySelection` theorem,
+not a consequence of the unspecified-largest-fibre argument.
+
+### 6.3 Single-prime confluent replacement
+
+The distinct-node implementation is also unnecessary.  For the high tails
+`E_h`, `0<=h<r`, form the Hasse Wronskian
+
+```text
+W_E(X)=det(partial^[k] E_h(X))_(0<=k,h<r).
+```
+
+Their distinct initial orders make `W_E(0)` nonzero.  After clearing the
+common denominators, choose one prime `p>L` avoiding this integer and the
+clean basis determinant.  Then `W_E(p)` is a `p`-unit and the labels
+`(p,0),...,(p,r-1)` give the same-label paired rank `2r`.  On the complete
+shared halo `Poly_<2r`, the Hasse-jet translation matrix at `p` is upper
+triangular with determinant one and inverse the translation at `-p`.
+
+Thus no multinode fold is required.  The remaining transport is the literal
+single-prime based map and its weighted-T2 projected Gram, including the
+actual old/halo cross pairing; rank, Smith and marginal Gram data do not
+determine that pairing.
 
 ## 7. Consequence
 
 Multilevel theta lifting is not merely an analogy here.  The derivative
-orbit plus higher logarithmic precision gives an exact same-label paired
-rank theorem.  It removes the need to prove generic orientation of the
-affine-box span against the conservative next-jet flag.  The active route
-should now prioritize the high-precision T4 transport and its critical
-adelic height ledger, rather than continue trying to prove the false
-`NJ_r(T_cons)` statement.
+orbit plus higher logarithmic precision and one-prime Hasse confluence give
+an exact same-label paired-rank theorem with unimodular algebraic halo
+return.  They remove both generic-orientation work at the conservative
+next-jet flag and the multinode fold.  The active route should now prioritize
+the literal single-prime T4 transport, its actual weighted-T2 cross Gram, and
+the critical adelic height ledger, rather than continue trying to prove the
+false `NJ_r(T_cons)` or universal jet-escape statements.
 
 ## 8. Reproduction
 
@@ -293,10 +319,11 @@ Run
 
 ```powershell
 python computations/check_t4_derivative_orbit_high_precision_theta_pairing.py
+python computations/check_t4_single_prime_confluent_high_precision_pairing.py
 ```
 
-The checker uses exact rational arithmetic.  It verifies the clean
+The checkers use exact rational arithmetic.  They verify the clean
 anti-triangular rank, the exact deeper orbit, failure of the old-precision
 tail rank, restoration of the distinct tail orders at `L=nu+1`, the degree
-bound, injective node evaluation, and same-label paired rank in several
-literal packets.
+bound, Hasse-Wronskian nonvanishing, p-unit prime selection, unimodular Hasse
+translation, and same-label paired rank in several literal packets.

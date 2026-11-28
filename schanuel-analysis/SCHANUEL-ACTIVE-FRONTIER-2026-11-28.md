@@ -20,14 +20,20 @@ ROY/T2 SCHUR-METRIC COMPARISON:                         OPEN
 OLD-T4 LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:       OPEN
 HIGH-PRECISION COEFFICIENT-FIBRE OWNERSHIP:             PROVED
 HIGH-PRECISION ROW TRANSPORT TO LITERAL T4/T2:          OPEN
-RELATIVE 2r-HALO INTEGRAL TRANSPORT IDENTITY:            PROVED
+RELATIVE 2r-HALO INTEGRAL TRANSPORT IDENTITY:           PROVED
 INCREMENTAL HALO CLEARING O(r^2 log T):                  PROVED
-OLD F_T^r DETERMINANT-LINE OWNER:                        OPEN
+ABSTRACT OLD F_T^r DETERMINANT-LINE OWNER:              PROVED
+AUTOMATIC OWNER ATTACHMENT TO SELECTED PLANE:           FALSE
 RELATIVE HALO CONE ACYCLIC:                              FALSE
-NODE-FOLD/HALO-RETURN AUGMENTATION:                       OPEN
-ONCE-PAID FACTORIAL FROM EXTERIOR CONTENT:                FALSE
+SCALAR HALO-RETURN AUGMENTATION:                         FALSE
+MULTINODE CECH FOLD MODEL:                              PROVED_BUT_AVOIDABLE
+SINGLE-PRIME CONFLUENT PAIRED RANK 2r:                   PROVED
+SHARED 2r HASSE-HALO RETURN:                             UNIMODULAR
+MULTINODE FOLD REQUIRED:                                 FALSE
+ONCE-PAID FACTORIAL FROM EXTERIOR CONTENT:               FALSE
 EXACT ORDER T_cons+O(r polylog N):                       FALSE
-EXACT ORDER O(U/log U):                                  OPEN
+UNIVERSAL EXACT ORDER O(U/log U) FROM CURRENT MODULE:    FALSE
+ANTI-CONCENTRATED ROY SELECTION:                         OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
 SAME-PLANE RELATIVE SMITH DIVISOR FORMULA:              PROVED
 SAME-PLANE RELATIVE SMITH--SCHUR COVOLUME:              PROVED
@@ -37,6 +43,8 @@ NORMALIZED MIXED-DETERMINANT/SCHUR IDENTITY:            PROVED
 CURRENT MARGINAL DATA FORCE SUBCRITICAL MIXED DET:      FALSE
 BLOCK-TRIANGULAR SCHUR METRIC COVARIANCE:               PROVED
 GLOBAL LABELLED ROY/WEIGHTED-T2 GRAM BRIDGE:            OPEN
+WEIGHTED-T2 CROSS PAIRING FROM MARGINAL DATA:           FALSE
+SINGLE-PRIME WEIGHTED HALO BRIDGE:                       OPEN
 SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
 FILTERED CLEAN/BOUNDARY COMMON-LABEL LEMMA:             PROVED
 OVERCOMPLETE RETURN/NORMAL HERMITE PAIRS ON S_SHORT:    PROVED
@@ -527,28 +535,33 @@ and same-label pair-selection gates for a redesigned packet.  Exterior
 contraction also shows that an integral graph chart exists without
 denominators and without constructing a tall complement; its irreducible
 cost is the intrinsic relative determinant, which on the consecutive orbit
-reduces to leading-jet content.  The risk is therefore concentrated in the
-old `F_T^r` determinant-line owner, halo return, node fold, node and
-leading-content factors, the same-object conditional Schur bound, and the
-global Roy/weighted-T2 Gram comparison.  Exterior-content cancellation of
-the factorial and a narrow exact-order collar are now ruled out.  Individual
-short-kernel lifting and abstract paired rank are no longer gates for this
-packet.
+reduces to leading-jet content.  The risk is therefore concentrated in
+attaching the old `F_T^r` owner to the actual selected plane, the same-object
+conditional Schur bound, the actual weighted-T2 cross pairing, and the global
+Roy/weighted-T2 Gram comparison.  The single-prime confluent design removes
+the multinode fold: the Hasse jet translation on `Poly_<2r` is unimodular,
+and the high-tail Hasse Wronskian is a unit at a selectable prime `p>L`.
+Exterior-content cancellation of the factorial, a narrow exact-order collar,
+and a universal `O(U/log U)` escape from the present existence-only Roy
+module are ruled out.  Individual short-kernel lifting and abstract paired
+rank are no longer gates for this packet.
 
 ## 6. Immediate decision tests
 
-1. Can the old `F_T^r` lattice be owned on the same primitive determinant
-   line, so the proved relative halo identity charges only
-   `r log(F_L/F_T)=O(r^2 log T)`?
-2. Can a based halo-return augmentation kill the free `2r` boundary cokernel,
-   commute with the node fold, preserve selected prime powers, and expose the
-   actual enlarged Schur metric?
-3. Can the actual Roy/weighted-T2 norm be identified with the transported
-   Schur metric on the literal saturated line, or can its determinant ratio
-   be booked subcritically?
-4. Is there a jet-escape theorem after the exact Cauchy boundary
-   `K_C=U/W(U/(eR))+O(1)`, proving `nu=O(U/log U)` or escape within
-   `O(r polylog N)` of `K_C`?
+1. Can the literal old-T4 and high-precision maps be based on the same
+   single-prime Hasse labels `(p,0),...,(p,r-1)`, so that the abstract
+   `F_T^r` owner actually attaches to the selected plane?
+2. For those based maps, can the actual weighted-T2 cross block
+   `S_0^t G_T2 S_H` and projected halo map be computed and bounded, together
+   with the quotient divisor?  Marginal Grams, Smith data and the halo Schur
+   complement alone do not determine this comparison.
+3. Can the resulting actual Roy/weighted-T2 norm be identified with the
+   transported Schur metric on the literal saturated line, or can its
+   determinant ratio be booked subcritically?
+4. Can an `AntiConcentratedRoySelection` theorem select a short affine fibre
+   that is not contained in long exact-jet colour classes?  No universal
+   `O(U/log U)` escape follows from the current unspecified-largest-fibre
+   hypotheses.
 5. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
@@ -593,10 +606,18 @@ current literal exterior route.
 * `T4-HIGH-PRECISION-THETA-T4-TRANSPORT-MAPPING-CONE-AUDIT.md`
 * `T4-HIGH-PRECISION-EXTERIOR-DENOMINATOR-CONTENT-AUDIT.md`
 * `T4-EXACT-ORDER-CRITICAL-COLLAR-SELECTION-AUDIT.md`
+* `T4-OLD-FACTORIAL-OWNER-SELECTED-PLANE-ATTACHMENT-AUDIT.md`
+* `T4-HALO-RETURN-NODE-FOLD-AUGMENTATION-AUDIT.md`
+* `T4-SINGLE-PRIME-CONFLUENT-HIGH-PRECISION-PAIRING-AUDIT.md`
+* `T4-HIGH-PRECISION-HALO-WEIGHTED-T2-GRAM-PULLBACK-AUDIT.md`
+* `T4-LAMBERT-EDGE-EXACT-JET-COLOR-REFINEMENT-NOGO-AUDIT.md`
 * `T4-ROY-CONTROLLED-INTEGRAL-GRAPH-NORMAL-FORM-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
 * `AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md`
+* `AAG-FEISHU-REV24-CURRENT-DIFFERENTIAL-HALO-ROUTING-AUDIT-2026-11-28.md`
+* `AAG-FEISHU-REV24-SINGLEPRIME-WEIGHTED-HALO-PADIC-GRAM-AUDIT.md`
+* `T4-REV24-ARAK-HEIGHT-SLOPE-CHABAUTY-SINGLEPRIME-AUDIT.md`
 * `AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`
 * `T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`
 * `T4-ORIGIN-JET-GRADED-CONTENT-PLATEAU-THEOREM.md`

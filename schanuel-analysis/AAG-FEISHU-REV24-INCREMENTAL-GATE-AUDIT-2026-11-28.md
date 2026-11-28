@@ -255,3 +255,42 @@ DERIVED / SIX-FUNCTOR FORMALISM:
 NONE OF THE ABOVE:
   supplies these constructions merely from the catalogue.
 ```
+
+## 9. Recheck after the single-prime confluent redesign
+
+The Feishu source remains revision `24`.  Re-reading its complete current
+text does not reveal a new theorem beyond the catalogue already audited, but
+the proof design has changed enough to reroute its useful interfaces.
+
+The high-precision packet no longer needs `r` distinct nodes.  Its Hasse
+Wronskian has nonzero constant term; after clearing denominators one may
+choose one prime `p>L` at which that constant is a unit.  The labels
+`(p,0),...,(p,r-1)` then give the required paired rank `2r`.  On the shared
+halo `Poly_<2r`, translation to Hasse jets at `p` is upper triangular with
+unit diagonal and inverse given by translation by `-p`.  Consequently the
+multinode Cech fold and its gcd collapse are avoidable on this redesigned
+packet.
+
+This gives the revision-24 tools a narrower assignment:
+
+```text
+BKF / NYGAARD / INTEGRAL p-ADIC HODGE:
+  possible finite-place owner for the one-prime Hasse filtration, but only
+  after a literal comparison with the selected T4 lattice is constructed;
+ARAKELOV / HERMITIAN VECTOR BUNDLES:
+  possible owner of the full determinant line and its real metric, but an
+  average slope cannot replace the missing projected cross pairing;
+DERIVED / CONDENSED FORMALISM:
+  useful for preserving the exact cone and completion, but unnecessary as a
+  substitute for the now-unimodular algebraic halo return;
+GALOIS PATCHING / SHTUKA / LANGLANDS / CHABAUTY:
+  unavailable until an actual representation, moduli problem, or Selmer
+  localization realizing the literal Hasse packet has been constructed.
+```
+
+The exact remaining arithmetic-geometric target is therefore
+`SinglePrimeWeightedHaloBridge`: emit the based old and halo maps on the same
+Hasse labels, compute the actual cross block `S_0^t G_T2 S_H`, project the
+halo against the old image, and book its quotient divisor and real Schur
+determinant on one saturated line.  No item in revision 24 supplies that
+cross block from marginal Gram, Smith, or rank data alone.
