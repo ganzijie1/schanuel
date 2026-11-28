@@ -4,22 +4,19 @@ Date: 2026-11-28
 
 ## 0. Status
 
-Schanuel's conjecture is not proved.  The current program has a reproducible
-Roy-smallness source, several exact integral and metric reductions, and a
-numerically viable exterior-power ledger.  It still lacks a theorem that
-returns the same primitive exterior section through the literal relation
-endpoint with subcritical contact height.
-
-The present status should therefore be read as
+Schanuel's conjecture is not proved.  The program has a reproducible source
+of many Roy-small polynomials, exact integral endpoint models, and a viable
+rank-`r` Archimedean determinant gain.  The present obstruction is to return
+that gain on one primitive saturated T4/T2 determinant line.
 
 ```text
 SOURCE OF MANY INDEPENDENT ROY-SMALL POLYNOMIALS:       PROVED
 RANK-r ARCHIMEDEAN DETERMINANT GAIN:                    PROVED
-LARGE MULTIPLIER CUTOFF IMPLIES SHORT RETURN:           FALSE
-SATURATION PLUS ORDINARY SIEGEL IMPLIES SHORT RETURN:   FALSE
-EXTERIOR POWER AUTOMATICALLY AMORTIZES CONTACT:         FALSE
-SHARED-CONTACT EXTERIOR LEDGER:                         NUMERICALLY VIABLE
-JOINT ALTERNATING CONTACT RETURN:                       OPEN
+ADAPTIVE SELECTED-PRIME ROW RANK:                       PROVED
+FIXED PRESCRIBED-ROW GATE ON THIS ROUTE:                DELETED
+UNNORMALIZED LITERAL SHARED-CONTACT BOUND:              FALSE
+PRIMITIVE SATURATED CONTACT COMPARISON:                 OPEN
+LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
 SAME-OBJECT ADELIC CLOSURE:                             OPEN
 SCHANUEL PROVED:                                        FALSE
 ```
@@ -32,134 +29,136 @@ For independent Roy-small auxiliary polynomials
 P_1,...,P_r,                  r=N^(3/5+o(1)),
 ```
 
-the complete raw evaluation map has a nonzero adaptive minor satisfying
+the complete observation map has an adaptive minor satisfying
 
 ```text
 -log |det E_I(P_1,...,P_r)|
  >=r N^(27/20+o(1))-O(r log r).                       (1.1)
 ```
 
-The leading analytic exponent is therefore `39/20`.  To use (1.1), one must
-construct one primitive determinant section on the literal relation/Hasse/
-four-face endpoint and prove a shared-plus-linear upper bound
+The gain exponent is `39/20`.  The selected-level derivative--conormal stack
+has rank much larger than `r` on the Roy-short span.  One may therefore
+choose an adaptive row-labelled set `I` and retain the exact factors
+`p^(T-h)` on that same set at every place.  This removes the old need to
+prove rank for a row set prescribed before the short vectors are known.
+
+It does not prove analytic ownership.  For the same small set `I`, let `R_I`
+be the truncation-boundary part and `L_I` the clean tail/readout part.  The
+target relative-rank statement is
 
 ```text
-log Cost_N
- <=N^(38/25+o(1))+r N^(c+o(1)),       c<27/20.        (1.2)
+rank((R_I,L_I)|S_short)=2r.                            (1.2)
 ```
 
-All terms must belong to that same section: prescribed-row survival, finite
-Smith content, curve normal form, contact divisor, T4 return, T2 metric, and
-the distinguished Roy pairing.  Primitive content may be charged only once.
+It would yield an `r`-plane in `ker R_I` on which `L_I` has rank `r`, making
+the selected finite factors and the Roy-small Archimedean determinant one
+row-labelled section.  There is ample capacity (`2r=N^(3/5+o(1))` versus
+clean packet size `N^(6/5+o(1))`), but dimension alone does not imply this
+paired independence.
 
-The minimal theorem package is called `JointAlternatingContactReturn`.
-It consists of:
-
-1. a fixed production/Hasse row set with nonzero exterior pairing on the
-   selected Roy-small subspace;
-2. survival of that primitive exterior through the literal T4 relation
-   quotient;
-3. a contact bound of the form (1.2), rather than one `AB/K` charge for each
-   auxiliary direction;
-4. a based comparison with the actual weighted T2 determinant line;
-5. a product-formula comparison on this one integral metrized object.
-
-The contact clause now has an exact local formulation.  At every contact
-DVR, let the selected joint map have Smith exponents
-`alpha_1<=...<=alpha_r`.  Its contact cost is
+The literal endpoint forces a second change.  Integral four-face elimination
+reduces it exactly to
 
 ```text
-alpha_1+...+alpha_r
- =length((coker M)_tors).                              (1.3)
+g_x Phi_q X.                                           (1.3)
 ```
 
-Thus the ideal once-paid mechanism is `diag(1,...,1,pi)`: residual corank
-one and first-order transverse lifting.  Residual corank one alone is not
-enough, since `diag(1,...,1,pi^e)` costs `e`.  The actual local supplier is
-therefore the narrower `RoyShortSpaceBoundedContactLength`: bounded rank loss
-and bounded lifting depth on the literal short-space T4 map, summed over all
-contact divisors.
-
-The prescribed-row clause also has an exact form.  If `A_R` is the literal
-projection to the chosen production/Hasse rows, then the required exterior
-survives exactly when
+If `Phi_q X` has rank `r` modulo `p`, then
 
 ```text
-rank(A_R | S_short)=r,
+length_p((coker(g_x Phi_q X))_tors)=r v_p(g_x).         (1.4)
 ```
 
-or dually when the prescribed row space has zero intersection with
-`Ann(S_short)`.  The general lower bound is only
-`rank(A_R|S_short)>=rank(A_R)-codim(S_short)`, and it is sharp.  Since the
-known short-space codimension has exponent `17/10` while `r` has exponent
-`3/5`, pure dimension theory gives no positive fixed-row rank.  Multiple
-theta levels help only after proving their fixed-row images are transverse;
-matroid intersection selects witnesses but cannot create this rank.
+Thus the former unnormalized once-paid contact proposal is false.  The new
+package is `PrimitiveSaturatedRoyContactComparison`: divide out fixed
+conormal content in a based saturated image, prove the exact compensating
+change in the Roy/T2 metric, retain the selected row labels, and bound only
+the residual local depth.
 
-## 2. Why this is the frontier
-
-Three tempting substitutes are now excluded by exact counterexamples.
-
-First, a saturated kernel does not make a nonzero return short.  Chain
-matrices can have unit determinantal divisor and arbitrary return height;
-the relevant quantity is a relative last minimum, not the ordinary first
-minimum controlled by Siegel's lemma.
-
-Second, increasing the multiplier cutoff crosses the Bezout degree threshold
-but not the Bezout height threshold.  The same-polynomial adjacent-jet model
+For a DVR restriction `M`, let `K_j(M)` be the residual vectors that lift to
+contact order at least `j`.  Smith theory gives the exact certificate
 
 ```text
-q_1=1-HV,       q_2=V^d
+length((coker M)_tors)=sum_(j>=1) dim K_j(M).           (1.5)
 ```
 
-has adjacent index one for every sufficiently large cutoff while its quotient
-covolume remains `Theta(H^d)`.  At the active scale this is `N^(2.2)` in the
-logarithm.
+Hence residual corank at most `C` and Bockstein depth at most `d` imply
+length at most `Cd`.  This must be proved after restriction to the actual
+short lattice and after primitive saturation.  Ambient unit Fitting ideals,
+rational full rank, or saturation of an arbitrary short plane do not imply
+it.
 
-Third, exterior independence alone does not share contact.  A block-diagonal
-direct sum has nonzero top exterior but raises the scalar contact divisor to
-its `r`-th power.  Hence a positive theorem must exploit a special correlation
-among the actual common Roy sampling operator and the chosen auxiliary
-subspace; sharing a curve or merely using independent small vectors is not
-enough.
+## 2. Excluded shortcuts
 
-Even one shared operator is insufficient: the local model `pi I_r` has
-contact length `r`.  Horizontal blocks into one common target can pay only
-once when their joint reduction has one transverse missing direction, but
-the analytic exterior minor and that horizontal certificate must still be
-the same primitive determinant section.
+The archive now contains exact counterexamples to the main generic
+substitutes:
 
-## 3. Numerical margin
+1. A saturated kernel need not have a short nonzero return; a relative last
+   minimum is required.
+2. Passing the Bezout degree threshold does not control Bezout height.
+3. Exterior independence does not amortize a scalar contact divisor.
+4. A shared target does not pay contact once: `pi I_r` has length `r`, and
+   the actual literal T4 endpoint realizes this defect through `g_x Phi_q X`.
+5. An ambient primitive matrix can restrict to `pi^e I_r` on a primitive
+   saturated short plane, with length `er`.
+6. Primitive Pluecker normalization of the full rectangular packet can erase
+   the selected prime labels; the selected row-labelled minor must remain the
+   owner.
 
-On the CommonRoy schedule
+These exclusions do not refute a primitive-saturated same-object theorem.
+They specify what such a theorem must contain.
+
+## 3. Numerical ledger
+
+On the active schedule
 
 ```text
 t0=6/5, t1=3/5, kappa=32/25, u=27/20, r=N^(3/5+o(1)),
 ```
 
-the exponent ledger is
+the established or conditional exponents are:
 
 | term | exponent |
 |---|---:|
 | rank-r Roy gain | `39/20` |
-| shared contact | `38/25` |
 | coefficient exterior | `8/5` |
-| per-column structural height | `47/25` |
-| normal/readout cost | `6/5` |
+| largest previously booked linear cost | `47/25` |
+| old unnormalized shared-contact target | `38/25` (invalidated) |
+| conditional growing-system Shidlovsky cost | `9/5` |
 
-The largest known positive cost is `47/25`, leaving margin `7/100`.  This is
-a conditional budget, not evidence that the shared-contact theorem is true.
+The gain exceeds `47/25` by `7/100`, but this is not yet a closure ledger:
+the metric cost of primitive saturation is unbounded.  The Shidlovsky entry
+is conditional on both an explicit growing-system derivative bound
+`c_2(B)=O(B^2)` and descent of the selected analytic minor to the same
+integral T4 line.  Existing fixed-system theorems provide neither bridge.
 
-## 4. Research assessment
+## 4. Frontier-tool routing
 
-The archive is substantially further than a list of analogies: the active
-claim has an exact integral object, a closure inequality, a parameter ledger,
-and sharp counterexamples to several broader false versions.  It is not close
-in the theorem-completeness sense, because `JointAlternatingContactReturn`
-contains the central new arithmetic statement rather than a routine technical
-lemma.
+The supplied analytic-number-theory and transcendence-theory catalogue has
+been routed to the exact gates.
 
-A reasonable internal assessment is:
+* Generalized Shidlovsky/Pade theory is the closest supplier of analytic
+  rank, but currently lacks uniform growing-dimension constants and integral
+  T4 descent.
+* Harmonic analysis, large sieve, and restricted invertibility may prove the
+  paired relative-rank statement, but do not control local Smith depth.
+* Fitting ideals and Bockstein pages give the correct local integer
+  certificate.
+* Ax--Schanuel and o-minimality can exclude characteristic-zero structural
+  rank drops but do not provide effective integer height or primitive
+  content.
+* Iwasawa/Newton methods become applicable only after constructing a
+  stationary same-object transfer complex whose characteristic element owns
+  these Smith lengths.
+* Mahler systems and t-motives are design models for multiplicity
+  amplification; no characteristic-zero transfer preserving `W=exp Z` and
+  the product-formula owner is known.
+
+## 5. Research assessment
+
+The exact models and diagnostic toolchain are mature enough to reject false
+closures quickly, but the proof chain still lacks a genuinely new theorem.
+A reasonable internal planning assessment remains
 
 ```text
 METHODOLOGY / DIAGNOSTIC TOOLCHAIN MATURITY:   about 70 percent
@@ -167,42 +166,32 @@ CURRENT PROOF-CHAIN COMPLETENESS:              about 25--35 percent
 SUBJECTIVE CHANCE THIS CURRENT ROUTE CLOSES:   about 8--20 percent
 ```
 
-These percentages are not statistical estimates.  They are planning numbers
-that reflect a viable exponent window but one genuinely new same-object
-height theorem.  Discovery of a counterexample to shared contact would lower
-the route probability sharply; a proved prescribed-row rank theorem plus a
-shared contact bound would raise it sharply.
+These are not statistical probabilities.  The literal contact obstruction
+removed one proposed closure mechanism; adaptive selected-prime rank removed
+a different gate.  The risk is now concentrated in paired analytic ownership
+and primitive-saturated metric comparison.
 
-## 5. Immediate decision tests
+## 6. Immediate decision tests
 
-The next work should answer, in order:
+1. Is there a row-labelled `I`, `|I|=r`, for which `(R_I,L_I)` has rank
+   `2r` on the actual Roy-short span?
+2. Can division by `g_x^r` be implemented by a based primitive saturation
+   whose Archimedean Roy/T2 norm changes by exactly the corresponding finite
+   factor, without a hidden adjacent Pluecker ratio?
+3. On that normalized same object, are the residual Bockstein corank and
+   depth subcritical uniformly in `N`?
 
-1. Does the fixed literal production/Hasse map have rank more than the
-   codimension of the Roy-small subspace by at least `N^(3/5+o(1))`, or is
-   there a direct fixed-label transversality theorem beyond dimension count?
-2. Can the joint contact divisor be bounded before exteriorization by a
-   bounded-rank, bounded-depth local Smith statement for the actual short
-   T4 map?
-3. Does that bound survive primitive normalization and the actual T4/T2
-   comparison without changing the metric or the row labels?
+A positive answer to all three makes product-formula closure the next gate.
+Failure of the second question ends the current literal exterior route.
 
-A negative answer to either of the first two questions ends the present
-exterior route.  A positive answer to both makes the product-formula closure
-the next exact gate.
+## 7. Direct supporting reports
 
-## 6. Direct supporting reports
-
-- `MULTIAUXILIARY-EXTERIOR-CONTACT-AMORTIZATION-AUDIT.md`: proved rank-`r`
-  analytic gain, contact direct-sum obstruction, and conditional ledger.
-- `JOINT-ALTERNATING-CONTACT-RETURN-LOCAL-SMITH-AUDIT.md`: exact local Smith
-  criterion for a once-paid contact divisor.
-- `T4-FIXED-ROWS-PRESCRIBED-LABEL-SURVIVAL-AUDIT.md`: exact fixed-row rank
-  criterion and the sharp failure of pure dimension counting.
-- `ROY-ADJACENT-PRODUCT-FORMULA-CLOSURE-SPEC.md`: rank-one same-object closure
-  formula and the standard-track exponent threshold.
-- `T4-H3-SATURATED-KERNEL-NONZERO-RETURN-SIEGEL-AUDIT.md` and
-  `T4-H3-LARGE-MULTIPLIER-BLOCK-TOEPLITZ-AUDIT.md`: counterexamples to the
-  generic saturated-kernel and large-cutoff shortcuts.
-- `A1-TOEPLITZ-BORDER-RESULTANT-RECURRENCE.md`: all-`B` reduction of the
-  finite A=1 selector determinant to an explicit open border-resultant
-  recurrence.
+* `MULTIAUXILIARY-EXTERIOR-CONTACT-AMORTIZATION-AUDIT.md`
+* `T4-ADAPTIVE-PLUCKER-CHART-ADELIC-CLOSURE-AUDIT.md`
+* `T4-LITERAL-MULTIAUXILIARY-LOCAL-SMITH-CONTACT-AUDIT.md`
+* `ROY-SHORT-SPACE-CONTACT-BOCKSTEIN-FITTING-CRITERION.md`
+* `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
+* `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
+* `T4-DERIVATIVE-CONORMAL-EXTERIOR-CONTENT-AUDIT.md`
+* `T4-BOUNDARY-ROY-ADELIC-QUOTIENT-BUNDLE-AUDIT.md`
+* `ROY-ADJACENT-PRODUCT-FORMULA-CLOSURE-SPEC.md`

@@ -1,0 +1,215 @@
+# Arithmetic-algebraic-geometry frontier routing
+
+Date: 2026-11-28
+
+## 0. Scope and verdict
+
+This note routes the updated arithmetic-algebraic-geometry catalogue to the
+three active Schanuel gates.  Its strongest immediate contribution is not a
+new source of transcendence.  It is a coordinate-free adelic identity that
+removes the fixed conormal content `g_x^r` without pretending that its local
+Smith length is bounded.
+
+```text
+FILTERED PAIRED INITIAL-MINOR CRITERION:          PROVED
+SAME-OBJECT ARAKELOV SATURATION IDENTITY:         PROVED
+FIXED SCALAR CONTENT CANCELS ADELICALLY:          PROVED
+T4 ROY/T2 METRIC USES THAT SAME SATURATED LINE:   OPEN
+RESIDUAL BOCKSTEIN CONTRACTING HOMOTOPY:          OPEN
+PRISMATIC REALIZATION OF THE LITERAL T4 CONE:     NOT CONSTRUCTED
+TAYLOR--WILES DATA FOR THE T4 CONE:               ABSENT
+CONDENSED REPACKAGING SHORTENS SMITH DEPTH:       FALSE
+SCHANUEL PROVED:                                  FALSE
+```
+
+## 1. Paired analytic ownership and multilevel theta
+
+For one adaptive row-labelled set `I`, write `R_I` for the boundary packet
+and `L_I` for the clean tail/readout packet.  The exact rank gate is
+
+```text
+rank(L_I|ker R_I)
+ =rank([R_I;L_I])-rank(R_I)=r.                      (1.1)
+```
+
+The derived intersection of the two linear zero loci only restates (1.1)
+unless it supplies an effective transverse degeneration.  A directly useful
+version is the following filtered lemma.
+
+### FilteredPairedInitialMinor
+
+Let a filtered short space contain vectors
+`a_1,...,a_r,b_1,...,b_r`.  Suppose that, in compatible filtered bases, the
+paired matrix has blocks
+
+```text
+             a       b
+R_I        A_0     higher
+L_I       higher    D_0,                              (1.2)
+```
+
+where `det gr(A_0)` and `det gr(D_0)` are nonzero and every term using an
+off-diagonal block has strictly larger filtration degree.  Then the initial
+term of the `2r` minor is
+
+```text
+in det([R_I;L_I])=det(gr A_0) det(gr D_0),            (1.3)
+```
+
+so the paired map has rank `2r`.  If the two initial determinants are units
+over a DVR, the minor is primitive there.
+
+This is the precise possible use of multilevel theta: different theta levels
+must create disjoint leading pivots for `R_I` and `L_I`; merely increasing
+multiplicity or packet size is insufficient.  The certificate is an explicit
+initial minor or, equivalently, Tor-independence of the two linear Koszul
+quotients.  It must also retain Roy-small integral vectors with coefficient
+loss `o(N^u)`.
+
+## 2. The fixed conormal factor is an exact adelic owner
+
+Let `A` be a DVR, `E,F` finite free, and let
+
+```text
+phi=g psi:E -> F                                      (2.1)
+```
+
+have rank `r` over the fraction field.  Both maps have the same rational
+image, so put
+
+```text
+Lambda=im(phi_K) intersect F=im(psi_K) intersect F.   (2.2)
+```
+
+Smith form, or multiplication of the determinant section by `g^r`, gives
+the exact local identity
+
+```text
+length_A(Lambda/im phi)
+ =r v_A(g)+length_A(Lambda/im psi).                   (2.3)
+```
+
+On the same Archimedean determinant line, for every source exterior `omega`,
+
+```text
+||wedge^r phi(omega)||
+ =|g|^r ||wedge^r psi(omega)||.                       (2.4)
+```
+
+For global rational `g`, the sum of the changes in (2.3) and (2.4) is zero
+by the product formula.  Therefore the literal endpoint result
+
+```text
+D_T4,X ~ I_(8m) direct_sum g_x Phi_q X               (2.5)
+```
+
+does not require a false bound on `r v_p(g_x)`.  Fixed conormal content can
+be divided out exactly, provided this is done on one predeclared adelic
+determinant line.
+
+Call this statement `SameObjectArakelovSaturationIdentity`.  Applying it to
+T4 still requires four checks:
+
+1. `phi` and `psi` retain the same row-labelled `I`;
+2. both saturations occur inside the same rational image in the literal T4
+   target;
+3. the Roy and weighted T2 norms are induced from that determinant line, or
+   the determinant of their comparison map is booked exactly;
+4. no minor, quotient, or metric is reselected after division by `g_x`.
+
+The algebraic first and second items are strongly supported by the literal
+reduction and selected-row quotient bundle.  The third item is the present
+hard bridge.  Thus `g_x^r` is no longer an unexplained contact loss, but the
+T4/T2 metric comparison is not thereby proved.
+
+## 3. Derived determinant interpretation
+
+If the contact is a regular Cartier/lci intersection, the two-term literal
+T4 complex `C_I` should admit a determinant triangle of the form
+
+```text
+det C_I
+  = det C_I^prim tensor det(I/I^2)^(tensor r).        (3.1)
+```
+
+Equation (3.1) is a geometric owner for the scalar factor in (2.3).  It is
+useful only if its integral models and Archimedean metrics are the literal
+ones.  Non-lci embedded torsion or a different T2 quotient can add a residual
+determinant and an adjacent Pluecker ratio.  Derived language does not make
+those terms vanish.
+
+Consequently the next construction target is
+`LciContactDeterminantTriangle`, not a general appeal to a cotangent complex.
+
+## 4. Residual contact after saturation
+
+After removing fixed conormal content, let
+
+```text
+C_I^prim=[E --psi--> F]                               (4.1)
+```
+
+be the same based perfect cone.  Its residual Fitting divisor is measured by
+the Bockstein filtration:
+
+```text
+length H^1(C_I^prim)_tors=sum_(j>=1) dim K_j.          (4.2)
+```
+
+A concrete sufficient certificate is a contracting homotopy on the residual
+torsion cone.  If
+
+```text
+d h+h d=p^d id,                                       (4.3)
+```
+
+then `p^d` kills its torsion.  Together with
+`dim H^1(C_I^prim/p)<=C`, this gives
+
+```text
+length H^1(C_I^prim)_tors<=C d.                       (4.4)
+```
+
+This `ResidualBocksteinContractingHomotopy` is stronger than residual corank
+and is directly checkable by matrix multiplication.  A proof may use a
+multilevel-theta/Rees filtration to construct `h` grade by grade.
+
+Integral p-adic Hodge or prismatic theory would help only after realizing
+the literal saturated cone as a genuine log-prismatic or syntomic perfect
+complex, proving bounded Nygaard width and a Frobenius slope gap, and showing
+that comparison preserves its literal lattice.  Finite cohomological
+amplitude alone does not bound torsion exponent.
+
+Taylor--Wiles patching currently has no deformation ring, Hecke action,
+level tower, or control theorem attached to the T4 cone.  Even freeness of a
+hypothetical patched module would not prevent deep specialization without a
+transverse regular sequence.  Condensed/solid completion preserves the
+finite free matrix, its Fitting ideals and its Smith exponents; it improves
+bookkeeping for inverse limits but cannot shorten Bockstein depth.
+
+## 5. Immediate program
+
+The updated catalogue yields three exact tasks, in order:
+
+1. Search the multilevel-theta/Rees grading for a
+   `FilteredPairedInitialMinor` on actual Roy-short integral vectors.
+2. Build the metrized `LciContactDeterminantTriangle` and verify that the
+   literal Roy/T2 comparison realizes equations (2.3)--(2.4) with `g=g_x`.
+3. On the primitive residual cone, construct a bounded
+   `ResidualBocksteinContractingHomotopy` or exhibit a growing-depth
+   counterexample.
+
+Arakelov geometry closes the bookkeeping of the fixed scalar factor.  It
+does not yet close the metric bridge or the residual contact theorem.
+
+## 6. Reproduction
+
+Run:
+
+```powershell
+python computations/check_arithmetic_algebraic_geometry_frontier_routing.py
+```
+
+The checker verifies a filtered paired initial minor, the exact saturation
+length shift, the Archimedean exterior scaling, normalized product-formula
+cancellation, and a contracting-homotopy torsion example.
