@@ -324,13 +324,17 @@ The updated catalogue yields four exact tasks, in order:
    determinant-line consumer, bound the intrinsic Schur--Smith ratio (1.8).
    For a vector-level consumer, prove `ShortGradedContentGenerators` by
    bounding the distinguished discriminant-class theta minimum in (1.7).
-2. Search the multilevel-theta/Rees grading for a
-   `FilteredPairedInitialMinor` on actual Roy-short integral vectors.
+2. Prove the same-label matroid-parity condition
+   `Omega_N(z)^r!=0`, `Omega_N=sum_i z_i(L_i wedge R_i)`, on the actual
+   Roy-short space.  Two scalar theta values reveal this paired channel only
+   if they use the same labels, source, columns, and local lattices; existing
+   complete-return levels do not.
 3. Build the metrized `LciContactDeterminantTriangle` and verify that the
    literal Roy/T2 comparison realizes equations (2.3)--(2.4) with `g=g_x`.
-4. Emit the actual Roy source matrix and prove its projection to
-   `source/ker(Phi_q)` has subcritical Smith depth.  A bounded contracting
-   homotopy then follows mechanically.
+4. On the resulting `2r` Roy-small frame, use primitive exterior contraction
+   and prove a subcritical normalized mixed-determinant/Schur bound.  No
+   short integral kernel basis is required by the determinant consumer; any
+   ambient source content must either be retained or charged at every place.
 
 The selected-plane Smith target in item 4 is now canonical.  For the paired
 maps `R,L` on the based Roy-short lattice its exact index is
@@ -342,9 +346,11 @@ maps `R,L` on the based Roy-short lattice its exact index is
 With the conditional Schur matrix `C`, the same-plane quotient covolume is
 this index divided by `sqrt(det C)`.  Consequently the finite divisor and
 the Archimedean Schur leverage should be estimated as one combined degree;
-restricted invertibility or a large real minor alone cannot bound it.  The
-remaining integral-lift covering radius and Roy-to-literal metric transport
-are independent clauses.
+restricted invertibility or a large real minor alone cannot bound it.
+Exterior contraction now supplies an exact integral determinant section and
+deletes the integral-lift covering-radius clause for this consumer.  The
+primitive boundary Pluecker/mixed determinant and Roy-to-literal metric
+transport remain independent clauses.
 
 Arakelov geometry closes the bookkeeping of the fixed scalar factor.  It
 does not yet close the metric bridge or the residual contact theorem.
@@ -449,6 +455,22 @@ These results and their checkers are recorded in
 `T4-ORIGIN-JET-DUAL-SHORT-RELATION-OBSERVABILITY-AUDIT.md`,
 `T4-ORIGIN-JET-DERIVATIVE-REDUNDANCY-HAHN-TRANSFER-AUDIT.md`, and
 `T4-ROY-SELECTED-SAME-PLANE-RELATIVE-SMITH-METRIC-AUDIT.md`.
+
+Four further results make those reductions callable.  A mixed polynomial
+matrix of short relations with determinant `c(x-1)^T` and total row degree
+`T` generates every finite jet kernel by legal shifts; this is the exact
+finite block-Toeplitz certificate.  The half-rate Hermite theorem is proved
+at derivative depth one by a primorial Smith-index gain, while higher depth
+remains open.  On the actual selected-plane branch, exterior contraction
+constructs the primitive coordinate kernel determinant and evaluates its
+clean image as `det([R_I X;L_I X])/Delta_r(R_I X)`, avoiding individual
+kernel lifts.  Finally, two theta values recover `[L;R]` only with identical
+labels and reduce actual paired selection to `Omega_N(z)^r!=0`; current
+complete-return levels do not meet that same-channel condition.  See
+`T4-MULTISCALE-SHORT-SHELL-MIXED-FORNEY-DETERMINANT-AUDIT.md`,
+`T4-HALF-RATE-HERMITE-CORE-DEPTH-ONE-PRIMORIAL-AUDIT.md`,
+`T4-ROY-SELECTED-EXTERIOR-KERNEL-CONTRACTION-BYPASS-AUDIT.md`, and
+`T4-ROY-SAME-LABEL-TWO-THETA-PAIRED-FRAME-AUDIT.md`.
 
 ## 7. Reproduction
 

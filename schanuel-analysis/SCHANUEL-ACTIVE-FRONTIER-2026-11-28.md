@@ -21,6 +21,10 @@ LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
 SAME-PLANE RELATIVE SMITH DIVISOR FORMULA:              PROVED
 SAME-PLANE RELATIVE SMITH--SCHUR COVOLUME:              PROVED
+SELECTED KERNEL EXTERIOR-CONTRACTION SECTION:           PROVED
+SHORT INTEGRAL KERNEL BASIS NEEDED BY DET CONSUMER:     FALSE
+SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
+ACTUAL SAME-LABEL PAIRED ROY FRAME:                     OPEN
 ADJACENT IMAGE-LATTICE PLATEAU COMPILER:                PROVED
 ADJACENT DETERMINANT-LINE EXTENSION BYPASS:              PROVED
 CURRENT CHAIN RETAINS COMPLETE DEEP-KERNEL DETERMINANT: FALSE
@@ -28,9 +32,12 @@ INTRINSIC ADJACENT SCHUR--SMITH BOUND:                  OPEN
 SHORT GRADED-CONTENT GENERATORS (VECTOR LEVEL):         OPEN
 JET-KERNEL MAXIMUM PROJECTED SLOPE:                     OPEN
 SHORT-RELATION OBSERVABILITY REDUCTION:                 PROVED
+MIXED-FORNEY DETERMINANT SUFFICIENCY:                   PROVED
+ACTIVE EXP-N MIXED-FORNEY CERTIFICATE:                  OPEN
 DERIVATIVE/HAHN PLUECKER MONOTONICITY INITIAL RANGE:    PROVED
 DISJOINT DERIVATIVE-WINDOW PLUECKER BOUND:              PROVED
 HALF-RATE HERMITE CORE MONOTONICITY:                    OPEN
+DEPTH-ONE HALF-RATE HERMITE MONOTONICITY:               PROVED
 SCHANUEL PROVED:                                        FALSE
 ```
 
@@ -113,6 +120,25 @@ also emit the full quotient analytic exterior map, the deep-kernel
 determinant exact-sequence isometry, the integral index owner, based T4 and
 weighted-T2 maps, and one common adelic section.  Otherwise the selected
 section still needs `delta_s`-type control or an equivalent direct theorem.
+
+For the actual selected determinant consumer, the former requirement to
+construct a short integral basis of `U` has now been deleted.  Given `2r`
+actual Roy-small integral columns `X`, put `A=R_I X`, `B=L_I X`.  Exterior
+contraction of the coordinate volume by `wedge^r A`, divided by
+`Delta_r(A)`, is the primitive coordinate generator of `det ker_Z A` and
+satisfies
+
+```text
+(wedge^r B)(kappa_prim)=+/-det([A;B])/Delta_r(A).     (1.3b)
+```
+
+This stays on one determinant section and needs no affine covering.  If the
+image section in the ambient Roy lattice has content `c_X`, the safe route
+keeps that nonprimitive section; dividing by `c_X` must subtract
+`v_p(c_X)` at every charged finite place.  The remaining analytic quantity
+is the primitive boundary Pluecker norm times the clean exterior norm, or a
+sharper direct normalized mixed-determinant bound, together with the metric
+bridge.
 
 The literal endpoint forces a second change.  Integral four-face elimination
 reduces it exactly to
@@ -249,6 +275,12 @@ been routed to the exact gates.
   Newton/Krawtchouk breaker cannot repair this: preserving order `T` forces
   `(X-1)^r` and hence spectral degree at least `r`, while only
   `N^(3/5+o(1))` node degree is available.
+  A finite sufficient certificate is now exact.  If `m=A+1` short integral
+  polynomial rows form `U(x)` with `det U=c(x-1)^T` and row-degree sum `T`,
+  all legal translates form a rational basis of every finite jet kernel.
+  Equivalently, the mixed short shell must have top Fitting divisor
+  `(x-1)^T` and one degree-`T` leading minor.  Existence of such a
+  height-`exp(N^(1+o(1)))` active mixed-Forney certificate remains open.
 * The intrinsic full adjacent determinant has a second exact formulation.
   With `H_s=det(J_s J_s^t)/Delta_s^2`, a positive integer primitive Pluecker
   energy, its squared ratio is `H_T/H_(T+q)`.  Low-rate monotonicity
@@ -257,21 +289,31 @@ been routed to the exact gates.
   exponent `9/10`.  Differentiation now proves the exact transfer
   `Q_s(A,B)>=Q_(s-1)(A-1,B)` for `Q_s=H_(s+1)/H_s`; the ordinary-value Hahn
   formula then proves `H_(s+1)>=H_s` for
-  `s<=A+floor(B/2)`.  The active cutoff lies beyond that range.  The
-  Stronger disjoint-window additivity gives
+  `s<=A+floor(B/2)`.  The active cutoff lies beyond that range.  Stronger
+  disjoint-window additivity gives
   `Q_s(A,B)>=sum_h m_h^2 Q_(s-r_h)(a_h,B)` with nonzero integers `m_h`.
   Taking `a_*=ceil(2(s+1)/(B+1))-1` rigorously reduces the active problem to
   Hermite cores of rate at most `1/2`; at the active powers
   `a_*=N^(15/20+o(1))<A` and `N^(9/20+o(1))` disjoint windows are available.
-  The uniform half-rate core inequality `Q_d(a,B)>=1` remains open.
+  The complete depth-one half-rate theorem `Q_d(1,B)>=1` is now proved: the
+  two one-layer windows have common index `d!/g_d(1,B)`, divisible by every
+  prime at most `d`, and that primorial square dominates the terminal Hahn
+  loss.  The uniform higher-depth inequality `Q_d(a,B)>=1` remains open.
 * On the actual selected plane, the finite obstruction is now exact.  For
   `R,L:S_Z->Z^r`, `rank R=r`, `rank[R;L]=2r`,
   `[Z^r:L(ker_Z R)]=Delta_(2r)([R;L])/Delta_r(R)`.  With conditional Schur
   matrix `C`, the minimum-representative quotient covolume is this relative
   divisor divided by `sqrt(det C)`.  Thus Smith depth and Schur leverage
-  must be booked together on one determinant line.  This does not construct
-  short integral lifts and does not identify the Roy metric with the
-  literal T4/T2 metric.
+  must be booked together on one determinant line.  Exterior contraction
+  now supplies that integral determinant section without individual short
+  lifts; it still does not prove the actual paired frame, bound its mixed
+  determinant, or identify the Roy metric with the literal T4/T2 metric.
+* Two scalar theta values recover paired rank exactly only on the same
+  labels and source: `rank[Q_theta0;Q_theta1]=rank[L;R]`.  The existing
+  adaptive Gamma theorem supplies only `theta=1`, while complete-return
+  levels change the row maps.  The exact missing same-label theorem is the
+  matroid-parity condition `Omega_N(z)^r!=0` for
+  `Omega_N=sum_i z_i(L_i wedge R_i)` on `S_short`.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -319,21 +361,24 @@ SUBJECTIVE CHANCE THIS CURRENT ROUTE CLOSES:   about 8--20 percent
 These are not statistical probabilities.  The literal contact obstruction
 removed one proposed closure mechanism; same-line Arakelov saturation
 recovered its fixed scalar part, and adaptive selected-prime rank removed a
-different gate.  The risk is now concentrated in paired analytic ownership,
-the Roy/T2 Schur-metric bridge, and the Smith transversality of the actual
-Roy plane.
+different gate.  The risk is now concentrated in same-label paired analytic
+ownership, the primitive boundary/mixed-determinant bound, and the Roy/T2
+Schur-metric bridge.  Individual short-kernel lifting is no longer a gate
+for the actual determinant consumer.
 
 ## 6. Immediate decision tests
 
 1. Is there a row-labelled `I`, `|I|=r`, for which `(R_I,L_I)` has rank
-   `2r` on the actual Roy-short span?
+   `2r` on the actual Roy-short span, equivalently
+   `Omega_N(z)^r!=0` for the same-label parity form?
 2. Can the actual Roy/weighted-T2 norm be identified with the transported
    Schur metric on the literal saturated line, or can its determinant ratio
    be booked subcritically?
 3. Does the actual Roy lattice project to `source/ker(Phi_q)` with
    subcritical relative divisor
-   `Delta_(2r)([R_I;L_I])/Delta_r(R_I)` uniformly in `N`, and can its real
-   minimum representatives be lifted to short integral kernel vectors?
+   `Delta_(2r)([R_I;L_I])/Delta_r(R_I)` uniformly in `N`, or can the exact
+   normalized mixed determinant be bounded directly on the exterior-
+   contraction section, with any ambient content charged adelically?
 4. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
@@ -342,7 +387,8 @@ Roy plane.
    Pluecker-energy drop be bounded by proving the half-rate Hermite core
    inequality, or at least by `O((T^2/n) polylog n)`?
 6. Do the translated short local relation spaces span the entire literal
-   jet kernel over `Q` at height `exp(N^(1+o(1)))`?
+   jet kernel over `Q` at height `exp(N^(1+o(1)))`, equivalently can a
+   mixed-Forney/Fitting certificate with determinant `(x-1)^T` be emitted?
 
 A positive answer to the first three and the applicable branch of Questions
 4--5 makes product-formula closure the next gate.
@@ -357,6 +403,10 @@ Failure of the second question ends the current literal exterior route.
 * `T4-ROY-SELECTED-SAME-PLANE-RELATIVE-SMITH-METRIC-AUDIT.md`
 * `T4-ORIGIN-JET-DUAL-SHORT-RELATION-OBSERVABILITY-AUDIT.md`
 * `T4-ORIGIN-JET-DERIVATIVE-REDUNDANCY-HAHN-TRANSFER-AUDIT.md`
+* `T4-HALF-RATE-HERMITE-CORE-DEPTH-ONE-PRIMORIAL-AUDIT.md`
+* `T4-MULTISCALE-SHORT-SHELL-MIXED-FORNEY-DETERMINANT-AUDIT.md`
+* `T4-ROY-SELECTED-EXTERIOR-KERNEL-CONTRACTION-BYPASS-AUDIT.md`
+* `T4-ROY-SAME-LABEL-TWO-THETA-PAIRED-FRAME-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
 * `AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md`
