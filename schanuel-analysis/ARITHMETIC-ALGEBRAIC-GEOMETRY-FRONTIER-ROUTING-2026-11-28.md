@@ -106,6 +106,46 @@ is false in general.  The available splitting has log height
 not imply `TruncatedLogTailSurjectivity`, because (1.4) vanishes on
 `F_(T+q)`, precisely where the truncated-log boundary map is defined.
 
+The integral assembly of (1.4) can now be made exact.  Put
+
+```text
+g_s=Delta_(s+1)(J_(s+1))/Delta_s(J_s).
+```
+
+The derivation `D=partial_Z+W partial_W` proves `g_s|g_(s+1)`.  On every
+constant plateau, one generator at the terminal level and its derivative
+orbit form an exact basis of that block of the adjacent image lattice.
+Concatenating the plateau orbits gives an exact image-lattice basis, although
+not necessarily diagonal Smith coordinates.  Hence the remaining height
+problem is rank one at the plateau ends
+
+```text
+S={s<T+q-1:g_s!=g_(s+1)} union {T+q-1}.              (1.6)
+```
+
+For `s in S`, let `Pi_s` be the real orthogonal projector onto `ker J_s`,
+`kappa_s=j_s Pi_s j_s^t`, and let `delta_s` be the distance from the real
+orthogonal lift of `g_s` to the integral splitting torsor.  The shortest
+required seed has the exact norm
+
+```text
+H_s^2=g_s^2/kappa_s+delta_s^2.                       (1.7)
+```
+
+Thus `ActiveAdjacentPrimitiveSmallSplitting` reduces to bounding (1.7) by
+`exp(2N^(1+o(1)))` at all plateau ends.  This is the precise
+Bost--Kunnemann extension inequality that is still missing.
+
+Two proposed Archimedean shortcuts have also been separated.  A balanced
+Mahler gauge cancels paired determinant shear but leaves projective endpoint
+spread `Theta(T)=N^(27/20+o(1))` in the fixed ordinary lattice.  In exact
+small packets, real singular values can improve by six orders of magnitude
+while the best certified integral lift height plateaus.  Moreover, once
+`A>=T+q-1`, new `Z`-columns lie in both jet kernels, so no further widening
+in `A` can improve even the true quotient optimum.  The remaining task is
+therefore an anisotropic integral covering/extension bound, not Euclidean
+conditioning alone.
+
 ## 2. The fixed conormal factor is an exact adelic owner
 
 Let `A` be a DVR, `E,F` finite free, and let
@@ -235,13 +275,16 @@ bookkeeping for inverse limits but cannot shorten Bockstein depth.
 
 ## 5. Immediate program
 
-The updated catalogue yields three exact tasks, in order:
+The updated catalogue yields four exact tasks, in order:
 
-1. Search the multilevel-theta/Rees grading for a
+1. Prove `ShortGradedContentGenerators` by bounding (1.7) at the plateau
+   ends; equivalently, control the anisotropic integral extension distance
+   rather than only the quotient determinant or singular values.
+2. Search the multilevel-theta/Rees grading for a
    `FilteredPairedInitialMinor` on actual Roy-short integral vectors.
-2. Build the metrized `LciContactDeterminantTriangle` and verify that the
+3. Build the metrized `LciContactDeterminantTriangle` and verify that the
    literal Roy/T2 comparison realizes equations (2.3)--(2.4) with `g=g_x`.
-3. Emit the actual Roy source matrix and prove its projection to
+4. Emit the actual Roy source matrix and prove its projection to
    `source/ker(Phi_q)` has subcritical Smith depth.  A bounded contracting
    homotopy then follows mechanically.
 
@@ -293,6 +336,12 @@ The detailed revision-24 delta and mature-theorem audit are recorded in
 `AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`.  The adjacent quotient
 height calculation is in
 `T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`.
+The exact plateau compiler and rank-one extension formula are in
+`T4-ORIGIN-JET-GRADED-CONTENT-PLATEAU-THEOREM.md` and
+`T4-ORIGIN-JET-MONOMIAL-SEED-EXTENSION-AUDIT.md`.  The fixed-lattice Mahler
+obstruction and exact finite experiments are recorded in
+`T4-MAHLER-BALANCED-GAUGE-FIXED-LATTICE-HEIGHT-AUDIT.md` and
+`T4-ACTIVE-ADJACENT-PRIMITIVE-SMALL-SPLITTING-EXPERIMENT.md`.
 
 ## 7. Reproduction
 

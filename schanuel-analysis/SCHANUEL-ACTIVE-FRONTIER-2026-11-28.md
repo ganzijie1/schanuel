@@ -19,6 +19,8 @@ LITERAL FIXED-SCALAR SATURATION COMPARISON:             PROVED
 ROY/T2 SCHUR-METRIC COMPARISON:                         OPEN
 LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
+ADJACENT IMAGE-LATTICE PLATEAU COMPILER:                PROVED
+SHORT GRADED-CONTENT GENERATORS:                        OPEN
 SCHANUEL PROVED:                                        FALSE
 ```
 
@@ -174,7 +176,12 @@ been routed to the exact gates.
 * Bost--Kunnemann extension theory types the adjacent jet lifting problem
   exactly: the intrinsic quotient metric, the saturated Smith index, and the
   distance from the orthogonal splitting to integral splittings are three
-  separate charges.  No current bound makes all three subcritical.
+  separate charges.  The graded contents
+  `g_s=Delta_(s+1)/Delta_s` form a divisibility chain, and one terminal seed
+  plus its derivative orbit on each constant plateau gives an exact basis of
+  the adjacent image lattice.  For each plateau end the shortest seed has
+  exact squared norm `g_s^2/kappa_s+delta_s^2`.  No current bound makes this
+  quantity subcritical uniformly at all required ends.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -195,6 +202,11 @@ been routed to the exact gates.
 * Mahler systems and t-motives are design models for multiplicity
   amplification; no characteristic-zero transfer preserving `W=exp Z` and
   the product-formula owner is known.
+* A balanced Mahler gauge removes a paired determinant shear but retains
+  fixed-lattice projective spread `Theta(T)=N^(27/20+o(1))`.  Exact finite
+  experiments also show that large improvements in real singular values can
+  coexist with a plateau in integral lift height; after `A>=T+q-1`, widening
+  the `Z` box is provably invisible to the adjacent quotient.
 
 ## 5. Research assessment
 
@@ -224,8 +236,11 @@ Roy plane.
    be booked subcritically?
 3. Does the actual Roy lattice project to `source/ker(Phi_q)` with
    subcritical Smith depth uniformly in `N`?
+4. At every graded-content plateau end, is
+   `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
+   rectangle?
 
-A positive answer to all three makes product-formula closure the next gate.
+A positive answer to all four makes product-formula closure the next gate.
 Failure of the second question ends the current literal exterior route.
 
 ## 7. Direct supporting reports
@@ -239,6 +254,11 @@ Failure of the second question ends the current literal exterior route.
 * `AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md`
 * `AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`
 * `T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`
+* `T4-ORIGIN-JET-GRADED-CONTENT-PLATEAU-THEOREM.md`
+* `T4-ORIGIN-JET-MONOMIAL-SEED-EXTENSION-AUDIT.md`
+* `T4-ORIGIN-JET-CYCLIC-DERIVATIVE-SPLITTING-AUDIT.md`
+* `T4-MAHLER-BALANCED-GAUGE-FIXED-LATTICE-HEIGHT-AUDIT.md`
+* `T4-ACTIVE-ADJACENT-PRIMITIVE-SMALL-SPLITTING-EXPERIMENT.md`
 * `T4-SAME-OBJECT-ARAK-SATURATION-ACTUAL-METRIC-BRIDGE-AUDIT.md`
 * `T4-PRIMITIVE-RESIDUAL-CONE-BOCKSTEIN-AUDIT.md`
 * `T4-FILTERED-PAIRED-INITIAL-MINOR-ACTUAL-AUDIT.md`
