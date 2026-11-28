@@ -62,8 +62,11 @@ def check_report_contract() -> None:
     for marker in (
         "FILTERED PAIRED INITIAL-MINOR CRITERION:          PROVED",
         "SAME-OBJECT ARAKELOV SATURATION IDENTITY:         PROVED",
-        "T4 ROY/T2 METRIC USES THAT SAME SATURATED LINE:   OPEN",
-        "RESIDUAL BOCKSTEIN CONTRACTING HOMOTOPY:          OPEN",
+        "LITERAL T4 USES THAT SAME SATURATED LINE:          PROVED",
+        "ROY/T2 METRIC USES THE LITERAL SCHUR LINE:         OPEN",
+        "RESIDUAL HOMOTOPY IFF SMITH DEPTH IS BOUNDED:      PROVED",
+        "ARBITRARY PRIMITIVE-PLANE SMITH DEPTH IS BOUNDED:  FALSE",
+        "ACTUAL ROY-PLANE SMITH TRANSVERSALITY:             OPEN",
         "SCHANUEL PROVED:                                  FALSE",
     ):
         assert marker in report, marker

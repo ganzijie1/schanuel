@@ -12,10 +12,16 @@ Smith length is bounded.
 
 ```text
 FILTERED PAIRED INITIAL-MINOR CRITERION:          PROVED
+LITERAL ORIGIN-KERNEL PAIRED MINOR:               PROVED IN TESTED PACKETS
+MULTINODE SAME-LEVEL VANDERMONDE UNIT DESIGN:      PROVED
+ROY-SHORT PAIRED INITIAL MINOR:                    OPEN
 SAME-OBJECT ARAKELOV SATURATION IDENTITY:         PROVED
 FIXED SCALAR CONTENT CANCELS ADELICALLY:          PROVED
-T4 ROY/T2 METRIC USES THAT SAME SATURATED LINE:   OPEN
-RESIDUAL BOCKSTEIN CONTRACTING HOMOTOPY:          OPEN
+LITERAL T4 USES THAT SAME SATURATED LINE:          PROVED
+ROY/T2 METRIC USES THE LITERAL SCHUR LINE:         OPEN
+RESIDUAL HOMOTOPY IFF SMITH DEPTH IS BOUNDED:      PROVED
+ARBITRARY PRIMITIVE-PLANE SMITH DEPTH IS BOUNDED:  FALSE
+ACTUAL ROY-PLANE SMITH TRANSVERSALITY:             OPEN
 PRISMATIC REALIZATION OF THE LITERAL T4 CONE:     NOT CONSTRUCTED
 TAYLOR--WILES DATA FOR THE T4 CONE:               ABSENT
 CONDENSED REPACKAGING SHORTENS SMITH DEPTH:       FALSE
@@ -65,6 +71,18 @@ multiplicity or packet size is insufficient.  The certificate is an explicit
 initial minor or, equivalently, Tor-independence of the two linear Koszul
 quotients.  It must also retain Roy-small integral vectors with coefficient
 loss `o(N^u)`.
+
+The literal packet now gives a sharper design.  On the full saturated origin
+kernel the clean rows `h=1,...,q` are triangularly equivalent to the next `q`
+origin jets, and exact clean/boundary block minors exist in every tested
+packet.  Using one node for all levels is locally nonprimitive: at a labelled
+prime `p` its clean determinant contains `p^(q(q-1)/2)`.  Taking `q` distinct
+short-interval prime nodes and the common level `h=q` replaces this factor by
+a Vandermonde which is a unit at every selected label prime.  The remaining
+algebraic statement is `TruncatedLogTailSurjectivity` for the literal tail
+map; it is full rank in the tested packets but open in general.  More
+importantly, none of these calculations proves the same paired rank after
+restriction to the actual Roy-short space.
 
 ## 2. The fixed conormal factor is an exact adelic owner
 
@@ -117,10 +135,12 @@ T4 still requires four checks:
    the determinant of their comparison map is booked exactly;
 4. no minor, quotient, or metric is reselected after division by `g_x`.
 
-The algebraic first and second items are strongly supported by the literal
-reduction and selected-row quotient bundle.  The third item is the present
+For the literal T4 reduction the first two items are now proved: after its
+eight integral unit pairs are split, the residual metric is the transported
+Schur quotient, and `Phi_q X` and `g_x Phi_q X` have the same rational image
+and saturation in that one literal target.  The third item is the present
 hard bridge.  Thus `g_x^r` is no longer an unexplained contact loss, but the
-T4/T2 metric comparison is not thereby proved.
+Roy/T2 metric comparison is not thereby proved.
 
 ## 3. Derived determinant interpretation
 
@@ -156,23 +176,27 @@ the Bockstein filtration:
 length H^1(C_I^prim)_tors=sum_(j>=1) dim K_j.          (4.2)
 ```
 
-A concrete sufficient certificate is a contracting homotopy on the residual
-torsion cone.  If
+A contracting homotopy on the residual torsion cone is an exact reformulation,
+not an independent shortcut.  If
 
 ```text
 d h+h d=p^d id,                                       (4.3)
 ```
 
-then `p^d` kills its torsion.  Together with
+then `p^d` kills its torsion.  Conversely, Smith coordinates construct such
+an `h` exactly when `d` is at least the largest Smith exponent.  Together with
 `dim H^1(C_I^prim/p)<=C`, this gives
 
 ```text
 length H^1(C_I^prim)_tors<=C d.                       (4.4)
 ```
 
-This `ResidualBocksteinContractingHomotopy` is stronger than residual corank
-and is directly checkable by matrix multiplication.  A proof may use a
-multilevel-theta/Rees filtration to construct `h` grade by grade.
+For the full `Phi_q` window the residual odd-primary depth is zero and the
+dyadic depth is one.  This does not descend to an arbitrary primitive source
+plane: already for `q=1`, primitive rank-one planes can have any prescribed
+Smith depth.  The exact remaining local theorem is therefore
+`RoyKernelTransversality`: the actual Roy lattice must project to
+`source/ker(Phi_q)` with subcritical Smith exponents.
 
 Integral p-adic Hodge or prismatic theory would help only after realizing
 the literal saturated cone as a genuine log-prismatic or syntomic perfect
@@ -195,14 +219,37 @@ The updated catalogue yields three exact tasks, in order:
    `FilteredPairedInitialMinor` on actual Roy-short integral vectors.
 2. Build the metrized `LciContactDeterminantTriangle` and verify that the
    literal Roy/T2 comparison realizes equations (2.3)--(2.4) with `g=g_x`.
-3. On the primitive residual cone, construct a bounded
-   `ResidualBocksteinContractingHomotopy` or exhibit a growing-depth
-   counterexample.
+3. Emit the actual Roy source matrix and prove its projection to
+   `source/ker(Phi_q)` has subcritical Smith depth.  A bounded contracting
+   homotopy then follows mechanically.
 
 Arakelov geometry closes the bookkeeping of the fixed scalar factor.  It
 does not yet close the metric bridge or the residual contact theorem.
 
-## 6. Reproduction
+## 6. Routing the optimized catalogue
+
+The revised catalogue sharpens the triage rather than changing the proof
+status.
+
+| catalogue family | exact possible contribution | current status |
+|---|---|---|
+| Arakelov/Hermitian bundles | metrize the one saturated determinant line and apply the product formula | literal T4 scalar closed; Roy/T2 Schur metric bridge open |
+| integral p-adic Hodge, `A_inf`, prismatic/Nygaard | bound integral torsion depth through a genuine filtered realization | no realization of the Roy-selected literal cone |
+| derived intersections/cotangent complexes | own the conormal determinant and expose non-transverse Tor | useful typing; no quantitative Roy transversality yet |
+| Taylor--Wiles patching | kill an obstruction through auxiliary primes and a transverse regular sequence | deformation ring, Hecke action and control tower absent |
+| condensed/solid mathematics | make limits and completed tensor products exact | preserves the finite matrix and its Smith exponents |
+| Ax--Schanuel/o-minimality | exclude characteristic-zero structural rank drop | no integral unit minor or height bound |
+| Langlands, Shtuka, motives | supply compatible realizations when a geometric object already exists | no object matching the present exponential auxiliary packet |
+| Chabauty/anabelian methods | constrain rational points through Selmer or fundamental-group data | no direct owner for the active determinant gate |
+
+Accordingly the optimized list supports two narrowly formulated invention
+targets: `RoyShortMultinodeTailTransversality`, a filtered/prismatic
+realization that proves `RoyKernelTransversality`, and an Arakelov comparison
+that identifies the Roy norm with the transported literal Schur metric.
+Merely renaming the cone in any of these languages does not supply these
+theorems.
+
+## 7. Reproduction
 
 Run:
 

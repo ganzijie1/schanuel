@@ -15,9 +15,10 @@ RANK-r ARCHIMEDEAN DETERMINANT GAIN:                    PROVED
 ADAPTIVE SELECTED-PRIME ROW RANK:                       PROVED
 FIXED PRESCRIBED-ROW GATE ON THIS ROUTE:                DELETED
 UNNORMALIZED LITERAL SHARED-CONTACT BOUND:              FALSE
-PRIMITIVE SATURATED CONTACT COMPARISON:                 OPEN
+LITERAL FIXED-SCALAR SATURATION COMPARISON:             PROVED
+ROY/T2 SCHUR-METRIC COMPARISON:                         OPEN
 LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
-SAME-OBJECT ADELIC CLOSURE:                             OPEN
+ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
 SCHANUEL PROVED:                                        FALSE
 ```
 
@@ -56,6 +57,14 @@ row-labelled section.  There is ample capacity (`2r=N^(3/5+o(1))` versus
 clean packet size `N^(6/5+o(1))`), but dimension alone does not imply this
 paired independence.
 
+The literal origin kernel now supplies an exact model for this mechanism.
+Its clean levels are the next-jet flag, and a multinode common-level design
+turns the clean block into a Vandermonde that is a unit at every selected
+label prime.  The corresponding clean/boundary `2q` minor exists in all
+tested packets.  This positive statement stops at the ambient origin kernel:
+general `TruncatedLogTailSurjectivity` and, decisively, the same paired rank
+on the actual Roy-short span remain open.
+
 The literal endpoint forces a second change.  Integral four-face elimination
 reduces it exactly to
 
@@ -69,11 +78,13 @@ If `Phi_q X` has rank `r` modulo `p`, then
 length_p((coker(g_x Phi_q X))_tors)=r v_p(g_x).         (1.4)
 ```
 
-Thus the former unnormalized once-paid contact proposal is false.  The new
-package is `PrimitiveSaturatedRoyContactComparison`: divide out fixed
-conormal content in a based saturated image, prove the exact compensating
-change in the Roy/T2 metric, retain the selected row labels, and bound only
-the residual local depth.
+Thus the former unnormalized once-paid contact proposal is false.  On the
+literal T4 determinant line the fixed conormal content can nevertheless be
+divided out exactly: the finite shift `r v_p(g_x)` and the Archimedean factor
+`|g_x|^r` cancel by the product formula.  The residual literal metric is the
+transported Schur quotient after the integral unit pairs are removed.  What
+remains open is identification of the Roy/weighted-T2 norm with that same
+Schur-metrized line, retaining the selected row labels.
 
 For a DVR restriction `M`, let `K_j(M)` be the residual vectors that lift to
 contact order at least `j`.  Smith theory gives the exact certificate
@@ -83,10 +94,12 @@ length((coker M)_tors)=sum_(j>=1) dim K_j(M).           (1.5)
 ```
 
 Hence residual corank at most `C` and Bockstein depth at most `d` imply
-length at most `Cd`.  This must be proved after restriction to the actual
-short lattice and after primitive saturation.  Ambient unit Fitting ideals,
-rational full rank, or saturation of an arbitrary short plane do not imply
-it.
+length at most `Cd`.  A contracting homotopy `dh+hd=p^d id` exists exactly
+when `d` bounds the largest Smith exponent, so it is a certificate, not an
+independent source of the bound.  The full `Phi_q` window has odd depth zero
+and dyadic depth one, while arbitrary primitive source planes have unbounded
+depth.  This must therefore be proved for the actual Roy lattice through its
+projection to `source/ker(Phi_q)`.
 
 ## 2. Excluded shortcuts
 
@@ -127,7 +140,8 @@ the established or conditional exponents are:
 | conditional growing-system Shidlovsky cost | `9/5` |
 
 The gain exceeds `47/25` by `7/100`, but this is not yet a closure ledger:
-the metric cost of primitive saturation is unbounded.  The Shidlovsky entry
+the metric comparison from Roy/T2 to the literal Schur line and the residual
+Roy-plane Smith depth are unbounded.  The Shidlovsky entry
 is conditional on both an explicit growing-system derivative bound
 `c_2(B)=O(B^2)` and descent of the selected analytic minor to the same
 integral T4 line.  Existing fixed-system theorems provide neither bridge.
@@ -143,7 +157,14 @@ been routed to the exact gates.
 * Harmonic analysis, large sieve, and restricted invertibility may prove the
   paired relative-rank statement, but do not control local Smith depth.
 * Fitting ideals and Bockstein pages give the correct local integer
-  certificate.
+  certificate, but bounded contracting depth is equivalent to the missing
+  Smith bound.
+* Arakelov saturation exactly removes the fixed `g_x^r` on the literal
+  Schur-metrized line; it does not identify a separately defined Roy/T2
+  metric.
+* Integral p-adic Hodge and prismatic/Nygaard methods become quantitative
+  only after the Roy-selected literal cone is realized with its integral
+  lattice and a bounded-width filtration.
 * Ax--Schanuel and o-minimality can exclude characteristic-zero structural
   rank drops but do not provide effective integer height or primitive
   content.
@@ -167,19 +188,21 @@ SUBJECTIVE CHANCE THIS CURRENT ROUTE CLOSES:   about 8--20 percent
 ```
 
 These are not statistical probabilities.  The literal contact obstruction
-removed one proposed closure mechanism; adaptive selected-prime rank removed
-a different gate.  The risk is now concentrated in paired analytic ownership
-and primitive-saturated metric comparison.
+removed one proposed closure mechanism; same-line Arakelov saturation
+recovered its fixed scalar part, and adaptive selected-prime rank removed a
+different gate.  The risk is now concentrated in paired analytic ownership,
+the Roy/T2 Schur-metric bridge, and the Smith transversality of the actual
+Roy plane.
 
 ## 6. Immediate decision tests
 
 1. Is there a row-labelled `I`, `|I|=r`, for which `(R_I,L_I)` has rank
    `2r` on the actual Roy-short span?
-2. Can division by `g_x^r` be implemented by a based primitive saturation
-   whose Archimedean Roy/T2 norm changes by exactly the corresponding finite
-   factor, without a hidden adjacent Pluecker ratio?
-3. On that normalized same object, are the residual Bockstein corank and
-   depth subcritical uniformly in `N`?
+2. Can the actual Roy/weighted-T2 norm be identified with the transported
+   Schur metric on the literal saturated line, or can its determinant ratio
+   be booked subcritically?
+3. Does the actual Roy lattice project to `source/ker(Phi_q)` with
+   subcritical Smith depth uniformly in `N`?
 
 A positive answer to all three makes product-formula closure the next gate.
 Failure of the second question ends the current literal exterior route.
@@ -192,6 +215,10 @@ Failure of the second question ends the current literal exterior route.
 * `ROY-SHORT-SPACE-CONTACT-BOCKSTEIN-FITTING-CRITERION.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
+* `T4-SAME-OBJECT-ARAK-SATURATION-ACTUAL-METRIC-BRIDGE-AUDIT.md`
+* `T4-PRIMITIVE-RESIDUAL-CONE-BOCKSTEIN-AUDIT.md`
+* `T4-FILTERED-PAIRED-INITIAL-MINOR-ACTUAL-AUDIT.md`
+* `SCHANUEL-SAME-LINE-CLOSURE-LEDGER-2026-11-28.md`
 * `T4-DERIVATIVE-CONORMAL-EXTERIOR-CONTENT-AUDIT.md`
 * `T4-BOUNDARY-ROY-ADELIC-QUOTIENT-BUNDLE-AUDIT.md`
 * `ROY-ADJACENT-PRODUCT-FORMULA-CLOSURE-SPEC.md`
