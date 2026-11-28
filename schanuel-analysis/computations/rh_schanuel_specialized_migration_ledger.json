@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_SCHANUEL_SPECIALIZED_METHODOLOGY_MIGRATION_LEDGER",
+  "generated_date": "2026-11-26",
+  "status_vocabulary": ["VERIFIED", "ADAPT_REQUIRED", "NOT_TRANSFERABLE"],
+  "categories": {
+    "LOCAL_GLOBAL": [
+      {"id": "LG-1", "status": "VERIFIED", "mechanism": "normalization-keyed local compatibility squares", "evidence": ["RH-III3-SEVEN-ASSET-PACKAGE.md", "RH-B-SHARED-FOUNDATION-SEVEN-ASSET-PACKAGE.md"]},
+      {"id": "LG-2", "status": "ADAPT_REQUIRED", "mechanism": "typed mapping-cone/Euler/product-formula local-to-global compiler", "evidence": ["RH-A3-SELMER-COUNTV-SAME-OBJECT-CROSSWALK.md", "RH-METHODOLOGY-LIFECYCLE-INCREMENTAL-AUDIT.md"]},
+      {"id": "LG-3", "status": "NOT_TRANSFERABLE", "mechanism": "RH Hasse-norm, LLC, theta and base-change suppliers", "evidence": ["RH-III3-SEVEN-ASSET-PACKAGE.md", "RH-PROOF-METHODOLOGY-PARADIGMS-TOOLS.md"]}
+    ],
+    "COMPLETION_SATURATION": [
+      {"id": "CS-1", "status": "VERIFIED", "mechanism": "completion object key and normalization transport", "evidence": ["RH-B-SHARED-FOUNDATION-SEVEN-ASSET-PACKAGE.md"]},
+      {"id": "CS-2", "status": "ADAPT_REQUIRED", "mechanism": "saturation-first quotient and determinant-line calculus", "evidence": ["RH-II2-SLOPE-DETERMINANT-METHODOLOGY.md", "RH-DETERMINANT-SLOPE-SEVEN-ASSET-PACKAGE.md"]},
+      {"id": "CS-3", "status": "NOT_TRANSFERABLE", "mechanism": "number-field completion, finite-adele gluing and Hasse-norm conclusions", "evidence": ["RH-B-SHARED-FOUNDATION-SEVEN-ASSET-PACKAGE.md", "RH-LEAN-TOP-CHAIN.md"]}
+    ],
+    "HASSE_JETS": [
+      {"id": "HJ-1", "status": "NOT_TRANSFERABLE", "mechanism": "arbitrary-resolution Hasse-Schmidt prolongation is not an RH asset", "evidence": ["T4-ARBITRARY-RESOLUTION-HASSE-PROLONGATION-THEOREM.md"]},
+      {"id": "HJ-2", "status": "NOT_TRANSFERABLE", "mechanism": "nodewise Hasse evaluation and fiberwise signed totalization are Schanuel-side results", "evidence": ["NODEWISE-HASSE-FUNCTORIALITY-THEOREM.md"]},
+      {"id": "HJ-3", "status": "ADAPT_REQUIRED", "mechanism": "dense/all-power test data plus closedness and rigidity", "evidence": ["RH-III3-SEVEN-ASSET-PACKAGE.md"]}
+    ],
+    "SAME_OBJECT": [
+      {"id": "SO-1", "status": "VERIFIED", "mechanism": "field-level SameObjectCertificate crosswalk", "evidence": ["RH-A3-SELMER-COUNTV-SAME-OBJECT-CROSSWALK.md"]},
+      {"id": "SO-2", "status": "VERIFIED", "mechanism": "equality, isometry or controlled transport discipline", "evidence": ["RH-II2-SLOPE-DETERMINANT-METHODOLOGY.md", "RH-B-SHARED-FOUNDATION-SEVEN-ASSET-PACKAGE.md"]},
+      {"id": "SO-3", "status": "ADAPT_REQUIRED", "mechanism": "whole-active-proof object-key graph", "evidence": ["RH-METHODOLOGY-LIFECYCLE-INCREMENTAL-AUDIT.md", "RH-END-TO-END-METHODOLOGY-SECOND-PASS.md"]}
+    ],
+    "WEIGHTED_GRAM": [
+      {"id": "WG-1", "status": "ADAPT_REQUIRED", "mechanism": "finite index and infinite Gram on one saturated determinant line", "evidence": ["RH-II2-SLOPE-DETERMINANT-METHODOLOGY.md", "RH-DETERMINANT-SLOPE-SEVEN-ASSET-PACKAGE.md", "T2-T4-WEIGHTED-GRAM-SAME-OBJECT-AUDIT.md"]},
+      {"id": "WG-2", "status": "VERIFIED", "mechanism": "isometric realization rather than unimodular-only transport", "evidence": ["RH-II2-SLOPE-DETERMINANT-METHODOLOGY.md"]},
+      {"id": "WG-3", "status": "NOT_TRANSFERABLE", "mechanism": "CM paired places, theta-period Gram product formula and trace-frame energy", "evidence": ["RH-DETERMINANT-SLOPE-SEVEN-ASSET-PACKAGE.md"]},
+      {"id": "WG-4", "status": "ADAPT_REQUIRED", "mechanism": "threshold-corank-layer-cake bad-direction averaging", "evidence": ["RH-II2-SLOPE-DETERMINANT-METHODOLOGY.md", "RH-III2-METHODOLOGY-STATUS.md"]}
+    ],
+    "CERTIFICATE_AUDIT": [
+      {"id": "CA-1", "status": "VERIFIED", "mechanism": "source-compiled-axiom-semantic artifact join", "evidence": ["RH-A6-FOUR-LEDGER-ARTIFACT-JOIN-AUDIT.md", "computations/rh_four_ledger_artifact_join_a6.json"]},
+      {"id": "CA-2", "status": "VERIFIED", "mechanism": "active term-level consumer tracing", "evidence": ["RH-A4-ACTIVE-CONSUMER-SLICE-AUDIT.md", "RH-A3-SELMER-COUNTV-SAME-OBJECT-CROSSWALK.md"]},
+      {"id": "CA-3", "status": "ADAPT_REQUIRED", "mechanism": "provider-typed unique-charge ledger", "evidence": ["RH-A3-GLOBAL-CHARGE-OWNER-AUDIT.md", "RH-METHODOLOGY-LIFECYCLE-INCREMENTAL-AUDIT.md"]},
+      {"id": "CA-4", "status": "VERIFIED", "mechanism": "checker evidence boundary", "evidence": ["RH-METHODOLOGY-COMPLETION-CONTRACT.md", "RH-A6-FOUR-LEDGER-ARTIFACT-JOIN-AUDIT.md"]}
+    ]
+  },
+  "counts": {"VERIFIED": 8, "ADAPT_REQUIRED": 7, "NOT_TRANSFERABLE": 5, "TOTAL": 20},
+  "rh_methodology_packages_complete": 0,
+  "rh_methodology_packages_total": 18,
+  "current_schanuel_sequence": ["SO-1", "CS-2", "HJ-1/HJ-2-independent", "LG-2", "WG-1", "CA-3", "CA-2"],
+  "generic_lci_seven_layer_case": {
+    "case_id": "GENERIC_LCI_CONORMAL_HASSE",
+    "counted_as_new_migration_entry": false,
+    "layers": {
+      "INPUT_SEMANTICS": {
+        "result": "FIXED_BEFORE_N",
+        "fact": "choose f_1,...,f_c and s from the fixed relation prime p before theta,N,P_N"
+      },
+      "OBJECT": {
+        "result": "OBJECT_DRIFT_EXPOSED",
+        "local_key": "(p;f,s;K(f),exterior_basis;theta,h)",
+        "consumer_key": "full UniversalActualSaturatedEndpoint K_N",
+        "missing": "based comparison among LCI Koszul, monic Rees/Schreyer, and actual Phi_N"
+      },
+      "LOCAL_MECHANISM": {
+        "result": "LOCAL_SUCCESS",
+        "fact": "Cartan conormal commutator plus exterior anticommutation supplies localized all-order relation-side Hasse coherence"
+      },
+      "LOCAL_GLOBAL_JOIN": {
+        "result": "MISSING_TYPED_COMPILER",
+        "missing": "BasedLCIDescentAttachment from Q[x]_s to the original integral production/four-face endpoint"
+      },
+      "QUANTITATIVE_LEDGER": {
+        "result": "PARTIAL_UNOWNED_DESCENT_COST",
+        "proved": "displayed Hasse-Koszul matrix height is subcritical",
+        "window_failure": "prolonging a localized comparison containing s^(-kappa) can require s^(-(kappa+h)); clearing it enlarges support by O(h*deg(s)), and 32/25 > 6/5 at the current h and T exponents",
+        "unowned": ["s_power", "support_shift", "constant_line_index", "evaluation_factor_s_of_z", "Koszul_to_Rees_based_comparison_height"]
+      },
+      "ACTIVE_CONSUMER": {
+        "result": "ABSENT",
+        "intended": "CommonRoyCertificate.CRC-1 through the relation component of UniversalActualSaturatedEndpoint"
+      },
+      "FAILURE_FEEDBACK": {
+        "result": "ROUTE_B_LOCAL_REPAIR_PROVED_ATTACHMENT_OPEN",
+        "failure": "localization forgets s-primary torsion and inverse s-powers do not automatically restrict to forward-closed Roy windows",
+        "repair": "resolve the fixed global saturated ideal P_R=(J_R:s^K) by a polynomial monic Groebner/Schreyer package",
+        "next_minimal_theorem": "Production-labelled global-resolution attachment"
+      }
+    },
+    "route_b_repair_feedback": {
+      "route_id": "GLOBAL_SATURATED_RESOLUTION",
+      "INPUT_SEMANTICS": {
+        "result": "FIXED_BEFORE_N",
+        "fact": "D,K,P_R, term order, and homogeneous monic Groebner/Schreyer package are fixed before N"
+      },
+      "OBJECT": {
+        "result": "CHOSEN_CLEARED_LATTICE_DRIFT",
+        "supplier": "chosen cleared Z lattices underlying the global monic relation package",
+        "consumer": "original production-labelled bases of actual Phi_N"
+      },
+      "LOCAL_MECHANISM": {
+        "result": "NO_S_POWER_HALO",
+        "fact": "polynomial matrices resolve P_R directly, so Hasse prolongation does not differentiate s^(-1) and creates no s^h collar"
+      },
+      "LOCAL_GLOBAL_JOIN": {
+        "result": "FUNCTORIAL_PRODUCTION_ATTACHMENT_SUCCESS_FINAL_ENDPOINT_OPEN",
+        "proved": "A(q,h)=Tot(P(q) tensor J_h(F)) in genuine production labels with literal common bulk and fibrewise Spencer returns",
+        "missing": "complete signed actual endpoint with its nonzero extension coupling C_N and full evaluation row"
+      },
+      "QUANTITATIVE_LEDGER": {
+        "result": "D_POWER_ISOGENY_ON_CHOSEN_LATTICE",
+        "clearing": "D^L(T) with L(T)=O_p(T), once for all required jet orders",
+        "boundary": "finite-place isogeny identity, not an integral splitting; determinant/index may grow with rank"
+      },
+      "ACTIVE_CONSUMER": {
+        "result": "TYPED_RELATION_AUGMENTATION_ONLY",
+        "proved": "Aug_q:A(q,h)->P(q) tensor S/I preserves the labelled constant and order-zero evaluation",
+        "missing": "based edge into actual C_N, scalar CommonRoy evaluation consumer, and weighted Gram"
+      },
+      "FAILURE_FEEDBACK": {
+        "result": "FAILURE_MOVED_TO_HOMOLOGY_CLASS",
+        "removed": "Route A O(h*deg(s)) support collar",
+        "next_minimal_theorem": "surviving-homology-separated evaluation-compatible augmented nullhomotopy"
+      }
+    },
+    "attachment_nullhomotopy_feedback": {
+      "INPUT_SEMANTICS": {
+        "result": "FUNCTORIAL_AFTER_FIXED_INPUT",
+        "fact": "fix the global based resolution F and genuine production complex P(q), then form A(q,h) for each q,h"
+      },
+      "OBJECT": {
+        "result": "TYPED_ATTACHMENT_NOT_FINAL_ENDPOINT",
+        "attachment_key": "A(q,h)=Tot(P(q) tensor J_h(F)) with production labels, Schreyer roles, and Hasse levels",
+        "missing_key": "actual endpoint [P_N C_N;0 R_N] with scalar evaluation and weighted metric"
+      },
+      "LOCAL_MECHANISM": {
+        "result": "FUNCTORIAL_SUCCESS",
+        "proved": ["square_zero", "literal_adjacent_common_bulk", "fibrewise_Spencer_return", "typed_constant_augmentation"]
+      },
+      "LOCAL_GLOBAL_JOIN": {
+        "result": "CLOSED_COCYCLE_NOT_NULLHOMOTOPY",
+        "fact": "totalization makes the extension class closed, but vanishing in the Hom-complex cokernel is an additional theorem"
+      },
+      "QUANTITATIVE_LEDGER": {
+        "result": "HEIGHT_AFTER_RATIONAL_VANISHING_ONLY",
+        "fact": "attachment adds no basis-change denominator, but no norm bound can kill a nonsplit rational class"
+      },
+      "ACTIVE_CONSUMER": {
+        "result": "TYPED_AUGMENTATION_ACTIVE_SCALAR_CONSUMER_ABSENT",
+        "fact": "Aug_q is a genuine chain map preserving the labelled constant; kappa*Phi_q is generally nonzero"
+      },
+      "FAILURE_FEEDBACK": {
+        "result": "SURVIVING_HOMOLOGY_FIRST",
+        "counterexample": "P=(x), theta=d/dx, z=0, h=1 gives a coupling C not in im((X,Y)->P X+Y R) even over Q",
+        "repair_rule": "split surviving homology from contractible pairs; prove the induced coupling on homology is zero; contract only the acyclic pairs; then clear denominators and bound evaluation-compatible height"
+      },
+      "actual_coupling_interface_failure": {
+        "OBJECT": {
+          "result": "ACTUAL_COUPLING_UNDERDETERMINED",
+          "fact": "the emitted split prototype has C=0, while the same P,R,evaluation data admit compatible boundary and infinite-order alternative couplings; none is the missing actual C_N",
+          "forbidden_inference": "P,R,Smith data, and evaluation compatibility determine the post-common-bulk coupling"
+        },
+        "HOMOLOGY_CRITERION": {
+          "result": "EXACT_RATIONAL_TEST_AVAILABLE_NOT_YET_APPLIED",
+          "formula": "L_P C K_R=0",
+          "meaning": "C lies in P Mat + Mat R over Q iff its induced map ker(R)->coker(P) vanishes",
+          "ordering": "apply only after the actual typed C is emitted; solve integral Smith/height equations only after this rational test vanishes"
+        },
+        "ACTIVE_CONSUMER": {
+          "result": "BLOCKED_BEFORE_POST_COMMON_BULK_OBJECT",
+          "earliest_missing": "typed literal-to-actual based chain comparison J1/J0",
+          "types": [
+            "J1: literal repaired T1 -> actual role-labelled total T1",
+            "J0: literal repaired T0 -> actual role-labelled total T0"
+          ],
+          "identities": [
+            "d_actual J1 = J0 d_literal",
+            "lambda_actual J0 = lambda_literal",
+            "J0/J1 commute with q_left -> q_right window inclusion"
+          ]
+        },
+        "NEXT_INTERFACE_CONTRACT": {
+          "result": "J0_J1_THEN_SURVIVING_BASES_THEN_COUPLING",
+          "sequence": [
+            "emit sparse integer J0/J1 in the declared ordered bases",
+            "verify chain, evaluation, and adjacent-window identities",
+            "emit surviving T0/T1 bases after literal common-bulk cancellation",
+            "form P=p_raw d i_raw, C=p_raw d i_E, R=p_E d i_E without choice",
+            "test L_P C K_R=0 over Q",
+            "only then seek an integral evaluation-compatible bounded nullhomotopy"
+          ]
+        }
+      }
+    },
+    "evidence": [
+      "RH-GENERIC-LCI-CONORMAL-MIGRATION-AUDIT.md",
+      "T4-GENERIC-LCI-CONORMAL-HASSE-BRIDGE.md",
+      "T4-GENERIC-LCI-INTEGRAL-DESCENT-AUDIT.md",
+      "T4-GLOBAL-SATURATED-RESOLUTION-DESCENT-AUDIT.md",
+      "T4-GLOBAL-RESOLUTION-PRODUCTION-ATTACHMENT.md",
+      "T4-EVALUATION-COMPATIBLE-AUGMENTED-NULLHOMOTOPY-AUDIT.md",
+      "T4-ACTUAL-COUPLING-EXTRACTION-AUDIT.md",
+      "T4-SURVIVING-HASSE-HOMOLOGY-CRITERION.md",
+      "T4-POST-COMMON-BULK-INCIDENCE-SCHEMA.md",
+      "T4-IFA-S-LOCALIZED-REES-LEDGER.md",
+      "SCHANUEL-COMMONROY-FIRST-BLOCKER-AUDIT.md"
+    ],
+    "status_changes": [],
+    "crc1_subfields_newly_closed": []
+  },
+  "persistent_jet_saturation_feedback": {
+    "OBJECT": "complete repaired R image lattice, not only the five-row collar projection",
+    "LOCAL_MECHANISM": "canonical image saturation inside the literal evaluation kernel",
+    "QUANTITATIVE_LEDGER": "exact order 8 for all q>=1, owned once by B_sat/B",
+    "FAILURE_FEEDBACK": "formal unit corner is outside the existing geometric incidence closure",
+    "CONDITIONAL_ALTERNATIVE": "Cone(3 id_Keval) kills finite 2-primary only after same-object derived-mod-3 consumer factorization",
+    "OPEN": ["actual_coordinate_saturated_H0_identification"],
+    "STATUS_CHANGE": false,
+    "evidence": [
+      "T4-MINIMAL-ODD-CORNER-INCIDENCE-AUDIT.md",
+      "T4-PERSISTENT-JET-SATURATION-ABSORPTION-AUDIT.md",
+      "T4-MOD2-CORNER-EXTERNAL-MECHANISM-AUDIT.md"
+    ]
+  },
+  "t2_seven_layer_lattice_bundle_feedback": {
+    "OBJECT": "moving 45-dimensional integral lattice bundle with seven transported layers",
+    "LOCAL_GLOBAL_JOIN": "shared-mode transition is identity in transported bases and Gram pullback is exact",
+    "NO_GO": "one fixed invariant full lattice is impossible because determinant exponent 117 is nonintegral at j=3",
+    "COMPRESSION": "the all-B 45x210 rank problem reduces to rank [T_B;K_B]=10 and is closed by one odd chart plus a fixed 45-chart even cover",
+    "PROVED_SCOPE": "all-B total defect rank 28, primitive attachment, and seven-layer projection ranks (4,9,9,13,5,4,1)",
+    "PLUCKER_REDUCTION": "seven layer incidence follows from p01*p23*p24*p47 != 0 on the two-dimensional annihilator",
+    "PLUCKER_THEOREM": "odd/even exact factorization plus shifted coefficient positivity proves all-B nonvanishing without finite samples",
+    "OPEN": ["changing_mode_attachment", "cap_to_bottom_energy"],
+    "STATUS_CHANGE": false,
+    "evidence": [
+      "T2-LOCAL-PRIMITIVE-LATTICE-NORMALIZATION.md",
+      "T2-SEVEN-LAYER-INTEGRAL-LATTICE-BUNDLE-AUDIT.md",
+      "T2-ALL-PARITY-LOCAL-WEIGHTED-TERMINAL.md",
+      "T2-DEFECT-ALL-B-RANK28-ATTACHMENT.md",
+      "T2-DEFECT-SEVEN-LAYER-PLUCKER-REDUCTION.md",
+      "T2-DEFECT-SEVEN-LAYER-PSI-THEOREM.md",
+      "T2-WEIGHTED-ASSEMBLY-ADJACENT-WINDOW.md"
+    ]
+  },
+  "actual_rho_feedback": {
+    "POSITIVE_SUBCLASS": "integral monic Groebner plus window-strict Schreyer plus split four-face",
+    "SUBCLASS_RESULT": "bar rho is identity with all Smith factors 1",
+    "FULL_CONORMAL_BARRIER": "lambda*d1 has 24 nonzero entries and content 3 on the 144x1164 endpoint",
+    "NEXT_TYPED_BLOCK": "rho_0*d_1=delta_G*rho_1 with G1, delta_G, rho1",
+    "EVALUATED_TARGET_RESULT": "minimal primitive target Z--3-->Z with rho1=lambda*d1/3 is closed",
+    "EVALUATED_TARGET_BOUNDARY": "H0=Z/3, so it does not replace torsion-free actual-coordinate rho",
+    "OWNER_RULE": "Bsat/B and L_T/rho(C0) remain distinct",
+    "STATUS_CHANGE": false,
+    "evidence": [
+      "T4-CANONICAL-SATURATED-H0-ACTUAL-COORDINATE-IDENTIFICATION-AUDIT.md",
+      "T4-ACTUAL-RHO-MONIC-PRODUCT-SUBCLASS-AND-CONORMAL-BARRIER.md",
+      "T4-ACTUAL-CONORMAL-MINIMAL-DEGREE1-TARGET.md",
+      "T4-RESIDUAL-EIGHT-OWNER-PROPAGATION-AUDIT.md"
+    ]
+  },
+  "actual_weighted_interface_feedback": {
+    "EVALUATION_CONTENTS": "actual=3, raw_T2=1",
+    "MINIMAL_TARGET_MAP": "Cone(3)->Cone(1) with (F1,F0)=(3,1)",
+    "EXACT_IDENTITY": "eta_raw*S_raw=3*eta_actual",
+    "TORSION_FREE_RHO_REPLACED": false,
+    "FIRST_INTERNAL_T2_BLOCK": "weighted assembly A_N plus positive kernel complement",
+    "FIRST_EXTERNAL_BLOCKS": "S_N,T_N,J_N plus target-cone map F_N",
+    "METRIC_NOT_DETERMINED_COUNTEREXAMPLE": "same integral raw map with I versus 2I changes leverage by factor 2",
+    "ADJACENT_ASSEMBLY_RESULT": "G_F=A^T G_W A+K with ker A equal to invisible stabilization",
+    "ENERGY_PARADIGM": "cap-to-bottom multiplicative transport is replaced by an additive metric-defect telescope",
+    "ACTUAL_STABILIZED_SOURCE_IDENTIFIED": false,
+    "ADJACENT_EXTERNAL_POSITIVE_RESULT": "fixed-window S,T,J,F plus rho, evaluation, and Gram squares close simultaneously",
+    "ADJACENT_EXTERNAL_OBSTRUCTION": "rho_1 I_0=0 forces every commuting J_01=0",
+    "STATUS_CHANGE": false,
+    "evidence": [
+      "T4-ACTUAL-TO-WEIGHTED-GRAM-TYPED-INTERFACE.md",
+      "T2-WEIGHTED-ASSEMBLY-ADJACENT-WINDOW.md",
+      "T4-ADJACENT-EXTERNAL-TYPED-DIAGRAM.md"
+    ]
+  },
+  "stable_coordinate_and_rees_feedback": {
+    "LITERAL_TRANSITION": "zero on the saturated free quotient",
+    "RECENTERED_TRANSITION": "diagonal shift gives primitive J=I2 and exact Gram restriction",
+    "EVALUATION_COST": "multiplication by 3 in degrees 0 and 1",
+    "SCOPE_BOUNDARY": "the recentered shift alone does not preserve the literal left boundary",
+    "LEFT_COLLAR_REPAIR": "fixed integral elimination gives Phi_(q+1)~I4+Phi_q, P_(q+1)~I4+P_q, and a1_(q+1)~3I4+a1_q with only zero source tails",
+    "LEFT_COLLAR_NO_TAIL": "B ker(A)=A X and B X=0; residual extension class is zero",
+    "COLLAR_OWNER": "actual Smith (3,3,3,3), local index 3^4, must be assigned once to the existing conormal/finite owner",
+    "SUPPLIER_CONTRACT": "StableReesCokernelTail SR1--SR6",
+    "POSITIVE_INSTANCE": "p=(Y-X^2) has t-torsion-free monic strict tail, unimodular split, primitive transitions, and height zero",
+    "ACTUAL_PRODUCTION": "PARTIAL: fixed Rees object, t-colon proof, strict chain-valued augmentation, left collar, and Roy metric remain missing",
+    "STATUS_CHANGE": false,
+    "evidence": [
+      "T4-STABLE-COORDINATE-TRANSITION.md",
+      "T4-FIXED-LEFT-COLLAR-ELIMINATION.md",
+      "STABLE-REES-COKERNEL-TAIL-CONTRACT.md"
+    ]
+  },
+  "actual_collar_owner_feedback": {
+    "FIXED_SYMBOL": "M(t)=A+tB is split-surjective because two maximal minors differ by 1",
+    "ACTUAL_REES_COKERNEL": "(Z/3)[t]^4, t-torsion-free but not a free integral tail",
+    "RELATIVE_STEP": "Cone(3I4), adding exact 3-length 4 per window",
+    "ENDPOINT_POTENTIAL": "Psi_q=(4q+6)log(3) telescopes locally but remains Theta(q)",
+    "NO_GO": "unimodular changes and distinguished triangles cannot turn the actual Smith cost into O(1)",
+    "OPEN": ["subcritical_actual_q_of_N", "same_basis_metrized_actual_collar_cancellation"],
+    "STATUS_CHANGE": false,
+    "evidence": ["T4-ACTUAL-COLLAR-ONCE-PAID-OWNER.md"]
+  },
+  "t2_actual_exterior_method_feedback": {
+    "TYPE_CORRECTION": "the 45-dimensional seven-layer object is a Pluecker exterior state, not a linear observation of the raw coefficient source",
+    "CORRECT_CHAIN": "det S_top(B) -> wedge4 -> D_B -> wedge2 -> true changing-mode second compounds -> beta_B -> Q",
+    "METRIC_PARADIGM": "restrict compound Grams to the actual image line and use Phi_k=(1/2)log q_k",
+    "EXACT_TELESCOPE": "the complete line-map norm squared is |Delta_B|^2/q_top",
+    "NO_GO": "termwise ambient Loewner positivity is impossible because every legal changing-mode transfer has an expanding exterior direction",
+    "OPEN": ["central_actual_line_nonvanishing", "bottom_closure_nonvanishing", "reciprocal_height", "full_raw_source_transverse_complement"],
+    "STATUS_CHANGE": false,
+    "evidence": [
+      "T2-ACTUAL-SOURCE-TO-STATE-TYPING-AUDIT.md",
+      "T2-ACTUAL-EXTERIOR-DETERMINANT-LINE-CHAIN.md"
+    ]
+  },
+  "t2_central_transversality_feedback": {
+    "EXACT_REDUCTION": "D_B tau_B !=0 iff rank(K_B U_B)=2 for the actual moving four-plane",
+    "UNIFORM_SCOPE": "the reduction is all-B; nonvanishing itself is not",
+    "FINITE_REGRESSION": "B=5..12 is nonzero and projectively matches the actual post-defect plane, regression only",
+    "NO_GO": "ambient rank28 plus quotient rank2 and terminal rank4 do not imply actual-line survival",
+    "OPEN": ["all_parameter_actual_vertical_Pluecker_orbit_transversality"],
+    "STATUS_CHANGE": false,
+    "evidence": ["T2-ACTUAL-CENTRAL-TRANSVERSALITY-FIRST-OPEN-POINT.md"]
+  },
+  "t2_bottom_closure_height_feedback": {
+    "BOTTOM_NORMAL_FORM": "c_B G_t^-1 K=diag(t^-2,t)F with fixed rank-two F",
+    "PRIMITIVE_CONTENT": "-2/81 on B=1 mod 3 and -2/243 otherwise",
+    "HEIGHT_RESULT": "nonzero Delta_B automatically has reciprocal bound exp(-O(B log(B+1)))",
+    "TYPE_OF_REMAINING_GATE": "nonvanishing, not reciprocal height",
+    "MINIMAL_THEOREM": "central survival and fixed-Schubert transversality det(F Z_B)!=0 for the actual parity-dependent orbit",
+    "STATUS_CHANGE": false,
+    "evidence": ["T2-BOTTOM-CLOSURE-NONVANISHING-HEIGHT-AUDIT.md"]
+  },
+  "rh_a15_weighted_assembly_method_refinement": {
+    "GENERAL_GRAM": "G=sum A_s^T H_s A_s+C^T C",
+    "POSITIVE_DEFINITE_IFF": "ker A intersect ker C=0",
+    "JOINT_ENERGY": "trace G=sum trace(H_s A_s A_s^T)+norm_HS(C)^2",
+    "ONCE_PAID_OWNER": "one primitive determinant line and endpoint-potential DET-COCYCLE",
+    "FINITE_INFINITE_IDENTITY": "det(S^T G S)=det(S)^2 det(G)",
+    "CURRENT_SCOPE": "TOY_CONTRACT_ONLY_NOT_T2_T4_RH_OR_SCHANUEL",
+    "evidence": [
+      "RH-A15-WEIGHTED-ASSEMBLY-KERNEL-COMPLEMENT-THEOREM.md"
+    ]
+  },
+  "open_targets": ["universal_actual_saturated_endpoint", "node_unfolded_controlled_fold_comparison", "same_object_weighted_gram_bridge", "active_gate_i_consumer"],
+  "crc1": "OPEN",
+  "gate_i": "OPEN",
+  "schanuel_proved": false,
+  "completion_claim": false
+}

@@ -1,0 +1,114 @@
+{
+  "audit": "T4 complete signed differential node incidence",
+  "date": "2026-11-26",
+  "global_all_window_matrix_emitted": false,
+  "actual_full_differential_roy_node_preserving_verified": false,
+  "literal_node_grading_required_for_raw_roy_smallness": false,
+  "raw_folded_evaluation_B_raw_is_subcritical": true,
+  "remaining_roy_halo_term": "H_change(N) from the augmented endpoint comparison",
+  "finite_actual_endpoint_emitted": true,
+  "finite_prototype_extrapolated": false,
+  "blocks": [
+    {
+      "id": "production_map",
+      "input_label": "(s,m,k)",
+      "output_label": "(t,j,r)",
+      "node_effect": "source orbit mode m has no identically typed target field; coefficients can occupy several colours j",
+      "order_shift": "support has 0<=t-s<=r and 0<=r-(t-s)<=k",
+      "height": "(R+1)(B+1)^E*2^((M-1)B)*max(1,M+E-2)^R",
+      "scope": "exact formula on arbitrary finite cutoffs",
+      "status": "NODE_EQUALITY_UNTYPED",
+      "evidence": [
+        "computations/t4_production_conormal_window_embedding.py:57-96",
+        "T4-JOINT-GROWTH-HEIGHT-LEDGER.md:5-25"
+      ]
+    },
+    {
+      "id": "spencer_arrow",
+      "input_label": "(s,m,k)",
+      "output_label": "(s-1,m,k-1)",
+      "node_effect": "preserves orbit mode m",
+      "order_shift": "Euler/Roy jet -1",
+      "height": "absolute coefficient sk; logarithmic height O(log(qE))",
+      "scope": "one displayed support component on all production labels",
+      "status": "NODE_PRESERVING_COMPONENT_ONLY",
+      "evidence": [
+        "computations/t4_production_conormal_window_embedding.py:135-151",
+        "T4-ALL-ORDER-HASSE-TOTALIZATION-METHODOLOGY.md:174-205"
+      ]
+    },
+    {
+      "id": "relation_resolution",
+      "input_label": "(production label, homological role)",
+      "output_label": "(same production label, lower role), except endpoint composition through Phi",
+      "node_effect": "finite copies are label-local; endpoint inherits production typing; arbitrary outer node copies not emitted",
+      "order_shift": "role shift only before Hasse prolongation",
+      "height": "fixed relation constants locally; prolonged bound is recorded in the Hasse block",
+      "scope": "one finite two-generator packet plus abstract arbitrary fixed resolution theorem",
+      "status": "FINITE_LOCAL_GLOBAL_OPEN",
+      "evidence": [
+        "computations/t4_actual_labelled_multigenerator_four_face.py:72-93",
+        "T4-ARBITRARY-RESOLUTION-HASSE-PROLONGATION-THEOREM.md:45-79"
+      ]
+    },
+    {
+      "id": "hasse_prolongation",
+      "input_label": "(resolution basis column,b) in a fixed direction copy",
+      "output_label": "(resolution basis row,r) in the same fixed direction copy",
+      "node_effect": "preserves an outer direction key only when assembly supplies block-diagonal copies",
+      "order_shift": "r-b with 0<=b<=r<=h",
+      "height": "O_p(h log(M+1)+h+log(h+1)) logarithmically",
+      "scope": "arbitrary fixed resolution; finite strict all-window assembly not supplied",
+      "status": "WITHIN_COPY_CLOSED_GLOBAL_ASSEMBLY_OPEN",
+      "evidence": [
+        "computations/t4_arbitrary_resolution_hasse_prolongation.py:22-29",
+        "T4-ARBITRARY-RESOLUTION-HASSE-PROLONGATION-THEOREM.md:1-79"
+      ]
+    },
+    {
+      "id": "four_face_split",
+      "input_label": "(channel in {multiplier,jet}, 2x2 cell), tensored with A label",
+      "output_label": "shifted/lower/upper face cell, with A label unchanged on K component",
+      "node_effect": "prototype K factor has no orbit mode, colour or evaluation-node label",
+      "order_shift": "active window coordinate +1; total homological degree -1",
+      "height": "unit K coefficients; total column combines one K and one A block",
+      "scope": "one finite split prototype and one finite signed tensor endpoint",
+      "status": "FINITE_PROTOTYPE_ONLY",
+      "evidence": [
+        "computations/crc_wmtt_four_face_totalization.py:42-103",
+        "computations/t4_actual_labelled_multigenerator_four_face.py:96-135"
+      ]
+    },
+    {
+      "id": "evaluation_augmentation",
+      "input_label": "(t,j,r)",
+      "output_label": "scalar functional keyed by fixed (u0,j0,r0)",
+      "node_effect": "selects colour/ordinary-jet channel; after Phi depends on original m but does not type m as target node",
+      "order_shift": "selects r=r0; no chain-degree differential",
+      "height": "O((q+A) log max(1,abs(u0)))",
+      "scope": "finite identity and endpoint; arbitrary-relation/all-window descent open",
+      "status": "FINITE_CLOSED_GLOBAL_DESCENT_OPEN",
+      "evidence": [
+        "computations/t4_actual_evaluation_row_intertwining.py:24-48",
+        "computations/t4_actual_evaluation_row_intertwining.py:55-129"
+      ]
+    }
+  ],
+  "literal_nodewise_globalization_interface": [
+    "global_basis_schema_with_distinct_mode_colour_and_EvalKey",
+    "complete_sparse_integer_matrices_with_block_owner",
+    "evaluation_augmentation_epsilon_and_epsilon_D1_zero",
+    "per_edge_node_order_height_ledger_and_all_path_bounds",
+    "all_window_quantifiers_and_same_object_consumer_witness"
+  ],
+  "open_statuses": [
+    "COMPLETE_ALL_WINDOW_SIGNED_GLOBAL_MATRICES",
+    "SEMANTIC_EVALKEY_ON_EVERY_ACTUAL_CELL",
+    "ALL_PATH_ROY_NODE_JET_HEIGHT_LEDGER",
+    "ACTUAL_FULL_DIFFERENTIAL_ROY_NODE_PRESERVING",
+    "AUGMENTED_ENDPOINT_H_CHANGE_SUBCRITICAL",
+    "CRC1_ROY_HALO",
+    "GATE_I",
+    "SCHANUEL"
+  ]
+}

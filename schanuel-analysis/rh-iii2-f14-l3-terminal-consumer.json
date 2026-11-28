@@ -1,0 +1,91 @@
+{
+  "audit": "F14 CovolumeBoundOfX to actual L3 terminal consumer",
+  "scope": "fixed 12-file direct source route",
+  "completion_claim": "NONE",
+  "f14_status": "NO_GO_TERMINAL_OMISSION",
+  "source_files": {
+    "LiftLambdaBound.lean": "8aac1d0317d0f51276607543ce498bfda8822c749ff2c7f2b609a227374b062a",
+    "CovolXOfSteps.lean": "9d8da62e3ed2411919f408989d3669dd0a6987784eaf48134b3eae23f71af237",
+    "EventualL3OfCovolume.lean": "529d74b95e26bfa671c49c77e5a673b17525b37b432edf9ca9996f22874bd443",
+    "SummandFunctionalBound.lean": "78d7946352bc466603729067ee67fc72cb25eee63e49b03b33d57704892e0a0d",
+    "LinkedBundlesL3OfOpen.lean": "994002184ce4dd74f9e42c6c3ddd03506318d06c90563f067f7a7645c11b4be1",
+    "GeometricWeakTies.lean": "ebe211a395052a61b21567e541cc16d3134ab0859836fc64547cb1551f40ea3b",
+    "TupAllUsedAtPart.lean": "6b0139f11e019084574475b0de18fdbf9189914e9971d3c6738f43b71b1cca1b",
+    "RowRRowsOfParts.lean": "4cd867f27f57918cc7f8bc0116145d59ddae14a33c556edefb065fe7e2cd9e9f",
+    "CountsIrreducibilityConstants.lean": "cc1d326460211f28efb4bee56763da2bdacd89abb5923233498864a1657767b6",
+    "ShapeOf.lean": "0221aa97d2dcd97d22cbace8af79ec5551e7291181269b45c93ea5e474ca421e",
+    "HefunFunTop.lean": "a0b8c2befa5b10e67902c9ff6065de1bc57bb99e77c56fc68d695608171821a0",
+    "SiegelEisensteinSecondTermHypotheses.lean": "797a6b9654629bd13b769a6c9c1d7b164722e913b21d0958010eead98df5d054"
+  },
+  "direct_route": [
+    {
+      "id": "L01",
+      "declaration": "CovolumeBoundOfX",
+      "evidence": "one outer C0 and an EventuallyAtAllPoints family of pointwise L3 bounds",
+      "aggregation": "none"
+    },
+    {
+      "id": "L02",
+      "declaration": "covolX_of_lift_bounds_and_coreLe",
+      "evidence": "chooses C1+C2+1 and max x0 x1 outside the row index",
+      "aggregation": "no explicit row sum or row-count multiplier"
+    },
+    {
+      "id": "L03",
+      "declaration": "eventual_L3_of_covolume_alt",
+      "evidence": "transports the same pointwise L3 proposition into summandL3Bound",
+      "aggregation": "none"
+    },
+    {
+      "id": "L04",
+      "declaration": "linked_bundles_l3_of_open_alt / CovolumeBoundThirdPlaceSeries",
+      "evidence": "wraps the eventual L3 proposition in a row condition",
+      "aggregation": "none"
+    },
+    {
+      "id": "L05",
+      "declaration": "row_rRows_stage0_alt",
+      "evidence": "passes hL3 and hMi as separate hypotheses to row_rRows_of_parts_alt",
+      "aggregation": "none"
+    },
+    {
+      "id": "L06",
+      "declaration": "row_rRows_of_parts_alt",
+      "evidence": "constructs each row record with covol := hL3 ... i and miStar := hM ... i",
+      "aggregation": "threshold maxima only; no L3 sum"
+    },
+    {
+      "id": "L07",
+      "declaration": "IndefiniteRealisationConstantBounds / ShapeOf / HefunFunTop",
+      "evidence": "covol and miStar remain independent fields and are repackaged downstream",
+      "aggregation": "no chain composition certificate"
+    },
+    {
+      "id": "L08",
+      "declaration": "nonempty_hyps_definite_side_of_closed_bound",
+      "evidence": "the theorem-level final route passes hL3 into hypotheses_nonempty_of_unramified_exponents_alt",
+      "aggregation": "no terminal m(X) substitution"
+    }
+  ],
+  "chain_composition_certificate": {
+    "chain_indexed_determinant_line": "OPEN_ABSENT",
+    "mX_bound": "OPEN_ABSENT",
+    "cross_cover_metric_normalization": "OPEN_ABSENT",
+    "joint_energy": "OPEN_ABSENT",
+    "terminal_estimate_after_mX_substitution": "OPEN_ABSENT",
+    "once_paid_charge_owner": "OPEN_ABSENT"
+  },
+  "proved_boundaries": {
+    "common_outer_threshold": true,
+    "pointwise_row_L3": true,
+    "actual_record_consumer_located": true,
+    "explicit_row_multiplier_on_direct_route": false,
+    "lossless_full_tower_composition": false
+  },
+  "no_go": [
+    "A maximum of eventual thresholds is not a determinant-line composition or joint-energy theorem.",
+    "Independent covol and miStar fields do not bind L3 cost to row multiplicity or prove once-paid charging.",
+    "The absence of an explicit multiplier on the direct route does not prove lossless composition across the full cover tower.",
+    "No downstream L3 sum was found on this fixed direct route, so inventing a row multiplier would also be unsupported."
+  ]
+}

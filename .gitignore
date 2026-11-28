@@ -1,0 +1,24 @@
+# Publish the reproducible Schanuel research package, not local corpora or
+# third-party source mirrors kept beside it.
+/*
+!/.gitignore
+!/README.md
+!/schanuel-analysis/
+
+# Local databases and generated runtime output.
+/schanuel-analysis/**/*.sqlite
+/schanuel-analysis/**/*.sqlite-*
+/schanuel-analysis/**/*.log
+/schanuel-analysis/**/*.out
+/schanuel-analysis/**/*.pkl
+/schanuel-analysis/tmp/
+/schanuel-analysis/.pytest_cache/
+/schanuel-analysis/__pycache__/
+/schanuel-analysis/**/__pycache__/
+/schanuel-analysis/**/*.pyc
+
+# Downloaded/reference material is cited from the reports and is not part of
+# the authored proof package.
+/schanuel-analysis/external-deps/
+/schanuel-analysis/literature/*
+!/schanuel-analysis/literature/README.md

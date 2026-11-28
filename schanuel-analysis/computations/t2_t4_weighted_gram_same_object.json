@@ -1,0 +1,78 @@
+{
+  "audit": "T2 weighted Gram to T4 actual quotient same-object bridge",
+  "date": "2026-11-26",
+  "overall": "NO_GO_MISSING_OBJECT",
+  "finite_raw_packet": {
+    "status": "CLOSED_INDEX_3_ISOGENY",
+    "t4_map_shape": [144, 1164],
+    "t4_constant_image_generator": 3,
+    "t2_raw_constant_image_generator": 1,
+    "rank_one_quotient_index": 3,
+    "raw_t2_leverage": "32317/2337",
+    "actual_pullback_quotient_gram": "96951/779",
+    "standard_actual_euclidean_quotient_gram": "32317/46740",
+    "source_isogeny_forward_one_norm": 10,
+    "source_isogeny_inverse_one_norm": 4,
+    "inverse_denominator": 3,
+    "transverse_determinant_is_charge": false
+  },
+  "weighted_bridge_fields": [
+    {
+      "field": "integral_quotient",
+      "status": "OPEN",
+      "reason": "T2 local terminal four-bundle has no based saturated integral rank-one quotient"
+    },
+    {
+      "field": "basis",
+      "status": "OPEN",
+      "reason": "finite raw S does not map the falling/flag/mode/colour frame to the actual all-window endpoint"
+    },
+    {
+      "field": "metric",
+      "status": "OPEN",
+      "reason": "no explicit G_T2,N on the actual stabilized source and no weighted pullback identity"
+    },
+    {
+      "field": "filtration",
+      "status": "OPEN",
+      "reason": "no filtered map carries the complete 28-dimensional seven-layer defect image to P_N,C_N,R_N"
+    },
+    {
+      "field": "quantifiers",
+      "status": "OPEN",
+      "reason": "forall B>=5 local T2 is not composed with a uniform forall N,p actual endpoint; existing T4 packet is fixed q=2,A=1,B=1,L=2,K=3"
+    },
+    {
+      "field": "charge_owner",
+      "status": "OPEN",
+      "reason": "no common ledger factors the local weighted transition and actual endpoint transition without duplication"
+    }
+  ],
+  "metric_nonidentifiability": {
+    "same_integral_map_and_smith_data": true,
+    "constant_block_weight_2_doubles_leverage": true
+  },
+  "quantifier_prefixes": {
+    "t2_local": "forall B>=5",
+    "t4_actual_evidence": "one fixed q=2,A=1,B=1,L=2,K=3 packet",
+    "required": "forall fixed admissible p, exists N0(p), forall N>=N0(p)"
+  },
+  "charge_owners": {
+    "finite_raw": "original T4 a=3/D_fin",
+    "archimedean_raw": "explicit pullback S",
+    "forbidden_duplicate": "3^18 transverse full-source determinant",
+    "weighted_global_owner": null
+  },
+  "minimal_new_lemma": {
+    "name": "WeightedTerminalActualQuotientBridge",
+    "mandatory_clauses": [
+      "actual_and_t2_augmented_saturated_endpoints",
+      "constant_and_evaluation_preserving_controlled_isogeny",
+      "exact_weighted_gram_pullback",
+      "complete_seven_layer_filtered_compatibility",
+      "uniform_N_p_parameter_assignment_and_subcritical_bounds",
+      "disjoint_once_paid_charge_owner_equation"
+    ]
+  },
+  "gate_i_closed": false
+}

@@ -1,0 +1,156 @@
+{
+  "catalog": "RH failure and repair methodology",
+  "date": "2026-11-26",
+  "coverage": "PARTIAL_COVERAGE",
+  "rh_completion_claim": "NONE",
+  "schanuel_completion_claim": "NONE",
+  "patterns": [
+    {
+      "id": "P01",
+      "symptom": "import or compatible declaration is credited as active proof use",
+      "wrong_abstraction": "module reachability equals consumer edge",
+      "minimal_counterexample": "link_alt and link_alt_alt_bis are parallel providers; LinkS has no recorded adapter to A4 Row/VWin",
+      "repair_interface": "ActiveConsumerSlice",
+      "machine_certificates": ["computations/rh_f13_o2_trace_to_a4_route.py", "computations/rh_end_to_end_failure_dag_a8.py"],
+      "schanuel_value": "raw theorem or box availability cannot replace actual endpoint consumption",
+      "status": "EXCLUDED_RULE"
+    },
+    {
+      "id": "P02",
+      "symptom": "absence of explicit field projection is read as dead",
+      "wrong_abstraction": "text projection is the only consumption channel",
+      "minimal_counterexample": "D7-to-XV coercion and Closed.and higher-order use; scoped True/trivial is the valid dead witness",
+      "repair_interface": "HiddenChannelCertificate",
+      "machine_certificates": ["computations/rh_hidden_channel_interface_audit_batch1.py"],
+      "schanuel_value": "implicit basis or Hasse data consumption requires normalized consumer evidence",
+      "status": "EXCLUDED_RULE"
+    },
+    {
+      "id": "P03",
+      "symptom": "strong signature premises receive proof credit",
+      "wrong_abstraction": "signature premise equals normalized body dependency",
+      "minimal_counterexample": "field_of_starFull_alt uses only H; carU_of_finite_gl_recT returns h",
+      "repair_interface": "AssumptionUseCertificate",
+      "machine_certificates": ["computations/rh_published_input_semantic_audit_a7.py"],
+      "schanuel_value": "unused hypotheses in literature wrappers cannot supply smallness or nonvanishing",
+      "status": "FALLBACK_TO_SUBSTANTIVE_SUPPLIER"
+    },
+    {
+      "id": "P04",
+      "symptom": "advertised theorem name is trusted without normalized type",
+      "wrong_abstraction": "name equals intended proposition and model",
+      "minimal_counterexample": "siegelEisensteinSimplePole slot is UnusedSlot72=True with body trivial",
+      "repair_interface": "PublishedInputSemanticCertificate",
+      "machine_certificates": ["computations/rh_published_input_semantic_audit_a7.py"],
+      "schanuel_value": "period labels never replace exact quantifiers and model",
+      "status": "MISMATCH"
+    },
+    {
+      "id": "P05",
+      "symptom": "same name, rank or abstract isomorphism is treated as same object",
+      "wrong_abstraction": "shape equality equals based object identity",
+      "minimal_counterexample": "K_ROW definitionally equals aliases but differs from K_VWIN; E03 lacks parameter and cost reconciliation",
+      "repair_interface": "ObjectKeyTransportCertificate",
+      "machine_certificates": ["computations/rh_top_chain_object_key_audit_batch1.py"],
+      "schanuel_value": "same Smith rank is not same saturated weighted quotient",
+      "status": "OPEN_TRANSPORT"
+    },
+    {
+      "id": "P06",
+      "symptom": "separate source, compiled, axiom and semantic facts are joined by FQN",
+      "wrong_abstraction": "name alignment equals artifact-key alignment",
+      "minimal_counterexample": "A6 has ten source/membership/semantic rows but zero fully joined rows",
+      "repair_interface": "FourLedgerArtifactJoinCertificate",
+      "machine_certificates": ["computations/rh_four_ledger_artifact_join_audit.py"],
+      "schanuel_value": "experiments, documents and formal artifacts need one versioned object key",
+      "status": "OPEN_ARTIFACT_JOIN"
+    },
+    {
+      "id": "P07",
+      "symptom": "equal numerical factors are merged or exact identities are charged",
+      "wrong_abstraction": "numeric equality equals typed origin and owner",
+      "minimal_counterexample": "five distinct I2 factor-two owners; sum_cut is exact zero-cost",
+      "repair_interface": "TypedCharge",
+      "machine_certificates": ["computations/rh_i2_active_fourier_consumer_audit.py", "computations/rh_global_charge_owner_audit.py"],
+      "schanuel_value": "denominator, Gram and halo costs remain separately typed",
+      "status": "EXCLUDED_RULE"
+    },
+    {
+      "id": "P08",
+      "symptom": "one record containing several bounds is treated as one majorant",
+      "wrong_abstraction": "interface synchronization equals provider identity",
+      "minimal_counterexample": "LinkS fields have different providers; only OOLintSumC has genuine shared majorant projections",
+      "repair_interface": "ProviderTypedBudgetGraph",
+      "machine_certificates": ["computations/rh_ii4_seven_asset_audit.py", "computations/rh_ii4_quant_rate_reconciliation.py"],
+      "schanuel_value": "smallness, saturation, torsion and metric are distinct endpoint budgets",
+      "status": "PARTIAL_PROVIDER_CLOSURE"
+    },
+    {
+      "id": "P09",
+      "symptom": "no local row multiplier is read as no global tower loss",
+      "wrong_abstraction": "local syntax absence equals global composition theorem",
+      "minimal_counterexample": "covol and miStar remain separate and all six ChainCompositionCertificate fields are absent",
+      "repair_interface": "ChainCompositionCertificate",
+      "machine_certificates": ["computations/rh_iii2_f14_l3_terminal_consumer_audit.py"],
+      "schanuel_value": "nodewise Roy smallness needs a chain-level once-paid owner",
+      "status": "OPEN_TERMINAL_OMISSION"
+    },
+    {
+      "id": "P10",
+      "symptom": "local supplier existence is read as terminal binding",
+      "wrong_abstraction": "provider theorem equals provider-to-consumer occurrence",
+      "minimal_counterexample": "I2 lacks actual ch_top-to-ch_core family callsite and A4 Count edge",
+      "repair_interface": "TerminalBindingCertificate",
+      "machine_certificates": ["computations/rh_i2_active_fourier_consumer_audit.py", "computations/rh_f13_o2_trace_to_a4_route.py"],
+      "schanuel_value": "raw node and box support must remain separate from final H_change",
+      "status": "OPEN_TERMINAL_BINDING"
+    },
+    {
+      "id": "P11",
+      "symptom": "trace class, finite determinant or Smith length is treated as arithmetic determinant control",
+      "wrong_abstraction": "analytic summability equals adelic first-minimum theorem",
+      "minimal_counterexample": "RH trace-class corpus has no arithmetic Fredholm determinant and Smith length misses archimedean quotient norm",
+      "repair_interface": "ArithmeticNuclearSlopeDeterminant",
+      "machine_certificates": ["RH-INFINITE-DETERMINANT-TRANSFER-AUDIT.md", "computations/rh_failure_repair_methodology_catalog_audit.py"],
+      "schanuel_value": "weighted rank-one quotient and actual H_change cannot be bypassed",
+      "status": "OPEN_SOURCE_AUDIT_ONLY"
+    },
+    {
+      "id": "P12",
+      "symptom": "similar dimensions are cancelled without an exact sequence",
+      "wrong_abstraction": "dimension resemblance equals exact-cone Euler cancellation",
+      "minimal_counterexample": "III1 cancellation needs six-term exactness and degree-two surjectivity; otherwise a dual-Selmer correction remains",
+      "repair_interface": "ExactConeCertificate",
+      "machine_certificates": ["RH-III1-UNIFORM-SELMER-METHODOLOGY.md", "computations/rh_failure_repair_methodology_catalog_audit.py"],
+      "schanuel_value": "jet and syzygy bulk cancellation requires one based complex and homotopy",
+      "status": "SOURCE_METHODOLOGY_ONLY"
+    },
+    {
+      "id": "P13",
+      "symptom": "planned audits or potentially circular routes are labeled fallback",
+      "wrong_abstraction": "next certificate equals substantive supplier; local acyclicity equals global acyclicity",
+      "minimal_counterexample": "A8 has only F08-F10 substantive fallbacks while F02-F05,F13,F14,F16 remain uncovered",
+      "repair_interface": "TypedFailureDAG",
+      "machine_certificates": ["computations/rh_end_to_end_failure_dag_a8.py"],
+      "schanuel_value": "returning to RH research cannot create circular proof credit",
+      "status": "PARTIAL_DAG"
+    }
+  ],
+  "unreviewed_regions": [
+    "full_corpus_import_proofterm_and_fallback_reverse_reachability",
+    "all_large_record_fields_and_synthesized_instances",
+    "all_coercion_notation_defeq_and_higher_order_cross_module_channels",
+    "full_R0_R4_compiled_edge_axiom_object_hash_join",
+    "A2_constant_quantifier_order_and_full_A3_owner_closure",
+    "II4_bottom_quantitative_leaves_and_active_family_uniformity",
+    "III2_full_cover_tower_chain_composition",
+    "all_18_RH_method_packages_failure_branch_census",
+    "Schanuel_complete_H_change_weighted_Gram_Gate_I"
+  ],
+  "required_schanuel_layers": [
+    "RawSupportCertificate",
+    "ComplexCertificate",
+    "HChangeCertificate",
+    "MetricTerminalCertificate"
+  ]
+}

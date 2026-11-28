@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "audit_id": "A2_OUTER_QUANTIFIER_PREFIX",
+  "generated_date": "2026-11-26",
+  "source_commit": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+  "scope": {
+    "basis": "A4 active source spine",
+    "direction": "outer binder to inner binder",
+    "uniformization_policy": "A local forall-exists prefix is never rewritten as a global exists-forall prefix without an explicit finite or uniformly bounded provider.",
+    "mathematical_completion_claim": false
+  },
+  "source_files": [
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/Counts.lean", "sha256": "254c65905352f3e12e17dd89c95748a163c7b27eee2a79b377c7e7b8ca9e60ec"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean", "sha256": "a38e1c93e69db5d8538cf33af60182e5f987a25f06f0d52fbd62b5de6a714a4f"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean", "sha256": "73629ec4189b6264c37e6a256fc5c4628a464e945e9a6014f363bc870a99e4aa"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean", "sha256": "2c0ae2ecb17b92cc6a3b19e4f2c738e2cd5224a99ec109727f2dd99d299f7c3b"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/PointArith.lean", "sha256": "8bcd57954f60c32d7c382d3d17581de937f05f2b5b99ccf684a0e7a0bcdf0ebf"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean", "sha256": "51e41fce97664e333ff6e3915640b1a4fd9ca88e06ec39fdcc7d89e4ff2ba41f"},
+    {"path": "src/Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean", "sha256": "23f52b7e8f46e703f0428983b2bf61ef205d8586a6b884bb6687bdb3faa28067"},
+    {"path": "src/Development/AutomorphicArithmetic/CharacterBoxes/EveryCharacter.lean", "sha256": "2a269411aff2711f4da530d11f3c79306953f05f3ba03836a372ae2ebcf68158"},
+    {"path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean", "sha256": "1ba82b1ee50e261f5914b680779223630a825f7e59d9516326aea53010e9321e"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VwinOfRow.lean", "sha256": "6ed67bb113b3ba68a961a12419f14c05b26be6c644497eeeb5ac99ee5fb26f3c"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean", "sha256": "a1fe47ac97b276fc73d7468b2baa20cc2462a4c925ff286bac2a56d559b97965"},
+    {"path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVCore.lean", "sha256": "fb275ae19eddf088a310ae2883e09278886dbc3c8612b5ce0ffa32a355ebc885"}
+  ],
+  "canonical_prefixes": [
+    {"id": "P01", "declaration": "CountI", "prefix": ["forall character", "exists C,r1,r2", "forall matching host"], "constant_scope": "character-local, host-uniform", "status": "source_proved"},
+    {"id": "P02", "declaration": "CountII", "prefix": ["forall character", "exists C", "forall matching host"], "constant_scope": "character-local, host-uniform", "status": "source_proved"},
+    {"id": "P03", "declaration": "CountIII", "prefix": ["forall character", "exists C", "forall matching host"], "constant_scope": "character-local, host-uniform", "status": "source_proved"},
+    {"id": "P04", "declaration": "CountV", "prefix": ["forall character", "exists C", "forall matching host"], "constant_scope": "character-local, host-uniform", "status": "source_proved"},
+    {"id": "P05", "declaration": "CountVs", "prefix": ["forall character", "exists C", "forall matching host"], "constant_scope": "character-local, host-uniform", "status": "source_proved"},
+    {"id": "P06", "declaration": "CountZ", "prefix": ["forall character", "exists C", "forall matching host"], "constant_scope": "typed character-local; active proof visibly chooses C=0", "status": "source_proved"},
+    {"id": "P07", "declaration": "CountIV", "prefix": ["forall character", "forall component l,j", "component membership", "exists C", "forall matching host"], "constant_scope": "character-and-component-local, host-uniform", "status": "source_proved"},
+    {"id": "P08", "declaration": "SumIn", "prefix": ["forall character", "forall component l,j", "component membership", "exists C", "forall matching host"], "constant_scope": "character-and-component-local, host-uniform", "status": "source_proved"},
+    {"id": "P09", "declaration": "SumOut", "prefix": ["forall character", "exists C,r1,r2", "forall matching host"], "constant_scope": "character-local, host-uniform", "status": "source_proved"},
+    {"id": "P10", "declaration": "PointHV", "prefix": ["forall character", "forall component-index function j", "exists C,r1,r2", "forall matching host"], "constant_scope": "character-and-j-local, component-aggregated, host-uniform", "status": "source_proved"},
+    {"id": "P11", "declaration": "VWin", "prefix": ["forall character psi", "VWinAt psi 401"], "constant_scope": "no global witness exported", "status": "source_proved"},
+    {"id": "P12", "declaration": "VWinAt", "prefix": ["forall eps", "eps hypotheses", "forall exponent function e", "page condition", "exists J", "exists X0", "forall X>=X0", "forall q,d", "WinPair hypothesis", "exists Y", "forall x in range"], "constant_scope": "X0 is character-, eps-, and e-local; uniform only in later X,q,d,Y,x", "status": "source_proved"},
+    {"id": "P13", "declaration": "UpperTheory.EveryCharacter", "prefix": ["forall modulus N", "NeZero N", "forall Dirichlet character", "forall complex s", "right-half hypotheses", "LFunction nonzero"], "constant_scope": "consumer conclusion has no common C or X0 binder", "status": "source_proved"},
+    {"id": "P14", "declaration": "UpperTheory.FinalTheorems.everyCharacter_of_row", "prefix": ["row input", "construct VWin from that row", "return EveryCharacter"], "constant_scope": "row precedes all internal VWin witnesses", "status": "source_proved"}
+  ],
+  "dependency_dag": [
+    {"supplier": "CountII,CountV,CountVs,CountIV", "consumer": "SumIn", "aggregation": "C4 + 2*max(C2,max(C5,C6)) + 9 + l*character.modulus"},
+    {"supplier": "CountI,CountZ,CountII,CountIII", "consumer": "SumOut", "aggregation": "C1 + 3*max(CZ,max(C2,C3)) + 4; r1,r2 inherited from CountI"},
+    {"supplier": "SumIn,SumOut", "consumer": "PointHV", "aggregation": "finite component sum over Bchi(character), after character and j are fixed"},
+    {"supplier": "PointHV", "consumer": "ThmHV", "aggregation": "direct implication"},
+    {"supplier": "ThmHV,ThmBab", "consumer": "JointWin", "aggregation": "direct implication"},
+    {"supplier": "JointWin,ThmBcFree", "consumer": "VWin", "aggregation": "direct implication"},
+    {"supplier": "row", "consumer": "vwin_of_row", "aggregation": "row-dependent construction"},
+    {"supplier": "OpenLiteratureStatements,VWin", "consumer": "EveryCharacter", "aggregation": "direct implication"}
+  ],
+  "finite_aggregation_providers": [
+    {"id": "F01", "consumer": "SumIn", "family": "C2,C5,C6", "provider": "fixed three-element tuple", "operation": "nested max", "crosses_character": false, "status": "proved"},
+    {"id": "F02", "consumer": "SumOut", "family": "CZ,C2,C3 plus C1", "provider": "fixed four-branch tuple", "operation": "nested max and addition", "crosses_character": false, "status": "proved"},
+    {"id": "F03", "consumer": "PointHV", "family": "components l in Bchi(character)", "provider": "Bchi(character) is a Finset", "operation": "D=sum_l Cl(l)", "crosses_character": false, "status": "proved"},
+    {"id": "F04", "consumer": "global character uniformization", "family": "PChar", "provider": null, "operation": null, "crosses_character": true, "status": "open"},
+    {"id": "F05", "consumer": "global row uniformization", "family": "rows", "provider": null, "operation": null, "crosses_character": true, "status": "open"},
+    {"id": "F06", "consumer": "cover uniformization", "family": "covers hidden below record interfaces", "provider": null, "operation": null, "crosses_character": null, "status": "open"}
+  ],
+  "quantifier_edges": [
+    {"id": "Q01", "source": "forall character, exists branch C", "proposed": "exists C, forall character", "verdict": "forbidden_unproved", "reason": "no finite or uniformly bounded PChar provider on the active slice"},
+    {"id": "Q02", "source": "forall character,component, exists SumIn C", "proposed": "forall character,j, exists PointHV C, forall component in Bchi(character)", "verdict": "proved_local_reordering", "reason": "point uses Bchi(character):Finset and D=sum Cl(l); character and j remain outside"},
+    {"id": "Q03", "source": "forall character, exists C, forall host", "proposed": "forall character, forall host, exists C", "verdict": "weakening_only", "reason": "the source theorem is stronger in host direction; reversing back would lose host uniformity"},
+    {"id": "Q04", "source": "row input -> VWin -> forall character -> VWinAt -> exists X0", "proposed": "exists X0 before row and character", "verdict": "forbidden_unproved", "reason": "vwin_of_row consumes row first and VWinAt chooses X0 inside character and eps binders"},
+    {"id": "Q05", "source": "forall character,eps,e satisfying PageN, exists J,X0, forall later window variables", "proposed": "exists X0, forall character,eps,e", "verdict": "forbidden_unproved", "reason": "the canonical VWin/VWinAt type has the opposite order"},
+    {"id": "Q06", "source": "hidden cover and local-component fields", "proposed": "choose common C or X0 before every cover/component", "verdict": "open", "reason": "cover binders are not exposed by the audited Count/Point/VWin interfaces; A4 field projection census remains open"}
+  ],
+  "uniformity_matrix": [
+    {"witness": "branch C", "before_character": "no_by_prefix", "before_host": "yes_after_outer_data", "before_row": "no_by_active_constructor_order", "before_component": "mixed; no in CountIV/SumIn, yes locally after Point finite aggregation", "before_cover": "open"},
+    {"witness": "VWinAt X0", "before_character": "no_by_prefix", "before_host": "not_exposed_open", "before_row": "no_by_active_constructor_order", "before_component": "not_exposed_open", "before_cover": "open"}
+  ],
+  "result": {
+    "canonical_prefixes": "PASS",
+    "dependency_dag": "PASS",
+    "host_uniformity": "PASS_LOCAL",
+    "finite_component_aggregation": "PASS_LOCAL",
+    "global_character_constant": "OPEN",
+    "global_row_constant": "OPEN",
+    "cover_prefix": "OPEN",
+    "a2_overall": "PARTIAL",
+    "completion_claim": false
+  }
+}

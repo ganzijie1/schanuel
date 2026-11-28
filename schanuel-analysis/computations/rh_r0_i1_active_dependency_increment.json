@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_R0_I1_ACTIVE_DEPENDENCY_INCREMENT",
+  "date": "2026-11-26",
+  "source_commit": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+  "scope": "R0/I1 active source dependency from Level.FormB through Landau to local ZeroFreeOn consumers",
+  "claim_boundary": {
+    "rh_proved": false,
+    "i1_stage_complete": false,
+    "schanuel_proved": false,
+    "checker_proves_mathematics": false
+  },
+  "object_key": "R0-I1|Lambda|F_Lambda|KEPT(Lambda)|theta|la|delta=la-1|C=1",
+  "quantifier_prefix": [
+    "forall Lambda",
+    "forall la, 1 < la",
+    "forall theta, 0 < theta and theta < 1",
+    "forall Y0, exists Y >= Y0",
+    "forall y in [Y,Y^la]"
+  ],
+  "source_files": [
+    {"path":"src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelFamily.lean","sha256":"e771c40c0fab06f6670e875dd34d22c903bdeeebb2842b0e7c96065800b33046"},
+    {"path":"src/Formalism/SharpRestriction/RamificationFrobenius/TotientGaloisClasses/Window.lean","sha256":"82e0f8449a6c0b055282b76aabe336a3602570f79360c364f4f65145694383d6"},
+    {"path":"src/Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean","sha256":"5d082ade623a063c6b367aacb55d74ddec3ae3ffbc3a94bb6d646c26c60ab86c"},
+    {"path":"src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean","sha256":"1b1c4e89039452fa0e484c4784842e9529a779515e66a4f6ca31751e24ccb5cc"},
+    {"path":"src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypOfRpow.lean","sha256":"79de9f18d53745d31c47b4a62a15cafbdbfbeffa86fcea26d43e089312991346"},
+    {"path":"src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/lemmaL.lean","sha256":"4c797543a668ed76ef0ed69ad4a78ef7c932ec510b1b6b2d70d247c4d7103c7c"},
+    {"path":"src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/poleData.lean","sha256":"2313cc8add88cd2b296789391d57f772c1af7493e0d07325c9f9588604aa610c"},
+    {"path":"src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/WindowHypUOfWindowHyp.lean","sha256":"392d3292714cb494ce6161ac84f15a9f23e65e1928513be5309eacc11a548d88"},
+    {"path":"src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean","sha256":"12d8fad7637040e638c6510b04a9b7079015407aa09826cd0c061b1a17dd40bb"},
+    {"path":"src/Development/AutomorphicArithmetic/PrimitiveCosets/WindowInequalityOfArtinInputs.lean","sha256":"114e03a9c09caded6b33643ac307a404666c6e0e8c7be41ce5ce3c346739d1d4"},
+    {"path":"src/Development/AutomorphicArithmetic/PrimitiveCosets/LevelGmLeOnFamilyScales.lean","sha256":"a6a9e2b0206db6caec8bd276929ef9b697ab727365d71ab52205c7b21176fc5d"}
+  ],
+  "nodes": [
+    {"id":"N1","role":"supplier","declaration":"UpperTheory.Comparison2.level_family","object_out":"F_Lambda,hG,hZ","status":"CLOSED_SOURCE"},
+    {"id":"N2","role":"interface","declaration":"Formalism.HC.Level.FormB","object_out":"full multiplicative windows imply ZeroFreeAbove","status":"CLOSED_SOURCE"},
+    {"id":"N3","role":"adapter","declaration":"UpperTheory.Comparison2.formB","object_out":"Lambda.ZeroFreeAbove theta","status":"CLOSED_SOURCE"},
+    {"id":"N4","role":"consumer_adapter","declaration":"Deduction.zeroFree_of_rpow_window","object_out":"ZeroFree F theta","status":"CLOSED_SOURCE"},
+    {"id":"N5","role":"adapter","declaration":"Deduction.windowHyp_of_rpow","object_out":"WindowHyp F theta delta","status":"CLOSED_SOURCE"},
+    {"id":"N6","role":"consumer","declaration":"Deduction.lemmaL","object_out":"ZeroFree F theta","status":"CLOSED_SOURCE"},
+    {"id":"N7","role":"supplier","declaration":"Deduction.poleData","object_out":"exists Phi, PoleData (gm F) Phi (zeroSet F)","status":"CLOSED_SOURCE"},
+    {"id":"N8","role":"adapter","declaration":"Deduction.windowHypU_of_windowHyp","object_out":"WindowHypU (gm F) theta delta","status":"CLOSED_SOURCE"},
+    {"id":"N9","role":"analytic_consumer","declaration":"Deduction.landau_window","object_out":"all z in Z have re <= theta","status":"CLOSED_SOURCE"},
+    {"id":"N10","role":"downstream_consumer","declaration":"UpperTheory.Comparison2.zeroFreeOn_of_core","object_out":"ZeroFreeOn Q","status":"CLOSED_SOURCE"},
+    {"id":"N11","role":"downstream_adapter","declaration":"UpperTheory.Comparison2.zeroFreeOn_of_chainTied","object_out":"ZeroFreeOn Q","status":"CLOSED_SOURCE"}
+  ],
+  "direct_source_edges": [
+    ["N3","N1"], ["N3","N4"], ["N4","N5"], ["N4","N6"],
+    ["N6","N7"], ["N6","N8"], ["N6","N9"], ["N10","N3"],
+    ["N11","N10"]
+  ],
+  "charge_ledgers": [
+    {"id":"analytic_growth","owner":"poleData/Landau tails","flow":"C_i -> sum_i a_i C_i","terminal":"tail domination","merge_forbidden":true},
+    {"id":"window_conversion","owner":"windowHyp_of_rpow","flow":"abs(C)*delta*log(Y) <= Y^eta","terminal":"WindowHyp integral bound","merge_forbidden":true},
+    {"id":"landau_comparison","owner":"landau_window","flow":"sigma,k,c,d,e,M,eta with d<e","terminal":"internal contradiction","merge_forbidden":true}
+  ],
+  "methodology": [
+    "consumer_backward_slicing",
+    "paired_input_output_adapter_certificate",
+    "quantifier_preserving_logarithmic_transport",
+    "unique_nearest_cancellation_certificate",
+    "strict_base_gap_contradiction",
+    "branch_typed_analytic_closure",
+    "charge_termination_not_charge_erasure"
+  ],
+  "evidence_layers": {
+    "source":"CLOSED_PINNED",
+    "semantic":"CLOSED_LOCAL_SLICE",
+    "object_quantifier_charge":"CLOSED_LOCAL_SLICE",
+    "compiled":"OPEN_NO_RELEASE_BOUND_LOCAL_OLEAN",
+    "axiom":"OPEN_NO_EXACT_NODE_AXIOM_SETS",
+    "terminal_vwin":"OPEN_NO_SAME_OBJECT_TRANSPORT"
+  },
+  "compiled_index_membership": {
+    "declaration":"UpperTheory.Comparison2.formB",
+    "node_id":1477709,
+    "module_id":21465,
+    "canonical_release_bound":false,
+    "compiled_object_hash":null
+  },
+  "open_items": [
+    "release-bound local olean or proof-object hashes for all eleven nodes",
+    "exact compiled parent edges",
+    "exact per-node axiom sets",
+    "canonical artifact join",
+    "same-object ZeroFreeOn to VWinAt/VWin transport with quantifiers and once-paid charges"
+  ],
+  "verdict": "PARTIAL_LOCAL_SLICE_CLOSED_GLOBAL_DEPENDENCY_OPEN"
+}
+

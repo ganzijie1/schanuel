@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_TO_TRANSCENDENCE_MECHANISMS",
+  "generated_date": "2026-11-26",
+  "completion_claim": false,
+  "not_a_gap_matrix": true,
+  "mechanisms": [
+    {
+      "id": "LGC",
+      "category": "LOCAL_GLOBAL",
+      "rh_chain": "adm2 -> perToVal2F/span -> val2AllAtRF -> divClausesR_of -> wordFacts -> linkDIVt",
+      "interface": "FiniteDivisorShift + ValuationToDualContainment",
+      "transfer_assumptions": ["Dedekind domain", "finite divisor support", "same global lattice", "pairing normalization"],
+      "schanuel_consumer": "UniversalActualSaturatedEndpoint/CommonRoyCertificate finite divisor",
+      "failure_certificate": "incompatible local scalars or unsaturated quotient",
+      "maturity": "MATURE_RH_CORE",
+      "evidence": ["RH-II1-WHOLE-METHODOLOGY-AUDIT.md", "computations/rh_ii1_seven_asset_audit.py"]
+    },
+    {
+      "id": "DGL",
+      "category": "DETERMINANT_GRAM",
+      "rh_chain": "untwisted_choice -> second_step_refined_weak -> divisor_bounds_chain_weak -> divisor_bounds_sum -> slope_bounds",
+      "interface": "SaturatedDeterminantLine with paired finite index and archimedean Gram",
+      "transfer_assumptions": ["same rational space", "same saturated lattice", "same based line", "compatible metrics", "product formula"],
+      "schanuel_consumer": "WeightedTerminalActualQuotientBridge",
+      "failure_certificate": "same Smith data with different metric or basis",
+      "maturity": "MATURE_RH_CORE",
+      "evidence": ["RH-II2-SLOPE-DETERMINANT-METHODOLOGY.md", "computations/rh_ii2_seven_asset_audit.py"]
+    },
+    {
+      "id": "OPT",
+      "category": "ONCE_PAID",
+      "rh_chain": "CovolumeBoundOfX -> eventual_L3_of_covolume_alt -> linked_bundles_l3_of_open_alt -> CovolumeBoundThirdPlaceSeries -> row_rRows_stage0_alt -> row_rRows_of_parts_alt",
+      "interface": "OncePaidDeterminantTower",
+      "transfer_assumptions": ["common determinant line", "strict progress", "joint energy", "bad-rank bound", "terminal estimate", "unique owner"],
+      "schanuel_consumer": "MetrizedAugmentedEndpointBridge + WeightedTerminalEstimate",
+      "failure_certificate": "all six ChainCompositionCertificate fields absent at actual F14 consumer",
+      "maturity": "PARTIAL_COMPOSITION",
+      "evidence": ["ONCE-PAID-DETERMINANT-TOWER-THEOREM.md", "RH-III2-F14-L3-TERMINAL-CONSUMER-AUDIT.md", "computations/once_paid_determinant_tower_audit.py", "computations/rh_iii2_f14_l3_terminal_consumer_audit.py"]
+    },
+    {
+      "id": "WSC",
+      "category": "WINDOW_CLOSURE",
+      "rh_chain": "level_family -> formB -> zeroFree_of_rpow_window -> lemmaL -> landau_window -> zeroFreeOn",
+      "interface": "SelectiveWindowCertificate separated from ForwardClosureCertificate",
+      "transfer_assumptions": ["positive weights", "unique nearest pole", "two-tail budget", "finite differential support", "returned faces retained"],
+      "schanuel_consumer": "Roy small-value window plus T4 finite forward-closed endpoint",
+      "failure_certificate": "analytic window used as algebraic subcomplex or node halo exits smallness domain",
+      "maturity": "CONDITIONAL_TRANSFER",
+      "evidence": ["RH-I1-CONCRETE-POLEDATA-WINDOWHYPU-RECONCILIATION.md", "computations/rh_i1_concrete_landau_interface_audit.py"]
+    },
+    {
+      "id": "CCC",
+      "category": "CERTIFICATE_CARRYING",
+      "rh_chain": "HostFactsS -> cardI/ounram/lunram/lsplit/ld -> askExp -> ch_balance -> CharacterBalanceMoves.core -> Deduction.ch_core",
+      "interface": "CarrierCertificate with object key, normalization, quantifiers, provider, owner and active consumer",
+      "transfer_assumptions": ["active declaration-adapter-consumer edge", "field preservation", "evidence-stage separation", "controlled object transport"],
+      "schanuel_consumer": "CommonRoyCertificate -> Gate I",
+      "failure_certificate": "import-only edge, constructor-only evidence, or missing terminal callsite",
+      "maturity": "PARTIAL_COMPOSITION",
+      "evidence": ["RH-I2-ACTIVE-FOURIER-CONSUMER-AUDIT.md", "computations/rh_i2_active_fourier_consumer_audit.py"]
+    },
+    {
+      "id": "FCO",
+      "category": "FINITE_CHARGE_OWNERSHIP",
+      "rh_chain": "II1 typed providers + II2 four charges + II3 nine charging points + II4 exact/product split",
+      "interface": "ProviderTypedBudgetGraph + rank-charge lint",
+      "transfer_assumptions": ["acyclic graph", "same normalization", "unique owner", "quantifier domain", "zero-cost exact identities"],
+      "schanuel_consumer": "Gate I finite/infinite/halo/terminal unique-charge ledger",
+      "failure_certificate": "duplicate denominator, rank, place, row, cover or window charge",
+      "maturity": "MATURE_RH_CORE",
+      "evidence": ["RH-II4-III2-METHODOLOGY-SECOND-PASS.md", "computations/rh_global_charge_owner_audit.py"]
+    }
+  ],
+  "composition_order": ["LGC", "WSC", "CCC", "DGL", "FCO", "OPT"],
+  "result": {
+    "catalog_complete": true,
+    "schanuel_proof_claim": false,
+    "rh_full_tower_claim": false
+  }
+}
+

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "audit_id": "SCHANUEL_RELATION_HASSE_HCHANGE_SUPPLIER",
+  "parameter_tuple": {
+    "t0": "6/5",
+    "t1": "3/5",
+    "s0": "32/25",
+    "s1": "33/50",
+    "u": "27/20"
+  },
+  "relation_factor_bound": "O_p(T+h*log(T+h+2))",
+  "relation_factor_exponent": "32/25",
+  "margin_to_u": "7/100",
+  "closed": [
+    "fixed_localized_relation_contraction_height",
+    "connection_hasse_one_copy_denominator",
+    "current_tuple_subcriticality"
+  ],
+  "open": [
+    "actual_all_window_blocks_P_C_R",
+    "literal_relation_retract_to_production_bulk",
+    "primitive_integral_descent_at_localization_primes",
+    "returned_face_augmented_null_homotopy",
+    "same_object_weighted_gram_transport"
+  ],
+  "h_change_closed": false,
+  "gate_i": "OPEN",
+  "schanuel_proved": false,
+  "completion_claim": false
+}

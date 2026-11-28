@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_I2_ACTIVE_FOURIER_CONSUMER_AUDIT",
+  "generated_date": "2026-11-26",
+  "artifact": {
+    "source_root": "E:/schanuel/anthropic-rh-grh/lean-source",
+    "source_commit": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+    "a4_artifact": "E:/schanuel/schanuel-analysis/rh-active-consumer-slice-a4.json",
+    "a4_sha256": "c741c8cbcea75f70181d26c41dfa3575035972190546201f1a99d89526ec456e"
+  },
+  "scope": {
+    "fixed_files_only": true,
+    "full_tree_scan": false,
+    "mathematical_completion_claim": false
+  },
+  "source_files": [
+    {"path": "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean", "sha256": "7f4ab1a308817e884e88f29a329638b5d8f8fa8b1d0037223e46f5b96df4a11a"},
+    {"path": "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChCore.lean", "sha256": "2b553065b3ee4eeab1a5e5e1f17160f40de2d6e9f8856f1c1d3c6feb619ccfbb"},
+    {"path": "src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChTop.lean", "sha256": "44ca7bbe077b58db072b75b58be09d7d5443cf64b9b4fbbea8f72ae9d4992576"},
+    {"path": "src/Formalism/SizeWindowBrackets/ChainSlopeWindows/StronglyIrreducible.lean", "sha256": "343f1142aaf931d8d53ce8378ef57b01ebab1c6937fd7f246c19d5fcf6486d79"},
+    {"path": "src/Development/AutomorphicArithmetic/DedekindLFunctions/SplitInertia.lean", "sha256": "5afff5eae2b4e711287be9b8c2ac9161ea62fc24373921d2ea6141f40fd15c37"}
+  ],
+  "discovery_clues": [
+    "HostFactsS packages the prime, splitting, Frobenius and inertia facts used by ch_balance.",
+    "IdentU is the local same-object bridge from raw Data to D, N, ell, TT, a and w.",
+    "CharacterBalanceMoves.core calls ch_balance directly; Deduction.ch_core consumes core.",
+    "Deduction.ch_top is source-independent of ChBalance and ChCore and supplies a gapA bound through the same IdentU object key.",
+    "None of the twelve A4 pinned source files contains a ch_balance, ch_core, ch_top or ChainCoreH anchor."
+  ],
+  "old_route_insufficiency": [
+    "StronglyIrreducible imports an older ThickAverageProofs balance route, but the active ch_balance proof body does not cite that theorem.",
+    "SplitInertia has broad recursive imports; an import is not a proof-term edge.",
+    "The old route is useful as a sign and cardinality regression oracle only.",
+    "The LandauTheorems directory name does not establish use of a Landau theorem."
+  ],
+  "source_object_key": {
+    "balance": ["H", "G=E0 x H", "D", "S", "HostFactsS D S", "ell", "N", "a", "t", "w"],
+    "core_extension": ["A0", "TT", "T2", "m", "x", "b", "b'", "eta", "X'", "theta", "Kp", "SizesA", "ThinScales", "CostWindows", "CharsA"]
+  },
+  "target_object_key": {
+    "ch_top_bridge": "IdentU Dd tr D N ell TT a w eT eP",
+    "ch_core_output": "GmA <= x^(1/2 + (C+3)epsilon) + SigA",
+    "a4_frontier": "CountI/CountII/CountIII/CountV/CountZ suppliers"
+  },
+  "normalization": {
+    "fourier_convention": "conjugate coefficient starRingEnd C (psi g)",
+    "complement_indicator": "(1 - chC(g))/2",
+    "support": ["0", "chC"],
+    "support_signs": "opposite",
+    "average": "1 / card(PhiSet)",
+    "cardinality_relation": "card(E0 x H) = 2 * card(PhiSet)",
+    "partner_multiplicity": 1,
+    "poisson_classification": "finite character orthogonality / finite Fourier selector, not analytic Poisson summation"
+  },
+  "budget_charges": [
+    {"id": "F2_GROUP_HALF", "value": 2, "origin": "card(E0 x H)/card(PhiSet)", "consumer": "colour_sum", "merge_allowed": false},
+    {"id": "F2_INERT_COSET", "value": 2, "origin": "unramified inert inertia/coset orthogonality", "consumer": "ounram -> lunram", "merge_allowed": false},
+    {"id": "F2_RAMIFIED_INERTIA", "value": 2, "origin": "card(inertia D.d) from inertia_d={0,sgc0}", "consumer": "cardI -> ld", "merge_allowed": false},
+    {"id": "F2_DELTA_NORMALIZATION", "value": 2, "origin": "delta2(T2)/2 thick-set normalization", "consumer": "CharacterBalanceMoves.core left side", "merge_allowed": false},
+    {"id": "F2_TERM_ERROR", "value": 2, "origin": "per-term analytic comparison 2b/x", "consumer": "core sum 2*card(TT)*m*b/x", "merge_allowed": false}
+  ],
+  "zero_cost_exact_steps": [
+    {"step": "sum_cut", "cost": 0},
+    {"step": "ASK - MAIN = De", "cost": 0},
+    {"step": "ch_balance exact identity", "cost": 0}
+  ],
+  "active_consumer": {
+    "direct": "CharacterBalanceMoves.core",
+    "local_terminal": "Deduction.ch_core",
+    "source_chain": ["HostFactsS", "cardI/ounram/lunram/lsplit/ld", "askExp", "ch_balance", "CharacterBalanceMoves.core", "Deduction.ch_core"],
+    "local_status": "CLOSED",
+    "a4_final_consumer": "UNIDENTIFIED"
+  },
+  "hidden_fields": [
+    "The concrete hTop proof supplied to a concrete ch_core call.",
+    "The family-level theorem that binds ch_top and ch_core on one IdentU object.",
+    "The projection or wrapper carrying the ch_core result into a specific A4 Count branch.",
+    "Potential typeclass, coercion, whole-record and higher-order consumer channels below the branch frontier."
+  ],
+  "failure_modes": [
+    "Treating an import path as an active theorem dependency.",
+    "Merging numerically equal factor-two charges with different typed origins.",
+    "Calling finite orthogonality analytic Poisson summation.",
+    "Losing the conjugation or replacing the minus complement selector by a plus selector.",
+    "Inferring final activity from local source closure.",
+    "Charging a cost to an exact rewriting identity.",
+    "Reporting named compiled membership as a compiled dependency edge."
+  ],
+  "transferable_abstraction": [
+    "Typed charge ledger: every constant is indexed by origin, consumer and merge permission.",
+    "Same-object key: a bridge record must preserve all data that identify the analytic family.",
+    "Independent-estimate diamond: derive raw estimate and exact decomposition separately, then join at a typed interface.",
+    "Exact-before-inequality discipline: isolate zero-cost identities before paying analytic losses.",
+    "Negative frontier certificate: absence in a fixed terminal slice is evidence of an open join, not evidence of nonexistence globally."
+  ],
+  "compiled_status": {
+    "named_membership": {"Deduction.ch_balance": 1478030, "Deduction.ch_core": 1477879, "Deduction.ch_top": 1477887},
+    "exact_edge_table_available": false,
+    "final_join": "OPEN"
+  },
+  "semantic_status": {
+    "local_same_object_chain": "CLOSED",
+    "ch_top_to_ch_core_actual_callsite": "OPEN",
+    "ch_core_to_a4_count_branch": "OPEN",
+    "overall": "OPEN"
+  },
+  "axiom_status": {
+    "exact_slice_available": false,
+    "status": "OPEN"
+  },
+  "minimal_terminal_omission": "An actual family theorem/callsite that applies ch_top to discharge the hTop input of ch_core on the same IdentU object, followed by an actual consumer edge from that ch_core result to a specified A4 Count branch.",
+  "result": {
+    "local_provider_consumer_chain": "PASS",
+    "factor_two_ownership": "PASS",
+    "fourier_normalization": "PASS",
+    "a4_active_frontier_join": "OPEN",
+    "overall": "OPEN",
+    "completion_claim": false
+  }
+}

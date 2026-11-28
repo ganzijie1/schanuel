@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_P0_LOCAL_GLOBAL_SAME_OBJECT_METHOD_CHAIN",
+  "date": "2026-11-26",
+  "scope": "complete methodology chain for the active Count-to-VWin local-to-global slice; one source-semantic finite substage only",
+  "claim_boundary": {
+    "methodology_chain_extracted": true,
+    "finite_partition_source_semantic_closed": true,
+    "witness_records_implemented": false,
+    "witness_source_certificate_constructed": true,
+    "witness_source_certificate_compiled": false,
+    "compiled_axiom_artifact_join_closed": false,
+    "p0_stage_complete": false,
+    "rh_proved": false,
+    "schanuel_proved": false
+  },
+  "source_root": "E:/schanuel/anthropic-rh-grh/lean-source",
+  "source_files": {
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean": "a38e1c93e69db5d8538cf33af60182e5f987a25f06f0d52fbd62b5de6a714a4f",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/PointArith.lean": "8bcd57954f60c32d7c382d3d17581de937f05f2b5b99ccf684a0e7a0bcdf0ebf",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/ThmHV.lean": "faebd34896847d83eab6696c85f7eb5c058388b75069c70cc44610eab5d757e3",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean": "51e41fce97664e333ff6e3915640b1a4fd9ca88e06ec39fdcc7d89e4ff2ba41f",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/PrimeSetBoundDataOfPrimitiveChar.lean": "6e9e687165e1ffcdbd2122fbbf476602aedce49c65405a2fb5b90b13104ada77",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean": "1550ce6d8df1b8d952b293fa10b099a188633ADF217D5EB7C29193A2CB034611"
+  },
+  "method_chain": [
+    {"id": "M1", "name": "Count branch suppliers", "input": "fixed chi", "output": "inside/outside local estimates", "composition": "branch family", "uniformity": "constants precede host/local data", "status": "SOURCE_PROVED"},
+    {"id": "M2", "name": "Count to Sum normalization", "input": "Count bundles", "output": "SumIn and SumOut", "composition": "max mutually exclusive cases, add independent slack once", "uniformity": "same chi and host equality", "status": "PARTIAL_SOURCE_CERTIFICATE_NOT_COMPILED"},
+    {"id": "M3", "name": "finite Sum to PointHV assembly", "input": "SumIn, SumOut, finite Bchi", "output": "PointHV", "composition": "filter partition, finite uniformization, one point_arith absorption", "uniformity": "D selected before arbitrary finite S", "status": "CLOSED_SOURCE_SEMANTIC"},
+    {"id": "M4", "name": "PointHV to ThmHV specialization", "input": "PointHV and BConst profile", "output": "ThmHV", "composition": "specialize j, construct Host, rewrite hostCond", "uniformity": "same chi,e,q,d,E", "status": "SOURCE_PROVED_CERTIFICATE_OPEN"},
+    {"id": "M5", "name": "joint analytic-arithmetic window", "input": "ThmBab and ThmHV", "output": "JointWin", "composition": "shared Y, threshold max, finite bad-list sum", "uniformity": "same chi,eps,e,t,X,q,d,Y", "status": "SOURCE_PROVED_CERTIFICATE_OPEN"},
+    {"id": "M6", "name": "JointWin to VWinAt", "input": "JointWin and ThmBc", "output": "VWinAt", "composition": "finite threshold maxima and VVle monotonicity", "uniformity": "exists J,X0 before forall X,q,d and exists Y", "status": "SOURCE_PROVED_CERTIFICATE_OPEN"},
+    {"id": "M7", "name": "per-character packaging", "input": "forall chi VWinAt chi 401", "output": "VWin", "composition": "lambda packaging", "uniformity": "Ct fixed at 401", "status": "SOURCE_PROVED_CERTIFICATE_OPEN"}
+  ],
+  "finite_partition_substage": {
+    "id": "FP1",
+    "input_objects": ["chi", "Bchi chi", "SumIn", "SumOut", "arbitrary finite S"],
+    "local_lemmas": ["Finset.sum_filter_add_sum_filter_not", "Finset.single_le_sum", "Finset.card_le_card_of_injOn", "pow_le_pow_right", "point_arith"],
+    "steps": [
+      "choose Cl(l) for l in finite Bchi chi",
+      "set D=sum over Bchi chi of Cl(l)",
+      "split S by membership in Bchi chi",
+      "uniformize every inside exponent to D",
+      "bound inside cardinality by card(Bchi chi)",
+      "apply point_arith exactly once"
+    ],
+    "output_formula": "C_point=C0+D+K+K*D where K=card(Bchi chi)",
+    "branch_return": "membership determines inside or outside branch",
+    "numeric_reverse_return": "IMPOSSIBLE_FROM_OUTPUT_PROP",
+    "status": "CLOSED_SOURCE_SEMANTIC"
+  },
+  "quantifier_rules": [
+    {"id": "Q1", "rule": "finite existential witnesses may be uniformized before the arbitrary finite consumer set", "evidence": "Cl and D selected from finite Bchi before S"},
+    {"id": "Q2", "rule": "threshold maxima are formed only under a common outer key", "evidence": "jointWin fixes chi,eps,A1,e,t before X0 max"},
+    {"id": "Q3", "rule": "shared window witnesses are selected once", "evidence": "ThmBab returns Y and ThmHV consumes the same Y"},
+    {"id": "Q4", "rule": "earlier constants do not depend on later host/field/window variables", "evidence": "definition prefixes of Count, PointHV, ThmHV, JointWin"}
+  ],
+  "cost_owners": [
+    {"term": "2*max(C2,max(C5,C6))", "owner": "sumIn.max_normalization", "rule": "ONCE"},
+    {"term": "l*chi.N+9", "owner": "sumIn.absorption_and_slack", "rule": "ONCE"},
+    {"term": "3*max(CZ,max(C2,C3))+4", "owner": "sumOut.case_normalization_and_slack", "rule": "ONCE"},
+    {"term": "D=sum Cl(l)", "owner": "point.inside_uniformization", "rule": "EACH_INSIDE_INPUT_ONCE"},
+    {"term": "K+K*D", "owner": "point_arith", "rule": "ONE_GLOBAL_ABSORPTION"},
+    {"term": "max(X_Bab,X_HV)", "owner": "jointWin_of", "rule": "THRESHOLD_ONLY"},
+    {"term": "max(J,1),max(P,chi.N),eventual maxima", "owner": "vwinAt_of_joint", "rule": "THRESHOLD_ONLY"}
+  ],
+  "failure_repairs": [
+    {"failure": "invert arbitrary Sum Prop to Count witnesses", "repair": "project only from enriched AssembledSumCert", "status": "PARTIAL_SOURCE_CERTIFICATE_NOT_COMPILED"},
+    {"failure": "select D after arbitrary S", "repair": "select D from fixed finite Bchi before S", "status": "REPAIRED_IN_SOURCE"},
+    {"failure": "use different Bchi objects in complementary branches", "repair": "dependent key contains chi and Bchi chi", "status": "REPAIRED_IN_SOURCE"},
+    {"failure": "choose two unrelated windows", "repair": "analytic provider selects Y and arithmetic consumer reuses it", "status": "REPAIRED_IN_SOURCE"},
+    {"failure": "double-charge cases and their max", "repair": "cost-owner max-versus-sum lint", "status": "AUDIT_SPECIFIED"},
+    {"failure": "equate source theorem with compiled closure", "repair": "separate proof-term/axiom/artifact join", "status": "OPEN"}
+  ],
+  "formal_interfaces": ["LocalCert", "AggregateCert", "FinitePartitionCert", "ThresholdMergeCert", "PointAssemblyCert"],
+  "transcendence_transfer_tools": [
+    "finite local-branch compiler",
+    "dependent same-object key",
+    "single shared-window witness",
+    "max-versus-sum cost lint",
+    "partial-return semantics",
+    "consumer-backward quantifier audit"
+  ],
+  "result": {
+    "method_chain_nodes": 7,
+    "closed_source_semantic_substages": 1,
+    "finite_partition_substage": "CLOSED_SOURCE_SEMANTIC",
+    "witness_record_implementation": "PARTIAL_SOURCE_CERTIFICATE_NOT_COMPILED",
+    "compiled_axiom_artifact_join": "OPEN",
+    "p0_local_global_same_object": "PARTIAL",
+    "rh_stage_completion_increment": 0,
+    "completion_claim": false
+  }
+}

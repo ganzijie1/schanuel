@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "audit_id": "A3_SELMER_COUNTV_SAME_OBJECT_CROSSWALK",
+  "generated_date": "2026-11-26",
+  "artifact": {
+    "source_root": "E:/schanuel/anthropic-rh-grh/lean-source",
+    "source_commit": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+    "a4_artifact": "rh-active-consumer-slice-a4.json",
+    "a4_sha256": "c741c8cbcea75f70181d26c41dfa3575035972190546201f1a99d89526ec456e"
+  },
+  "source_chain": [
+    "UpperTheory.selmerComplex_finite_and_euler_characteristic",
+    "HostCount.private.hc_count",
+    "UpperTheory.V.UnitaryThreeInertia.hostFrame_count",
+    "UpperTheory.V.UnitaryThreeInertia.countV_of_finiteness_duality_euler_host",
+    "UpperTheory.V.Z.J.count_v_of_printed_bound_k_reduced_unitary_lift",
+    "UpperTheory.V.HV.DescentVanishingReductions.vwin_of_hypotheses_H_E_alt",
+    "UpperTheory.V.HV.Core.of_four_alt",
+    "UpperTheory.V.HV.vwin_of_counts"
+  ],
+  "evidence_files": {
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/LinkedUnlE.lean": "a35e947a05393175fcd39615e546097a2e1df91d3d4a12db5da1a7bd2a805aa6",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/CountVOf.lean": "8d40cf2e7a259351b530986ac248bb12f8700413a1a19160a490fc9677d99f3d",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/WindowBoundOfLiteratureLevel.lean": "a1fe47ac97b276fc73d7468b2baa20cc2462a4c925ff286bac2a56d559b97965",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/HVCore.lean": "fb275ae19eddf088a310ae2883e09278886dbc3c8612b5ce0ffa32a355ebc885",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/HostCount.lean": "1c4159093b3b106fb6a5b8d899faabb339b16a911c20107ca735a1534ea15ece",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/SelmerComplexFiniteAndEulerCharacteristic.lean": "d1ab2eeb4706a00b3addb3e459522d6f558fdf72b6a682f8cf69fc77c5d5e528",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/AdjointDiagonalRepPreservesWeightPiece.lean": "0277a5f26588b2c0e1085f0760297f4f51bdbb12394302dc9d4388c4e37ed9a4",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/HostDataOf.lean": "27d04f7cf0f107d3b13e3b543b4ca4ae7aae1753d6b9cffd79fee9fa6dcdd32b",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/HostEx.lean": "272746086d690e0e41e9a1ffde0313154ee9af961c0a6cd823cdc529d6455c11",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/AbstractCount.lean": "1dd2ea71fad6788101b7040fd9fd71ccf6f75869afad0a2bbc33a1a9cc5ad7d4",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/ExistsRelations.lean": "1e74c86af575c7ba8e020fe8e2bf585211ae4753390be5e11b34616c7974948e",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/Counts.lean": "254c65905352f3e12e17dd89c95748a163c7b27eee2a79b377c7e7b8ca9e60ec",
+    "src/ReciprocityTheory/Hypotheses/GalCoh.lean": "725fbfdbbb43a71e4b203e65fc49524229c0b7f0d1e0f3edddeb3ddfd07c9a44",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/GlobalCohomologyFiniteSet.lean": "5fc3efc300318313a73cb6a5ce2897dc9d2e4310d5221fb21110ce7c6614c191"
+  },
+  "crosswalk": [
+    {
+      "field_id": "coefficient_ring",
+      "cone_object": "O with scalar field ResidueField O",
+      "host_object": "O := c.O; scalar := ResidueField c.O",
+      "countv_object": "the same c : Coef l and c.O selected by the active CountShape quantifiers",
+      "a4_consumer": "CountV branch supplied to Core.of_four_alt",
+      "source_status": "MATCH",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["Counts.lean:60-69", "CountVOf.lean:34-50", "HostCount.lean:288-309", "SelmerComplexFiniteAndEulerCharacteristic.lean:174-184"]
+    },
+    {
+      "field_id": "base_field_and_places",
+      "cone_object": "global group Gamma with local index type iota and subgroups F.D v",
+      "host_object": "base number field Q; Ω algebraic closure; S={v: v divides l*N}; A v; Gamma=Gam Ω S; iota=S; D v=Dec(A v)",
+      "countv_object": "the same Ω,l,c,e,psi build S,A,F once via exists_hostFrame",
+      "a4_consumer": "the resulting CountV is passed unchanged as h5",
+      "source_status": "MATCH",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["HostEx.lean:55-102", "IsHostFrame contract via HostEx.lean:91-102", "CountVOf.lean:35-50"]
+    },
+    {
+      "field_id": "representation_and_weight",
+      "cone_object": "F.gbar j globally and F.gloc j v=(F.gbar j).comp(F.loc v)",
+      "host_object": "gbar j = gRep F.eta F.Psibar j on Gb(ResidueField c.O,j)",
+      "countv_object": "F.Count quantifies the same integer weight j; abstract_count receives this same F.Count",
+      "a4_consumer": "CountV does not expose j but consumes the completed all-j F.Count certificate",
+      "source_status": "MATCH",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["AdjointDiagonalRepPreservesWeightPiece.lean:168-171", "AdjointDiagonalRepPreservesWeightPiece.lean:208-211", "AbstractCount.lean:25-40"]
+    },
+    {
+      "field_id": "dual_twist",
+      "cone_object": "terminal lifting hs for the same F.gbar j and F.gloc j v",
+      "host_object": "hPT instantiated at Q,Ω,l,r=1,S,A,rho=F.gbar j; cyclotomic lift mu and twDual occur internally",
+      "countv_object": "global_cohomology_finite_set returns Z2(F.gbar j) lifting local Z2(F.gloc j v), with no changed representation in its output",
+      "a4_consumer": "same F.Count is consumed downstream",
+      "source_status": "MATCH_INTERNAL_DUAL_ELIMINATED",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["GalCoh.lean:LocalTateDualityAt", "GlobalCohomologyFiniteSet.lean:34-end", "HostCount.lean:338-351"]
+    },
+    {
+      "field_id": "local_condition",
+      "cone_object": "F.ZL j v is a subcomplex condition imposed before cohomology; Selmer is intersection of Z1 with all pullbacks",
+      "host_object": "same F.vl,F.Sb,F.Iv,F.Nv; negative j uses B1, positive j uses Z1/H2 vanishing, j=0 uses inertia invariants",
+      "countv_object": "hc_count reduces the same ZL table to Frame.defect j",
+      "a4_consumer": "F.Count is used by the active CountV proof without rebuilding ZL",
+      "source_status": "MATCH",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["AdjointDiagonalRepPreservesWeightPiece.lean:173-206", "HostCount.lean:240-284", "SelmerComplexFiniteAndEulerCharacteristic.lean:193-223"]
+    },
+    {
+      "field_id": "host_and_character",
+      "cone_object": "Frame characters eta and Psi determine Psibar and gbar",
+      "host_object": "active h,chi,c,e,psi with h.chi=chi and psi in h.X c e; HostData keeps the same psi and o=h.o",
+      "countv_object": "exists_hostFrame uses that same c,e,psi and builds Psi from chi_l^e times psi pulled through mu_N",
+      "a4_consumer": "count_v_of_printed_bound_k_reduced_unitary_lift produces the CountV supplied at WindowBound line 29",
+      "source_status": "MATCH",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["Counts.lean:60-69", "HostDataOf.lean:9-33", "HostEx.lean:91-113", "LinkedUnlE.lean:55-61", "WindowBoundOfLiteratureLevel.lean:25-31"]
+    },
+    {
+      "field_id": "normalization",
+      "cone_object": "integer finrank difference over ResidueField c.O: rank Selmer - rank Ob = defect j",
+      "host_object": "defect(-1)=-1; defect(1)=defect(2)=1; otherwise 0, using the same weight grading Gb j",
+      "countv_object": "abstract_count converts the same equality into Ob-rank + defect <= cardinality of the weight-j variables",
+      "a4_consumer": "CountV final VLe bound uses the resulting abstract_count estimate; no renormalization of defect",
+      "source_status": "MATCH",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["AdjointDiagonalRepPreservesWeightPiece.lean:208-211", "HostCount.lean:222-284", "AbstractCount.lean:91-98", "CountVOf.lean:48-60"]
+    },
+    {
+      "field_id": "charge_ownership",
+      "cone_object": "six-term cone equality is exact and has cost 0",
+      "host_object": "hc_count owns the finite defect table and packages it as F.Count",
+      "countv_object": "exists_relations reuses Ob finiteness/rank to construct relations; the defect term is charged exactly once at abstract_count.hcard",
+      "a4_consumer": "the later exponent C+1 is the arith wrapper for VLe, not a second Selmer-defect charge",
+      "source_status": "MATCH_SINGLE_CHARGE",
+      "drift": null,
+      "compiled_status": "OPEN",
+      "semantic_status": "OPEN",
+      "evidence": ["SelmerComplexFiniteAndEulerCharacteristic.lean:174-235", "ExistsRelations.lean:53-76", "AbstractCount.lean:40,91-98,141-144", "CountVOf.lean:48-60"]
+    },
+    {
+      "field_id": "a4_actual_consumer",
+      "cone_object": "F.Count",
+      "host_object": "count_v_of_printed_bound_k_reduced_unitary_lift",
+      "countv_object": "CountV",
+      "a4_consumer": "vwin_of_hypotheses_H_E_alt passes this exact theorem result as h5 to Core.of_four_alt; Core.of_four_alt passes h5 to vwin_of_counts",
+      "source_status": "MATCH_A4_PINNED_SOURCE",
+      "drift": null,
+      "compiled_status": "OPEN_NO_PER_DECLARATION_EDGE_JOIN",
+      "semantic_status": "OPEN_NO_NORMALIZED_SEMANTIC_ROW",
+      "evidence": ["LinkedUnlE.lean:55-61", "WindowBoundOfLiteratureLevel.lean:25-31", "HVCore.lean:18-22", "rh-active-consumer-slice-a4.json:n25,n27,n33"]
+    }
+  ],
+  "drift_audit": {
+    "source_drifts_found": 0,
+    "no_go": false,
+    "notable_internal_transport": "Poitou-Tate uses a cyclotomic lift and twDual internally, but discharges it before returning the same-rho global-to-local Z2 lifting condition.",
+    "duplicate_charge_found": false,
+    "charge_owner": "AbstractCount.hcard for the nonzero defect; cone identities cost zero"
+  },
+  "open_columns": [
+    {
+      "column": "compiled",
+      "reason": "A4 has no exact per-declaration compiled edge join for the CountV internal chain."
+    },
+    {
+      "column": "semantic",
+      "reason": "No independent normalized semantic-interface row is joined to the same artifact key for hc_count/hostFrame_count/CountV."
+    },
+    {
+      "column": "axiom",
+      "reason": "No exact axiom set is available for the intermediate declarations on this chain."
+    }
+  ],
+  "result": {
+    "source_same_object_crosswalk": "CLOSED",
+    "a4_actual_countv_consumer": "SOURCE_MATCHED",
+    "source_drift": "NONE_FOUND",
+    "charge_unique": "CLOSED_AT_SOURCE",
+    "compiled_column": "OPEN",
+    "semantic_column": "OPEN",
+    "axiom_column": "OPEN",
+    "overall": "OPEN",
+    "completion_claim": false
+  }
+}

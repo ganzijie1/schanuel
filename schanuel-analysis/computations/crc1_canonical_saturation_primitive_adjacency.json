@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "audit_id": "CRC1_CANONICAL_SATURATION_PRIMITIVE_ADJACENCY",
+  "date": "2026-11-26",
+  "object_scope": "one fixed (ell,z,p,theta,N,P_N) and one displayed finite based endpoint; adjacent comparison uses the same P_N, relation model, and ambient labelled differential",
+  "theorems": [
+    {
+      "id": "CSH0",
+      "name": "CANONICAL_TORSION_FREE_H0",
+      "status": "CLOSED",
+      "statement": "tors(C0/im d)=Bsat/B and (C0/im d)/tors=C0/Bsat",
+      "does_not_close": "identification with the actual saturated filtered coordinate lattice of p"
+    },
+    {
+      "id": "PAC",
+      "name": "PRIMITIVE_AUGMENTED_CONSTANT",
+      "status": "CLOSED",
+      "statement": "epsilon d=0 and epsilon(c)=1 split Z[c] from C0/Bsat",
+      "does_not_close": "existence of the augmentation on the complete actual signed differential"
+    },
+    {
+      "id": "FSO",
+      "name": "FINITE_SATURATION_OWNER",
+      "status": "CLOSED",
+      "statement": "D_sat is the largest nonzero Smith factor and uniquely owns saturation torsion",
+      "does_not_close": "the global ledger for relation, factorial, evaluation, returned-face, and metric costs"
+    },
+    {
+      "id": "MARF",
+      "name": "MONOTONE_ADJACENT_RETURNED_FACE",
+      "status": "CLOSED",
+      "statement": "nested initial windows have nested forward closures and d'=[[d,R],[0,h]]",
+      "does_not_close": "R=0, Cone(id), norm-one cancellation, or comparison of independently selected P_N"
+    }
+  ],
+  "crc1_fields": {
+    "SATURATED_H0": "OPEN_ACTUAL_OBJECT_IDENTIFICATION",
+    "PRIMITIVE_CONSTANT": "OPEN_ACTUAL_AUGMENTATION_PREMISE",
+    "ADJACENT_BULK": "OPEN_RETURNED_FACE_CANCELLATION",
+    "FINITE_OWNER": "OPEN_GLOBAL_TYPED_LEDGER"
+  },
+  "no_go": [
+    "raw H0 is not saturated unless all nonzero Smith factors are one",
+    "epsilon(c)=1 does not suffice unless epsilon annihilates every boundary",
+    "a common degreewise based summand does not make coordinate projection a chain map when R is nonzero",
+    "fixed-P_N nested closure cannot be widened to independently selected P_N and P_(N+1)",
+    "the saturation exponent cannot own unrelated finite or archimedean costs"
+  ],
+  "example": {
+    "smith_factors": [2, 6],
+    "torsion_order": 12,
+    "torsion_exponent": 6,
+    "primitive_constant_basis_index": 2,
+    "returned_face_nonzero": true,
+    "projection_chain_map": false
+  },
+  "completion_claim": "NONE"
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_WHOLE_PROOF_METHODOLOGY_TAXONOMY",
+  "date": "2026-11-26",
+  "scope": "entire_proof_methodology_not_single_conclusion",
+  "claim_boundary": {
+    "rh_proved": false,
+    "schanuel_proved": false,
+    "whole_methodology_complete": false,
+    "checker_proves_mathematics": false
+  },
+  "coverage_counts": {
+    "structured_proof_stages": 18,
+    "completion_contract_complete_stages": 0,
+    "taxonomy_categories": 7,
+    "taxonomy_nodes": 32
+  },
+  "categories": [
+    {
+      "id": "C1_DECOMPOSITION",
+      "name": "problem_decomposition",
+      "question": "How is the complete proof split into objects, stages, branches, consumers, and return maps?",
+      "status": "partial",
+      "nodes": [
+        "top_chain_R0_R4",
+        "eighteen_stage_vertical_packages",
+        "eleven_stage_object_lifecycle",
+        "object_quantifier_budget_evidence_axes"
+      ],
+      "evidence": [
+        "RH-END-TO-END-METHODOLOGY-SECOND-PASS.md",
+        "RH-COMPLETE-PROOF-METHODOLOGY-COVERAGE-MATRIX-AUDIT.md",
+        "RH-METHODOLOGY-LIFECYCLE-INCREMENTAL-AUDIT.md",
+        "RH-METHODOLOGY-COMPLETION-CONTRACT.md"
+      ],
+      "gap": "The decompositions exist, but no single machine-readable active graph joins every deep supplier to the final consumer with one object key."
+    },
+    {
+      "id": "C2_PARADIGMS",
+      "name": "core_paradigms",
+      "question": "Which reusable orders of proof operations carry the argument?",
+      "status": "partial",
+      "nodes": [
+        "consumer_backward_tracing",
+        "same_object_before_estimate",
+        "cancellation_before_bounding",
+        "finite_surrogate_with_return_map",
+        "once_paid_charge_ownership",
+        "failure_implies_structure_or_typed_fallback"
+      ],
+      "evidence": [
+        "RH-TRANSFERABLE-METHODOLOGY-TOOLBOX.md",
+        "RH-FAILURE-REPAIR-METHODOLOGY-CATALOG.md",
+        "RH-PROOF-METHODOLOGY-PARADIGMS-TOOLS.md"
+      ],
+      "gap": "The paradigms are explicit and often locally tested, but their exhaustive use on all active branches has not been established."
+    },
+    {
+      "id": "C3_DEPENDENCY",
+      "name": "lemma_and_interface_dependency",
+      "question": "What exact supplier, adapter, and consumer dependencies make each lemma load-bearing?",
+      "status": "open",
+      "nodes": [
+        "declaration_supplier_consumer_triangles",
+        "local_to_global_compatibility_squares",
+        "exact_complex_and_mapping_cone_dependencies",
+        "determinant_tower_composition",
+        "terminal_consumer_binding"
+      ],
+      "evidence": [
+        "RH-A4-ACTIVE-CONSUMER-SLICE-AUDIT.md",
+        "RH-A6-FOUR-LEDGER-ARTIFACT-JOIN-AUDIT.md",
+        "RH-III2-F14-L3-TERMINAL-CONSUMER-AUDIT.md",
+        "RH-END-TO-END-ASSEMBLY-SEVEN-ASSET-PACKAGE.md"
+      ],
+      "gap": "Representative slices exist, while the transitive compiled, axiom, semantic, and terminal-consumer closure for all load-bearing lemmas remains incomplete."
+    },
+    {
+      "id": "C4_FAILURE_REPAIR",
+      "name": "failure_and_repair",
+      "question": "How are false shortcuts excluded, minimal counterexamples retained, and repairs routed?",
+      "status": "partial",
+      "nodes": [
+        "thirteen_failure_patterns",
+        "minimal_counterexample_regression",
+        "typed_failure_scope_and_owner",
+        "acyclic_fallback_dag"
+      ],
+      "evidence": [
+        "RH-FAILURE-REPAIR-METHODOLOGY-CATALOG.md",
+        "RH-END-TO-END-FAILURE-DAG-AUDIT-A8.md"
+      ],
+      "gap": "Thirteen major patterns are catalogued, but the full corpus and all eighteen stages do not yet have an exhaustive failure census or globally routed repair DAG."
+    },
+    {
+      "id": "C5_FORMAL_TOOLS",
+      "name": "formalization_and_tools",
+      "question": "Which formal and computational tools verify structure without being mistaken for the mathematics itself?",
+      "status": "partial",
+      "nodes": [
+        "source_compiled_axiom_semantic_kernel_separation",
+        "object_quantifier_charge_linters",
+        "exact_smith_gram_and_sparse_matrix_checkers",
+        "low_memory_artifact_hashing_and_slicing"
+      ],
+      "evidence": [
+        "RH-V1-KERNEL-STATEMENT-EXPORT-SEVEN-ASSET-PACKAGE.md",
+        "RH-CORPUS-INTERFACE-FIDELITY-SEVEN-ASSET-PACKAGE.md",
+        "RH-A2-OUTER-QUANTIFIER-PREFIX-AUDIT.md",
+        "RH-A3-GLOBAL-CHARGE-OWNER-AUDIT.md"
+      ],
+      "gap": "The tool classes are established; theorem-specific artifact joins, complete semantic census, and reproducible full local replay remain open."
+    },
+    {
+      "id": "C6_METRIC_FINITE",
+      "name": "metric_and_finite_place_accounting",
+      "question": "How are finite indices, saturation, archimedean metrics, determinant lines, and terminal estimates kept on one object?",
+      "status": "open",
+      "nodes": [
+        "saturation_smith_primitive_exterior",
+        "quotient_gram_covolume_and_slope",
+        "finite_infinite_paired_accounting",
+        "chain_indexed_once_paid_determinant",
+        "active_terminal_metric_estimate"
+      ],
+      "evidence": [
+        "RH-II1-SEVEN-ASSET-PACKAGE.md",
+        "RH-II2-SEVEN-ASSET-PACKAGE.md",
+        "RH-DETERMINANT-SLOPE-SEVEN-ASSET-PACKAGE.md",
+        "ONCE-PAID-DETERMINANT-TOWER-THEOREM.md"
+      ],
+      "gap": "Local finite and metric methods are substantial, but the common saturated lattice, determinant line, positive metric, and active terminal estimate are not yet joined end to end."
+    },
+    {
+      "id": "C7_TRANSFER",
+      "name": "transferability",
+      "question": "Which mechanisms transfer beyond RH, under what hypotheses, and which RH-specific inputs do not transfer?",
+      "status": "partial",
+      "nodes": [
+        "abstract_transfer_templates",
+        "rh_specific_nontransferable_suppliers",
+        "schanuel_specialized_migration_ledger",
+        "maturity_and_no_premature_transfer_gate"
+      ],
+      "evidence": [
+        "RH-TO-TRANSCENDENCE-MECHANISM-CATALOG.md",
+        "RH-TO-SCHANUEL-SPECIALIZED-METHODOLOGY-MIGRATION-LEDGER.md",
+        "RH-TO-SCHANUEL-TOOLCHAIN-MATURITY-AUDIT.md",
+        "RH-TRANSFERABLE-METHODOLOGY-TOOLBOX.md"
+      ],
+      "gap": "Transfer hypotheses and failures are recorded, but the toolchain maturity audit remains NOT_READY and no transfer closes Schanuel."
+    }
+  ],
+  "priorities": [
+    {
+      "priority": "P0",
+      "id": "ACTIVE_DEPENDENCY_CLOSURE",
+      "deliverable": "One active supplier-adapter-consumer graph for all load-bearing branches, joined to source, compiled, axiom, semantic, artifact, and terminal-consumer evidence.",
+      "closes": ["C1_DECOMPOSITION", "C3_DEPENDENCY", "C5_FORMAL_TOOLS"]
+    },
+    {
+      "priority": "P0",
+      "id": "LOCAL_GLOBAL_SAME_OBJECT",
+      "deliverable": "Explicit local-to-global compatibility and object-key transports through Count/Sum/PointHV/VWin, including quantifier prefixes and return maps.",
+      "closes": ["C1_DECOMPOSITION", "C3_DEPENDENCY"]
+    },
+    {
+      "priority": "P1",
+      "id": "METRIC_FINITE_ONCE_PAID",
+      "deliverable": "A chain-indexed common lattice/determinant-line/metric certificate with unique finite and archimedean charge owners and an active terminal estimate.",
+      "closes": ["C2_PARADIGMS", "C6_METRIC_FINITE"]
+    },
+    {
+      "priority": "P1",
+      "id": "FULL_FAILURE_DAG",
+      "deliverable": "An exhaustive, acyclic failure and repair DAG covering all eighteen stages, hidden channels, published inputs, and fallback routes.",
+      "closes": ["C4_FAILURE_REPAIR"]
+    },
+    {
+      "priority": "P2",
+      "id": "TRANSFER_EXIT_CERTIFICATES",
+      "deliverable": "For every proposed transcendence transfer, state hypotheses, preserved invariants, failed analogies, actual consumer, and a maturity-gate decision.",
+      "closes": ["C7_TRANSFER"]
+    }
+  ],
+  "verdict": {
+    "more_than_single_conclusion": true,
+    "methodology_skeleton_across_complete_proof": true,
+    "whole_methodology_finished": false,
+    "reason": "All eighteen stages have structured methodology entries, but zero satisfy the six-axis completion contract and the active end-to-end dependency, same-object metric, and evidence joins remain open."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version": "1.2.0",
+  "packages": [
+    {
+      "type": "path",
+      "name": "mathlib",
+      "scope": "",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/mathlib",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.lean",
+      "inherited": false
+    },
+    {
+      "type": "path",
+      "name": "plausible",
+      "scope": "leanprover-community",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/plausible",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "name": "LeanSearchClient",
+      "scope": "leanprover-community",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "name": "importGraph",
+      "scope": "leanprover-community",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/importGraph",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "name": "proofwidgets",
+      "scope": "leanprover-community",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.lean",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "name": "aesop",
+      "scope": "leanprover-community",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/aesop",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "name": "Qq",
+      "scope": "leanprover-community",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/Qq",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "name": "batteries",
+      "scope": "leanprover-community",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/batteries",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    },
+    {
+      "type": "path",
+      "name": "Cli",
+      "scope": "leanprover",
+      "dir": "E:/schanuel/anthropic-rh-grh/lean-source/.lake/packages/Cli",
+      "manifestFile": "lake-manifest.json",
+      "configFile": "lakefile.toml",
+      "inherited": true
+    }
+  ]
+}

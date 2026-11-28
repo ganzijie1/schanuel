@@ -1,0 +1,132 @@
+{
+  "audit_id": "A6-FourLedgerArtifactJoinAudit-2026-11-26",
+  "completion_claim": false,
+  "canonical_release_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad",
+  "compiled_index_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED",
+  "source_root": "E:/schanuel/anthropic-rh-grh/lean-source",
+  "version_hash": {
+    "source_commit": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "graph_nodes_sha256": "be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527",
+    "graph_modules_sha256": "f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288",
+    "used_modules_sha256": "ed4e1a87110dd6a6d852c4ddba39a9bf17cc3578975aa5c113483665cfa28761",
+    "export_sha256": "9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"
+  },
+  "join_policy": {
+    "same_artifact_key_required": true,
+    "same_name_substitution_forbidden": true,
+    "cross_version_borrowing_forbidden": true,
+    "missing_column_status": "OPEN",
+    "compiled_membership_is_not_dependency_closure": true
+  },
+  "rows": [
+    {
+      "id": "R0-formB",
+      "checkpoint": "R0",
+      "source": {
+        "fqn": "UpperTheory.Comparison₂.formB",
+        "module": "Development.AutomorphicArithmetic.PrimitiveCosets.Imports",
+        "path": "src/Development/AutomorphicArithmetic/PrimitiveCosets/Imports.lean",
+        "line": 8,
+        "file_sha256": "5d082ade623a063c6b367aacb55d74ddec3ae3ffbc3a94bb6d646c26c60ab86c",
+        "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"
+      },
+      "compiled": {"node_id": 1477709, "kind": "thm", "module_id": 21465, "module": "Development.AutomorphicArithmetic.PrimitiveCosets.Imports", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R0-LANDAU-FORMB", "role": "Transports a Level full multiplicative-window FormB hypothesis through level_family to zeroFree_of_rpow_window; it is a zero-free supplier, not the construction of VWin.", "evidence": "source-body-and-direct-consumer-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R1-countI",
+      "checkpoint": "R1",
+      "source": {"fqn": "UpperTheory.V.U3.countI", "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeGroups.CountI", "path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/CountI.lean", "line": 22, "file_sha256": "0fa0cd3dcc8a3188193120cb4db2078eb3869fd02186a89781a6b57dc1df159d", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 598495, "kind": "thm", "module_id": 156991, "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeGroups.CountI", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R1-I4-COUNTI", "role": "Consumes CorGK and selects one pre-host exponent and two distinct auxiliary primes, then supplies CountI uniformly to matching hosts.", "evidence": "source-body-and-I4-seven-asset-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R1-sumIn",
+      "checkpoint": "R1",
+      "source": {"fqn": "UpperTheory.V.HV.sumIn", "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.FinalLe", "path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean", "line": 86, "file_sha256": "73629ec4189b6264c37e6a256fc5c4628a464e945e9a6014f363bc870a99e4aa", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 601952, "kind": "thm", "module_id": 156097, "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.FinalLe", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R1-SUMIN", "role": "Aggregates CountII, CountV, CountVs and CountIV into the inside contribution SumIn with an explicit common exponent.", "evidence": "source-body-and-top-chain-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R1-sumOut",
+      "checkpoint": "R1",
+      "source": {"fqn": "UpperTheory.V.HV.sumOut", "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.SumOut", "path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean", "line": 50, "file_sha256": "2c0ae2ecb17b92cc6a3b19e4f2c738e2cd5224a99ec109727f2dd99d299f7c3b", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 601955, "kind": "thm", "module_id": 156099, "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.SumOut", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R1-SUMOUT", "role": "Aggregates CountI, CountZ, CountII and CountIII into the outside contribution SumOut while retaining the simultaneous auxiliary-prime witnesses.", "evidence": "source-body-and-top-chain-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R2-pointHV",
+      "checkpoint": "R2",
+      "source": {"fqn": "UpperTheory.V.HV.pointHV_of_counts", "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.JointWinOfCounts", "path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean", "line": 16, "file_sha256": "51e41fce97664e333ff6e3915640b1a4fd9ca88e06ec39fdcc7d89e4ff2ba41f", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 601949, "kind": "thm", "module_id": 156114, "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.JointWinOfCounts", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R2-POINTHV", "role": "Builds PointHV by feeding sumIn and sumOut with the six count packages and the cohomological countVs bridge.", "evidence": "source-body-and-top-chain-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R2-vwin",
+      "checkpoint": "R2",
+      "source": {"fqn": "UpperTheory.V.HV.vwin_of_counts", "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.JointWinOfCounts", "path": "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean", "line": 30, "file_sha256": "51e41fce97664e333ff6e3915640b1a4fd9ca88e06ec39fdcc7d89e4ff2ba41f", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 600195, "kind": "thm", "module_id": 156114, "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.JointWinOfCounts", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R2-VWIN", "role": "Combines JointWin 401 from counts and ThmBab with the free ThmBc branch to construct the active VWin consumer input.", "evidence": "source-body-and-top-chain-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R3-literature-every",
+      "checkpoint": "R3",
+      "source": {"fqn": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin", "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin", "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean", "line": 810, "file_sha256": "b5c66d7556a0c71db1516e8316cd675cd36e2e07a410793e9fda874327c25b7d", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 489608, "kind": "thm", "module_id": 162303, "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R3-LITERATURE-VWIN", "role": "Consumes the OpenLiteratureStatements record and VWin, constructs theta/local-matching, covolume and LLC inputs, and returns EveryCharacter; deep published suppliers remain semantic boundaries.", "evidence": "source-body-and-III3/end-to-end-audits", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R3-green-every",
+      "checkpoint": "R3",
+      "source": {"fqn": "UpperTheory.Top.every_character_of_green_v_win", "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopPlug", "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean", "line": 16, "file_sha256": "833607dc3c60982fcc755363e75ae68e0d0eebb4cb2ec9e33ce69d496bfc03ff", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 932303, "kind": "thm", "module_id": 158354, "module": "Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopPlug", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R3-GREEN-VWIN", "role": "Consumes Green, VWin and a nonempty linked HypsAlt package, obtains ZeroFreeAll, then applies the imprimitive reduction to return EveryCharacter.", "evidence": "source-body-and-top-chain-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing"]
+    },
+    {
+      "id": "R4-rh-of-every",
+      "checkpoint": "R4",
+      "source": {"fqn": "Formalism.VW.rh_of_every", "module": "Formalism.GammaFactorNonvanishing.CritLine", "path": "src/Formalism/GammaFactorNonvanishing/CritLine.lean", "line": 29, "file_sha256": "69f3b68155ab6bc8384a9218bed8809d01bb179d91774b80f4b7d7435986341d", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 1478236, "kind": "thm", "module_id": 24799, "module": "Formalism.GammaFactorNonvanishing.CritLine", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": null, "artifact_key": null, "status": "OPEN_NO_EXACT_NODE_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R4-RH-OF-EVERY", "role": "Specializes EveryCharacter to the modulus-one Dirichlet character and transports the right-half nonvanishing statement to Mathlib RiemannHypothesis.", "evidence": "source-body-and-top-chain-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing", "axiom.exact_set missing; the export axiom set may not be borrowed for this intermediate theorem"]
+    },
+    {
+      "id": "R4-riemannHypothesis",
+      "checkpoint": "R4",
+      "source": {"fqn": "riemannHypothesis", "module": "Main", "path": "src/Main.lean", "line": 4, "file_sha256": "79950db1ad48869e7cd8774e6f7d01add301e373b2cc58cf1d7eb63ce6a59b5b", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "compiled": {"node_id": 0, "kind": "thm", "module_id": 186199, "module": "Main", "artifact_key": "dependency-graph-1|graph-nodes=be24f4a4e3ad3816c6c78db82ec2fcb5aafe2208e56cf633a84f10c08f03b527|graph-modules=f978ae3b13294fba15d9e31d6486674d00aa0cf9adb3df9da1c804870b02e288|source=UNRECORDED|export=UNRECORDED", "object_hash": null},
+      "axiom": {"exact_set": ["propext", "Classical.choice", "Quot.sound"], "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad", "status": "CLOSED_EXTERNAL_EXACT_EXPORT_AXIOM_SET"},
+      "semantic": {"row_id": "SEM-R4-EXPORTED-RH", "role": "The Main export theorem has exactly the Mathlib proposition RiemannHypothesis and its body is the wrapper rhOfAll.", "evidence": "source-body-normalized-statement-and-V1-export-audit", "artifact_key": "rh-v1|source=7cbf7a0c32fca1badf05931879a37c3f8a2b03b4|lean=v4.33.1|mathlib=0df444a360eaa60ab8c11dca51a86af692955474|export=9146dfb4148e24d2252e04c50742f3e49dd126dfcc5006d10bf5f873ddf796ad"},
+      "join_status": "OPEN",
+      "missing_or_mismatched": ["compiled.artifact_key is not bound to canonical release key", "compiled.object_hash missing; node-index membership cannot be joined to the export by name alone"]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "audit": "F13 O2 trace-cluster to A4 route",
+  "scope": "six pinned direct source files plus the A4 machine slice",
+  "completion_claim": "NONE",
+  "global_absence_claim": false,
+  "same_route": false,
+  "nodes": [
+    {
+      "id": "T1",
+      "declaration": "GlobalTheory.Top.link_alt",
+      "object_key": "(A,Fm:FamP eps,D3 3 A,TuSize Fm,C0=3)",
+      "output": "Closed (D3 3 A) (fun Fm _ => TuSize Fm -> LinkS Fm 3)",
+      "evidence": "source body calls theoremS_transport_link_zero and exact lS"
+    },
+    {
+      "id": "T2",
+      "declaration": "GlobalTheory.Top.link_alt_alt_bis",
+      "object_key": "(A,Fm:FamP eps,D3 3 A,TuSize Fm,C0=3)",
+      "output": "Closed (D3 3 A) (fun Fm _ => TuSize Fm -> LinkS Fm 3)",
+      "evidence": "imports LinkAlt but reimplements theoremS_transport_link_zero and exact lS"
+    },
+    {
+      "id": "T3",
+      "declaration": "Formalism.MainNotions.GlobalTheoremInputs",
+      "object_key": "(eps,Fm:FamP eps,Cabs,CH,C0=3)",
+      "output": "LinkG Fm & LinkS Fm 3 & LinkIRR Fm & LinkDIV Fm Cabs CH & LinkMu Fm",
+      "evidence": "direct definition"
+    },
+    {
+      "id": "T4",
+      "declaration": "Formalism.MainNotions.LinkGLOBAL",
+      "object_key": "(eps,Fm,Cabs,CH,C0=3,eD,eL)",
+      "output": "ChosenE -> GlobalTheoremInputs -> eventual ChainTied",
+      "evidence": "direct definition"
+    },
+    {
+      "id": "T5",
+      "declaration": "Formalism.MainNotions.ChainTied",
+      "object_key": "(eps,Fm,x,i0,Dd,C,Xpp,ell,N,TT,T2,a,w,eta,X',theta)",
+      "output": "existential TiePts/TieGlobal/TieLocal/TieArith plus L-chain bounds",
+      "evidence": "direct definition in TieGlobal.lean"
+    },
+    {
+      "id": "A1",
+      "declaration": "UpperTheory.One.vwin_of_row",
+      "object_key": "h:UpperTheory.GalStar.Row0b(fun h rc => UpperTheory.Zero.LLC.IsRecT h rc)",
+      "output": "UpperTheory.Top.VWin",
+      "evidence": "direct body calls automorphic_window_of_inputs"
+    },
+    {
+      "id": "A2",
+      "declaration": "UpperTheory.One.Join.automorphic_window_of_inputs",
+      "object_key": "(OpenImageCondition,BaseChangeIsobaricN,UpperTheory.V.Z.Win.RowT)",
+      "output": "UpperTheory.Top.VWin",
+      "evidence": "direct body calls v_window_of_depth_zero_residual_bc_cm"
+    }
+  ],
+  "edges": [
+    {"from": "T1", "to": "T3", "kind": "field_compatible_only", "detail": "supplies LinkS field only; no full bundle constructor"},
+    {"from": "T2", "to": "T3", "kind": "field_compatible_only", "detail": "parallel LinkS supplier; does not call T1"},
+    {"from": "T3", "to": "T4", "kind": "actual_definition_premise", "detail": "GlobalTheoremInputs is the second premise of LinkGLOBAL"},
+    {"from": "T4", "to": "T5", "kind": "actual_definition_output", "detail": "LinkGLOBAL returns eventual ChainTied"},
+    {"from": "A1", "to": "A2", "kind": "actual_declaration_call", "detail": "vwin_of_row calls automorphic_window_of_inputs"}
+  ],
+  "missing_edges": [
+    {
+      "id": "M1",
+      "from": "T1_or_T2",
+      "to": "T3",
+      "missing": "constructor supplying LinkG, LinkIRR, LinkDIV, and LinkMu beside LinkS",
+      "status": "terminal_omission_in_pinned_files"
+    },
+    {
+      "id": "M2",
+      "from": "T5",
+      "to": "A1_or_A2",
+      "missing": "adapter from ChainTied/FamP/D7 objects to Row0b IsRecT or automorphic-window inputs",
+      "status": "terminal_omission_in_pinned_files"
+    }
+  ],
+  "verdict": "distinct_direct_routes_no_recorded_adapter"
+}

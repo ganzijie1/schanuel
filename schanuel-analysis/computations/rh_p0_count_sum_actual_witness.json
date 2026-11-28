@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_P0_COUNT_SUM_ACTUAL_WITNESS",
+  "date": "2026-11-26",
+  "claim_boundary": {
+    "real_rh_types_bound": true,
+    "lean_source_constructed": true,
+    "lean_compiled": false,
+    "formula_trace_exported": false,
+    "g1_closed": false,
+    "rh_proved": false,
+    "schanuel_proved": false
+  },
+  "project_root": "E:/schanuel/anthropic-rh-grh/lean-source",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "source_modules": [
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.FinalLe",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.SumOut"
+  ],
+  "certificate_records": [
+    {
+      "name": "SumInCert",
+      "inputs": ["CountII", "CountV", "CountVs", "CountIV"],
+      "output": "SumIn",
+      "producer": "UpperTheory.V.HV.sumIn",
+      "producer_equality": "rfl"
+    },
+    {
+      "name": "SumOutCert",
+      "inputs": ["CountI", "CountZ", "CountII", "CountIII"],
+      "output": "SumOut",
+      "producer": "UpperTheory.V.HV.sumOut",
+      "producer_equality": "rfl"
+    }
+  ],
+  "witness_projections": [
+    "countIExponent",
+    "countIR1",
+    "countIR2",
+    "countShapeExponent",
+    "countIVExponent",
+    "sumInExponent",
+    "sumOutExponent",
+    "sumOutR1",
+    "sumOutR2"
+  ],
+  "prime_recovery_lemmas": [
+    "countIR1_prime",
+    "countIR2_prime",
+    "sumOutR1_prime",
+    "sumOutR2_prime"
+  ],
+  "projection_laws": [
+    "assembleIn_countII",
+    "assembleIn_countV",
+    "assembleIn_countVs",
+    "assembleIn_countIV",
+    "assembleIn_output",
+    "assembleOut_countI",
+    "assembleOut_countZ",
+    "assembleOut_countII",
+    "assembleOut_countIII",
+    "assembleOut_output"
+  ],
+  "compile_attempt": {
+    "command": "lake env lean E:/schanuel/schanuel-analysis/computations/rh_count_sum_actual_witness.lean",
+    "status": "BLOCKED_MISSING_TOOLCHAIN_NETWORK_RESET",
+    "evidence": "elan reported SSL connect error while fetching the absent pinned toolchain"
+  },
+  "remaining_obligations": [
+    "compile the actual-source certificate with Lean 4.33.1",
+    "refactor sumIn and sumOut to export formula-bearing constructors",
+    "make old SumIn/SumOut theorem statements forgetful corollaries",
+    "compile formula equalities and retained-prime equalities at every dependent key"
+  ],
+  "result": {
+    "exact_theorem_application_edges": 2,
+    "definitional_projection_laws": 10,
+    "real_existential_choice_projections": 9,
+    "prime_recovery_lemmas": 4,
+    "lean_source_status": "CONSTRUCTED",
+    "lean_compile_status": "BLOCKED_MISSING_TOOLCHAIN_NETWORK_RESET",
+    "formula_trace_status": "OPEN_REFACTOR",
+    "g1_status": "PARTIAL_SOURCE_CERTIFICATE_NOT_COMPILED",
+    "completion_claim": false
+  }
+}
+

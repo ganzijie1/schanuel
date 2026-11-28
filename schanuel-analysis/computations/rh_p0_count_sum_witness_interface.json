@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_P0_COUNT_SUM_WITNESS_INTERFACE",
+  "date": "2026-11-26",
+  "scope": "G1 finite formal specification for witness-bearing Count/Sum assembly; no Lean implementation and no RH claim",
+  "source_root": "E:/schanuel/anthropic-rh-grh/lean-source",
+  "source_files": {
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/Counts.lean": "254c65905352f3e12e17dd89c95748a163c7b27eee2a79b377c7e7b8ca9e60ec",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean": "a38e1c93e69db5d8538cf33af60182e5f987a25f06f0d52fbd62b5de6a714a4f",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean": "73629ec4189b6264c37e6a256fc5c4628a464e945e9a6014f363bc870a99e4aa",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean": "2c0ae2ecb17b92cc6a3b19e4f2c738e2cd5224a99ec109727f2dd99d299f7c3b"
+  },
+  "claim_boundary": {
+    "interface_specified": true,
+    "finite_formula_prototype_checked": true,
+    "lean_records_implemented": false,
+    "lean_compiled": false,
+    "g1_certificate_edge_closed": false,
+    "rh_proved": false
+  },
+  "semantic_rule": "Every certificate has a forget map to the existing proposition at the identical dependent key; no existing Count/Sum proposition is strengthened or replaced.",
+  "interfaces": [
+    {
+      "name": "CountShapeCert",
+      "sort": "Type",
+      "parameters": ["branch", "chi:PChar"],
+      "witness_fields": ["exponent:Nat", "valid:the original CountShape universal body at chi"],
+      "metadata_fields": ["producer:ProducerRef"],
+      "forget_target": "the chi-component of CountShape branch"
+    },
+    {
+      "name": "CountICert",
+      "sort": "Type",
+      "parameters": ["chi:PChar"],
+      "witness_fields": ["exponent:Nat", "r1:Nat", "r2:Nat", "r1_prime", "r2_prime", "valid:the original CountI universal body at chi"],
+      "metadata_fields": ["producer:ProducerRef"],
+      "forget_target": "the chi-component of CountI"
+    },
+    {
+      "name": "CountIVCert",
+      "sort": "Type",
+      "parameters": ["chi:PChar", "l:Nat.Primes", "j:Nat", "hl:(l:Nat) in Bchi chi"],
+      "witness_fields": ["exponent:Nat", "valid:the original CountIV universal body at chi,l,j,hl"],
+      "metadata_fields": ["producer:ProducerRef"],
+      "forget_target": "the chi,l,j,hl-component of CountIV"
+    },
+    {
+      "name": "BareSumInCert",
+      "sort": "Type",
+      "parameters": ["chi:PChar", "l:Nat.Primes", "j:Nat", "hl:(l:Nat) in Bchi chi"],
+      "witness_fields": ["exponent:Nat", "valid:the original SumIn universal body at chi,l,j,hl"],
+      "metadata_fields": [],
+      "forget_target": "the chi,l,j,hl-component of SumIn"
+    },
+    {
+      "name": "BareSumOutCert",
+      "sort": "Type",
+      "parameters": ["chi:PChar"],
+      "witness_fields": ["exponent:Nat", "r1:Nat", "r2:Nat", "r1_prime", "r2_prime", "valid:the original SumOut universal body at chi"],
+      "metadata_fields": [],
+      "forget_target": "the chi-component of SumOut"
+    },
+    {
+      "name": "AssembledSumInCert",
+      "sort": "Type",
+      "parameters": ["chi:PChar", "l:Nat.Primes", "j:Nat", "hl:(l:Nat) in Bchi chi"],
+      "witness_fields": ["inputs:SumInInputBundle", "output:BareSumInCert", "cm:Nat", "cm_eq", "output_eq", "charges:CostLedger"],
+      "metadata_fields": ["assembler=UpperTheory.V.HV.sumIn"],
+      "forget_target": "the chi,l,j,hl-component of SumIn"
+    },
+    {
+      "name": "AssembledSumOutCert",
+      "sort": "Type",
+      "parameters": ["chi:PChar"],
+      "witness_fields": ["inputs:SumOutInputBundle", "output:BareSumOutCert", "k:Nat", "k_eq", "output_eq", "charges:CostLedger"],
+      "metadata_fields": ["assembler=UpperTheory.V.HV.sumOut"],
+      "forget_target": "the chi-component of SumOut"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "A_IN",
+      "input_bundle": ["CountII exponent C2", "CountV exponent C5", "CountVs exponent C6", "CountIV exponent C4"],
+      "selector": "Cm=max(C2,max(C5,C6))",
+      "output_formula": "C_in=C4+2*Cm+9+l*chi.N",
+      "preserved_keys": ["chi", "l", "j", "hl", "host", "host.chi=chi", "t", "B", "E", "IsChiField", "Omega", "ld", "LayerLe"],
+      "source_anchor": "FinalLe.lean:86-101"
+    },
+    {
+      "id": "A_OUT",
+      "input_bundle": ["CountI exponent C1 and primes r1,r2", "CountZ exponent CZ", "CountII exponent C2", "CountIII exponent C3"],
+      "selector": "K=max(CZ,max(C2,C3))",
+      "output_formula": "C_out=C1+3*K+4",
+      "preserved_keys": ["chi", "r1", "r2", "host", "host.chi=chi", "t", "E", "IsChiField", "Omega", "ld", "S", "outside_Bchi"],
+      "source_anchor": "SumOut.lean:49-59"
+    }
+  ],
+  "projection_laws": [
+    {"id": "P1", "law": "project_II(assembleIn(b)) = b.countII", "status": "DEFINITIONAL_IN_SPEC"},
+    {"id": "P2", "law": "project_V(assembleIn(b)) = b.countV", "status": "DEFINITIONAL_IN_SPEC"},
+    {"id": "P3", "law": "project_Vs(assembleIn(b)) = b.countVs", "status": "DEFINITIONAL_IN_SPEC"},
+    {"id": "P4", "law": "project_IV(assembleIn(b)) = b.countIV", "status": "DEFINITIONAL_IN_SPEC"},
+    {"id": "P5", "law": "project_I(assembleOut(b)) = b.countI, including identical r1,r2", "status": "DEFINITIONAL_IN_SPEC"},
+    {"id": "P6", "law": "project_Z/II/III(assembleOut(b)) = the corresponding input", "status": "DEFINITIONAL_IN_SPEC"},
+    {"id": "P7", "law": "forget(assembleIn/Out(b)) is the existing SumIn/SumOut proposition at the same dependent key", "status": "PROOF_OBLIGATION_REUSES_SOURCE_BODY"},
+    {"id": "P8", "law": "there is no project : BareSumInCert or SumIn Prop -> original Count input bundle", "status": "INTENTIONALLY_ABSENT_NONINVERTIBLE"},
+    {"id": "P9", "law": "there is no project : BareSumOutCert or SumOut Prop -> original Count input bundle", "status": "INTENTIONALLY_ABSENT_NONINVERTIBLE"}
+  ],
+  "cost_owners": [
+    {"assembly": "A_IN", "term": "C4", "owner": "CountIV", "mode": "PASSTHROUGH_ONCE"},
+    {"assembly": "A_IN", "term": "2*max(C2,max(C5,C6))", "owner": "sumIn.max_normalization", "mode": "AGGREGATE_ONCE_NOT_PER_BRANCH"},
+    {"assembly": "A_IN", "term": "9", "owner": "sumIn.final_le_slack", "mode": "ADD_ONCE"},
+    {"assembly": "A_IN", "term": "l*chi.N", "owner": "sumIn.local_prime_field_absorption", "mode": "ADD_ONCE"},
+    {"assembly": "A_OUT", "term": "C1", "owner": "CountI", "mode": "PASSTHROUGH_ONCE"},
+    {"assembly": "A_OUT", "term": "3*max(CZ,max(C2,C3))", "owner": "sumOut.case_normalization", "mode": "AGGREGATE_ONCE_NOT_PER_BRANCH"},
+    {"assembly": "A_OUT", "term": "4", "owner": "sumOut.final_le_slack", "mode": "ADD_ONCE"}
+  ],
+  "supplier_matrix": [
+    {"field": "Count exponents and validity proofs", "supplier": "current CountI/CountShape/CountIV propositions", "extraction": "CLASSICAL_NONCOMPUTABLE_WRAPPER", "status": "AVAILABLE_WITH_CLASSICAL_CHOICE"},
+    {"field": "CountI r1,r2 and primality", "supplier": "current CountI proposition", "extraction": "CLASSICAL_NONCOMPUTABLE_WRAPPER", "status": "AVAILABLE_WITH_CLASSICAL_CHOICE"},
+    {"field": "Sum output validity", "supplier": "proof bodies of sumIn and sumOut", "extraction": "REFACTOR_OR_DUPLICATE_LOCAL_PROOF_BODY", "status": "SOURCE_AVAILABLE_NOT_API_EXPORTED"},
+    {"field": "exact output formula and selector equality", "supplier": "proof bodies of FinalLe.lean and SumOut.lean", "extraction": "NEW_WRAPPER_FIELDS", "status": "SOURCE_AVAILABLE_NOT_THEOREM_TYPE"},
+    {"field": "producer declaration identity", "supplier": "none in current proposition", "extraction": "AUDIT_ANNOTATION", "status": "NO_SEMANTIC_SUPPLIER"},
+    {"field": "source artifact hash", "supplier": "external source audit", "extraction": "CHECKER_ANNOTATION", "status": "NO_LEAN_TERM_SUPPLIER"},
+    {"field": "unique cost owner labels", "supplier": "none in current theorem types", "extraction": "NEW_LEDGER_ANNOTATION", "status": "NO_SEMANTIC_SUPPLIER"},
+    {"field": "projected original Count certificates", "supplier": "AssembledSumInCert/AssembledSumOutCert retained input bundle only", "extraction": "RECORD_PROJECTION", "status": "AVAILABLE_ONLY_AFTER_ENRICHED_ASSEMBLY"},
+    {"field": "original Count certificates from arbitrary Sum proposition", "supplier": "none", "extraction": "IMPOSSIBLE_FROM_FORGOTTEN_EXISTENTIAL_DATA", "status": "NO_SUPPLIER"}
+  ],
+  "finite_prototypes": [
+    {"id": "TIN", "inputs": {"C2": 3, "C5": 5, "C6": 4, "C4": 7, "l": 11, "chiN": 13}, "selector": 5, "output": 169},
+    {"id": "TOUT", "inputs": {"C1": 8, "CZ": 4, "C2": 6, "C3": 5, "r1": 7, "r2": 11}, "selector": 6, "output": 30, "preserved": {"r1": 7, "r2": 11}}
+  ],
+  "result": {
+    "minimal_interfaces": 7,
+    "assembly_maps_specified": 2,
+    "projection_laws": 9,
+    "cost_owner_terms": 7,
+    "fields_with_no_semantic_supplier": 4,
+    "specification_status": "CLOSED_FINITE_SPEC",
+    "lean_implementation_status": "OPEN",
+    "g1_status": "OPEN_IMPLEMENTATION",
+    "completion_claim": false
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "audit": "F13/A3 trace-cluster typed-provider binding",
+  "scope": "minimal GlobalTheoremInputs/LinkGLOBAL family chain",
+  "completion_claim": "NONE",
+  "a4_reachable": false,
+  "rows": [
+    {
+      "id": "B01",
+      "layer": "II4-local",
+      "declaration": "LinkS_at",
+      "object_key": "(D=Fm.D x i,L=Fm.L x i,C0,Gam=GamOf L,eta0,eta1,e0,u,u')",
+      "family_prefix": "eps,Fm,x>=x0,i:Fm.Ix x",
+      "charge_owner": "duS/Dstar and wordwise hs defects at LinkS_at",
+      "consumer_occurrence": "linkS_of_standing_hypotheses constructs LinkS_at for Fm.L x i",
+      "evidence_stage": "SOURCE_EXACT_LOCAL",
+      "status": "bound"
+    },
+    {
+      "id": "B02",
+      "layer": "II4-family",
+      "declaration": "linkS_of_standing_hypotheses",
+      "object_key": "LinkS Fm C0",
+      "family_prefix": "exists x0, forall x>=x0, forall i:Fm.Ix x",
+      "charge_owner": "frame threshold xF; no additive global constant",
+      "consumer_occurrence": "linkGLOBAL_of: hFr cPr cCo lS lI lD",
+      "evidence_stage": "SOURCE_EXACT_FAMILY",
+      "status": "bound"
+    },
+    {
+      "id": "B03",
+      "layer": "II3-word",
+      "declaration": "wordFacts_of_face",
+      "object_key": "(D,L=Fm.L x i,C,Cabs,u,D.div.Nu u,D.div.RR,D.div.Bk u,D.div.h u)",
+      "family_prefix": "fixed x,i,u under the eventual Fm prefix",
+      "charge_owner": "OneMapIntoCC, htMap<=h, and the word main inequality",
+      "consumer_occurrence": "linkDIV_at_words: (fun u => P.wordFacts ... u).mono ...",
+      "evidence_stage": "SOURCE_EXACT_WORD",
+      "status": "bound"
+    },
+    {
+      "id": "B04",
+      "layer": "II3-local-assembly",
+      "declaration": "linkDIV_at_words",
+      "object_key": "LinkDIV_at (Fm.L x i) C Cabs CH",
+      "family_prefix": "x>=M,i:Fm.Ix x; all words u share C",
+      "charge_owner": "WordFacts owns word costs; Compl3, frame-number, adm11/adm13, rationality, RRFull, ZeroAbove remain separate",
+      "consumer_occurrence": "linkDIVt_of_rows returns the local LinkDIV_at at x,i",
+      "evidence_stage": "SOURCE_EXACT_LOCAL_ASSEMBLY",
+      "status": "bound"
+    },
+    {
+      "id": "B05",
+      "layer": "II3-family",
+      "declaration": "linkDIVt_of_rows",
+      "object_key": "LinkDIVt Fm Cabs CH = LinkEta Fm -> DIVinN Fm -> LinkDIV Fm Cabs CH",
+      "family_prefix": "eps,Fm; M=max(x1,x3,xH,x2,x5,xb,xr,xl,xa,xo,Rw.1,Fm.x1+1)",
+      "charge_owner": "C=max(max C1 C3)(max C2 0), selected before x and i",
+      "consumer_occurrence": "after LinkEta and DIVinN application, GlobalTheoremInputs field lD",
+      "evidence_stage": "SOURCE_EXACT_FAMILY_TRANSFORMER",
+      "status": "bound_with_explicit_premises"
+    },
+    {
+      "id": "B06",
+      "layer": "II2-audited-provider",
+      "declaration": "slope_bounds : BoundsMu",
+      "object_key": "II2 quotient metric/trace-dual/HN slope object",
+      "family_prefix": "no FamP-to-LinkMu instantiation edge found in the audited declarations",
+      "charge_owner": "finite index, infinite Gram, field shift, frame defect in II2 ledger",
+      "consumer_occurrence": "NONE in LinkMu/linkGLOBAL_of chain",
+      "evidence_stage": "SOURCE_EXACT_CORE_ONLY",
+      "status": "terminal_omission"
+    },
+    {
+      "id": "B07",
+      "layer": "trace-cluster-LinkMu",
+      "declaration": "linkMu_of_linkDIV",
+      "object_key": "LinkMu Fm = eventual NprimeMuR (Fm.L x i) C",
+      "family_prefix": "eps,Fm plus LinkDIV,NuFullF,MuRank,MuTu,MuDGam",
+      "charge_owner": "SlopesNF constant C1",
+      "consumer_occurrence": "linkGLOBAL_of: hSN lG lMu -> (C1,xN,...)",
+      "evidence_stage": "SOURCE_EXACT_ALTERNATE_PROVIDER",
+      "status": "bound_not_from_II2_slope_bounds"
+    },
+    {
+      "id": "B08",
+      "layer": "joint-consumer",
+      "declaration": "GlobalTheoremInputs",
+      "object_key": "(Fm,Cabs,CH,C0): LinkG & LinkS & LinkIRR & LinkDIV & LinkMu",
+      "family_prefix": "one identical Fm : FamP eps",
+      "charge_owner": "record/bundle only; no charge",
+      "consumer_occurrence": "linkGLOBAL_of destructures hIn as lG,lS,lI,lD,lMu",
+      "evidence_stage": "SOURCE_EXACT_INTERFACE_AND_USE",
+      "status": "bound"
+    },
+    {
+      "id": "B09",
+      "layer": "budget-consumer",
+      "declaration": "linkGLOBAL_of",
+      "object_key": "LinkGLOBAL Fm Cabs CH C0 Cabs eL -> eventual ChainTied Fm ... x",
+      "family_prefix": "one Fm; one final threshold combining xN,xL,xF,xD and other branches",
+      "charge_owner": "Cd once as max Cd 0; C1 once; LinkS only through xF",
+      "consumer_occurrence": "final constant max Cd 0 + Cc + Cs + C1 + Cl + 6",
+      "evidence_stage": "SOURCE_EXACT_ACTIVE_TRACE_CONSUMER",
+      "status": "bound"
+    },
+    {
+      "id": "B10",
+      "layer": "A4-boundary",
+      "declaration": "A4 active consumer slice",
+      "object_key": "R2/R3/R4 VWin/everyCharacter/RH chain",
+      "family_prefix": "A4 recorded source slice",
+      "charge_owner": "NONE",
+      "consumer_occurrence": "no LinkS, LinkDIV, LinkMu, GlobalTheoremInputs, LinkGLOBAL, or ChainTied node/edge",
+      "evidence_stage": "MACHINE_SLICE_NEGATIVE_BOUNDARY",
+      "status": "terminal_omission"
+    }
+  ],
+  "edges": [
+    ["B01", "B02"],
+    ["B03", "B04"],
+    ["B04", "B05"],
+    ["B05", "B08"],
+    ["B07", "B08"],
+    ["B02", "B08"],
+    ["B08", "B09"]
+  ],
+  "terminal_omissions": [
+    {
+      "id": "O1",
+      "from": "B06",
+      "missing_edge": "slope_bounds/BoundsMu -> LinkMu Fm",
+      "no_go": "linkMu_of_linkDIV supplies LinkMu through a distinct LinkDIV+Mu* route and does not call slope_bounds"
+    },
+    {
+      "id": "O2",
+      "from": "B09",
+      "missing_edge": "ChainTied/LinkGLOBAL -> any A4 node",
+      "no_go": "the A4 machine slice contains none of the trace-cluster declarations"
+    }
+  ]
+}

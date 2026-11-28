@@ -1,0 +1,236 @@
+{
+  "audit": "A8 EndToEndFailureDAGAudit",
+  "scope": "A4 active spine plus confirmed A1/A5/A7 and II3/II4/III2 witnesses; not a full-tree census",
+  "full_census": false,
+  "completion_claim": "NONE",
+  "consumers": [
+    {"id": "C_VWIN", "label": "row/count/sum to VWinAt quantitative bridge"},
+    {"id": "C_CHAR", "label": "every-character quantitative assembly"},
+    {"id": "C_RH", "label": "R4 RH export"},
+    {"id": "C_PAIRU", "label": "pairU construction"},
+    {"id": "C_CARU", "label": "CarU construction"},
+    {"id": "C_ANALYTIC", "label": "analytic zero-free input"},
+    {"id": "C_TRACE", "label": "trace-formula quantitative family"},
+    {"id": "C_GEOM", "label": "geometry/covolume quantitative family"}
+  ],
+  "fallbacks": [
+    {
+      "id": "K_PAIRU_DIRECT",
+      "kind": "mathematical",
+      "supplier": "pairU_of_star_alt H",
+      "depends_on": ["D_STAR_ALT"],
+      "consumer": "C_PAIRU"
+    },
+    {
+      "id": "K_CARU_DIRECT",
+      "kind": "mathematical",
+      "supplier": "the substantive CarUAlt input h",
+      "depends_on": ["D_CARU_ALT"],
+      "consumer": "C_CARU"
+    },
+    {
+      "id": "K_INTERNAL_SUPPLIERS",
+      "kind": "mathematical",
+      "supplier": "the internal suppliers used by W5/W6 after erasing the ignored O parameter",
+      "depends_on": ["D_INTERNAL_W5", "D_INTERNAL_W6"],
+      "consumer": "C_ANALYTIC"
+    }
+  ],
+  "failures": [
+    {
+      "id": "F01",
+      "branch": "reachability",
+      "witness": "an import edge without an active consumer",
+      "status": "excluded",
+      "fallback": null,
+      "consumer": "C_RH",
+      "evidence": "A4 uses active consumer slices; import-only reachability is a false positive",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F02",
+      "branch": "artifact_join",
+      "witness": "source theorem exists but has no checked compiled descendant",
+      "status": "open",
+      "fallback": null,
+      "consumer": "C_RH",
+      "evidence": "A6 ArtifactJoinAudit has not yet joined every active source theorem to a compiled artifact",
+      "uncovered": true,
+      "next_certificate": "A6 ArtifactJoinAudit"
+    },
+    {
+      "id": "F03",
+      "branch": "row_to_vwin",
+      "witness": "A1 edge E03 vwin_of_row lacks the row/PChar/window/401/cost/evidence join",
+      "status": "open",
+      "fallback": null,
+      "consumer": "C_VWIN",
+      "evidence": "RH-TOP-CHAIN-OBJECT-KEY-AUDIT-BATCH1.md E03",
+      "uncovered": true,
+      "next_certificate": "typed E03 provider and normalization certificate"
+    },
+    {
+      "id": "F04",
+      "branch": "quantifiers",
+      "witness": "a constant selected after row, cover, or character",
+      "status": "open",
+      "fallback": null,
+      "consumer": "C_CHAR",
+      "evidence": "quantifier inversion remains pending A2",
+      "uncovered": true,
+      "next_certificate": "A2 QuantifierOrderAudit"
+    },
+    {
+      "id": "F05",
+      "branch": "budget",
+      "witness": "the same defect may be charged twice across active descendants",
+      "status": "open",
+      "fallback": null,
+      "consumer": "C_CHAR",
+      "evidence": "duplicate budget charging remains pending A3",
+      "uncovered": true,
+      "next_certificate": "A3 ConstantProvenanceAudit"
+    },
+    {
+      "id": "F06",
+      "branch": "hidden_channel",
+      "witness": "absence of a textual projection is used as proof that a field is dead",
+      "status": "excluded",
+      "fallback": null,
+      "consumer": "C_TRACE",
+      "evidence": "A5 forbids textual absence as a dead-field certificate; only TransportedAlt.t is scoped dead for FamP.Large",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F07",
+      "branch": "published_input",
+      "witness": "siegel_eisenstein_simple_pole is credited from UnusedSlot72=True := trivial",
+      "status": "excluded",
+      "fallback": null,
+      "consumer": "C_ANALYTIC",
+      "evidence": "A7 W7 establishes a name/type/model mismatch",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F08",
+      "branch": "published_input",
+      "witness": "field_of_starFull_alt is credited with additional LLC/converse/exhaustion content",
+      "status": "fallback",
+      "fallback": "K_PAIRU_DIRECT",
+      "consumer": "C_PAIRU",
+      "evidence": "A7 W2: field_of_starFull_alt _ _ _ H = pairU_of_star_alt H",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F09",
+      "branch": "published_input",
+      "witness": "carU_of_finite_gl_recT is credited with finite-GL/LLC work",
+      "status": "fallback",
+      "fallback": "K_CARU_DIRECT",
+      "consumer": "C_CARU",
+      "evidence": "A7 W4: carU_of_finite_gl_recT _ _ h = h",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F10",
+      "branch": "published_input",
+      "witness": "W5/W6 wrappers are credited for an ignored O premise",
+      "status": "fallback",
+      "fallback": "K_INTERNAL_SUPPLIERS",
+      "consumer": "C_ANALYTIC",
+      "evidence": "A7 records ignored O parameters but substantive internal suppliers",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F11",
+      "branch": "budget",
+      "witness": "inactive third_descent_inequality is used to improve the active budget",
+      "status": "excluded",
+      "fallback": null,
+      "consumer": "C_TRACE",
+      "evidence": "II3 active-consumer audit marks the theorem inactive",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F12",
+      "branch": "frame_identity",
+      "witness": "same-named II2/II3/II4 frames are substituted without typed object equality",
+      "status": "excluded",
+      "fallback": null,
+      "consumer": "C_TRACE",
+      "evidence": "II3/II4 establish distinct frame roles; name equality is not object equality",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F13",
+      "branch": "trace_binding",
+      "witness": "full active-family quantitative provider binding across II2/II3/II4",
+      "status": "open",
+      "fallback": null,
+      "consumer": "C_TRACE",
+      "evidence": "II4 leaves full active-family quantitative binding open",
+      "uncovered": true,
+      "next_certificate": "typed provider-to-consumer binding certificate"
+    },
+    {
+      "id": "F14",
+      "branch": "determinant_line",
+      "witness": "cross-cover/tower transport changes or fails to identify the common determinant line",
+      "status": "open",
+      "fallback": null,
+      "consumer": "C_GEOM",
+      "evidence": "F14 fixed-file audit locates the actual consumer: row_rRows_of_parts_alt stores covol := hL3 ... i and miStar := hM ... i independently; no direct L3 sum is present, while all six chain-composition fields are absent",
+      "uncovered": true,
+      "next_certificate": "ChainCompositionCertificate bound to the actual covol consumer: chain determinant line, m(X), cross-cover normalization, joint energy, terminal estimate, and once-paid charge owner"
+    },
+    {
+      "id": "F15",
+      "branch": "route_separation",
+      "witness": "the separate non-windowed Landau route is rejected solely because a windowed route also exists",
+      "status": "excluded",
+      "fallback": null,
+      "consumer": "C_ANALYTIC",
+      "evidence": "the two routes have distinct premises and consumers; coexistence alone is not a cycle",
+      "uncovered": false,
+      "next_certificate": null
+    },
+    {
+      "id": "F16",
+      "branch": "global_census",
+      "witness": "a fallback outside the audited active slice may import its own downstream consumer",
+      "status": "open",
+      "fallback": null,
+      "consumer": "C_RH",
+      "evidence": "A8 is deliberately not a full-tree fallback census",
+      "uncovered": true,
+      "next_certificate": "global fallback import census"
+    }
+  ],
+  "edges": [
+    {"from": "D_STAR_ALT", "to": "K_PAIRU_DIRECT", "kind": "supplies"},
+    {"from": "K_PAIRU_DIRECT", "to": "C_PAIRU", "kind": "supplies"},
+    {"from": "F08", "to": "K_PAIRU_DIRECT", "kind": "resolved_by"},
+    {"from": "D_CARU_ALT", "to": "K_CARU_DIRECT", "kind": "supplies"},
+    {"from": "K_CARU_DIRECT", "to": "C_CARU", "kind": "supplies"},
+    {"from": "F09", "to": "K_CARU_DIRECT", "kind": "resolved_by"},
+    {"from": "D_INTERNAL_W5", "to": "K_INTERNAL_SUPPLIERS", "kind": "supplies"},
+    {"from": "D_INTERNAL_W6", "to": "K_INTERNAL_SUPPLIERS", "kind": "supplies"},
+    {"from": "K_INTERNAL_SUPPLIERS", "to": "C_ANALYTIC", "kind": "supplies"},
+    {"from": "F10", "to": "K_INTERNAL_SUPPLIERS", "kind": "resolved_by"},
+    {"from": "C_PAIRU", "to": "C_RH", "kind": "feeds"},
+    {"from": "C_CARU", "to": "C_RH", "kind": "feeds"},
+    {"from": "C_ANALYTIC", "to": "C_RH", "kind": "feeds"},
+    {"from": "C_TRACE", "to": "C_CHAR", "kind": "feeds"},
+    {"from": "C_GEOM", "to": "C_CHAR", "kind": "feeds"},
+    {"from": "C_VWIN", "to": "C_CHAR", "kind": "feeds"},
+    {"from": "C_CHAR", "to": "C_RH", "kind": "feeds"}
+  ]
+}

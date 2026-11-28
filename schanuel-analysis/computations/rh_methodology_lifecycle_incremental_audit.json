@@ -1,0 +1,164 @@
+{
+  "audit_id": "RH-METHODOLOGY-LIFECYCLE-INCREMENTAL-2026-11-26",
+  "scope": "methodology_not_conclusion",
+  "claim_boundary": {
+    "rh_proved": false,
+    "grh_proved": false,
+    "end_to_end_methodology_closed": false,
+    "checker_proves_mathematics": false
+  },
+  "increment_over_existing": [
+    "RH-METHODOLOGY-COMPLETION-CONTRACT.md",
+    "RH-WHOLE-PROOF-METHODOLOGY-GAP-MATRIX.md"
+  ],
+  "status_vocabulary": ["closed_local", "partial", "open"],
+  "lifecycle": [
+    {
+      "id": "L01_OBJECT",
+      "responsibility": "object_design_and_identity",
+      "method": "Package analytic, arithmetic, cohomological, automorphic, geometric, lattice, and metric data in typed objects; propagate an object key rather than matching only ranks or theorem names.",
+      "invariant": "The supplier and consumer refer to the same normalized object, base field, character, lattice, determinant line, metric, and family member.",
+      "status": "partial",
+      "evidence": ["UpperTheory.Top.VWinAt", "UpperTheory.V.HV.GD", "Formalism.DivisorInequality.BoundsMu"],
+      "gap": "No corpus-wide object-key graph joins every role representation from VWin through the cohomology, trace, geometry, and determinant branches.",
+      "exit_certificate": "A machine-readable object graph with typed equality/isometry adapters and an active supplier-consumer path for every load-bearing conversion."
+    },
+    {
+      "id": "L02_QUANTIFIER",
+      "responsibility": "quantifier_and_dependency_design",
+      "method": "Write global-data/constant/threshold/family quantifiers before construction and record every permitted dependency.",
+      "invariant": "No forall-exists reversal and no constant depending on a subsequently selected consumer, row, cover, or family member.",
+      "status": "partial",
+      "evidence": ["UpperTheory.Top.VWinAt", "UpperTheory.V.HV.CountShape"],
+      "gap": "Branch-local prefixes exist, but there is no single dependency DAG reconciling all outer constants and eventual thresholds on the active top chain.",
+      "exit_certificate": "A normalized quantifier AST and dependency lint for every active theorem from branch supplier to VWin and EveryCharacter."
+    },
+    {
+      "id": "L03_FINITE",
+      "responsibility": "finite_reduction_and_compactness",
+      "method": "Replace an infinite or noncompact demand by an exact finite identity, finite obstruction set, finite window, finite family maximum, or terminating tower; retain a return map to the original claim.",
+      "invariant": "The finite surrogate has a proved soundness map back to the original object and all truncation, endpoint, tail, and eventual-threshold losses are charged.",
+      "status": "partial",
+      "evidence": ["Deduction.ch_balance", "Deduction.zeroFree_of_rpow_window", "UpperTheory.Top.exists_pageN"],
+      "gap": "Finite reductions are proved separately, but the corpus lacks a unified ledger classifying exact finite identities, analytic truncations, finite-family maxima, and tower termination together with their return maps.",
+      "exit_certificate": "For each active reduction, a finite-surrogate record containing construction, soundness map, loss owner, endpoint convention, and consumer."
+    },
+    {
+      "id": "L04_LOCAL",
+      "responsibility": "local_solver_and_exception_typing",
+      "method": "Solve each local type exactly, isolate exceptional modes or obstruction classes, and expose them as typed residual data rather than average them away.",
+      "invariant": "Normal and exceptional local cases are exhaustive, disjoint where required, and carry distinct normalization and multiplicity owners.",
+      "status": "partial",
+      "evidence": ["Deduction.CharacterBalance.ramifiedPrimeTerm_eq_zero_of_lt_ramifiedPrime", "Deduction.CharacterBalance.ounram", "UpperTheory.V.HV.GD"],
+      "gap": "Several branches have local type tables, but published local inputs and their field-by-field semantics are not uniformly tied to active global consumers.",
+      "exit_certificate": "An exhaustive local-case certificate whose every residual field is projected by a named global consumer or marked redundant."
+    },
+    {
+      "id": "L05_GLOBAL",
+      "responsibility": "local_to_global_assembly",
+      "method": "Assemble local data by orthogonality, exact sequences, product formula, descent, trace identities, or determinant cocycles, using a branch-specific gluing witness.",
+      "invariant": "All local terms inhabit a common global object and normalization; compatibility squares and descent hypotheses are explicit.",
+      "status": "open",
+      "evidence": ["UpperTheory.FinalTheorems.everyCharacter_of_row", "Formalism.DivisorInequality.slope_bounds"],
+      "gap": "There is no single active reconciliation joining all local-global mechanisms to the same top-chain object graph; end-to-end LG remains open in the existing gap matrix.",
+      "exit_certificate": "A composed active-route diagram with checked object keys, compatibility witnesses, and consumers from every local assembler to VWin."
+    },
+    {
+      "id": "L06_NORMALIZE",
+      "responsibility": "normalization_saturation_and_metric_transport",
+      "method": "Normalize field/place multiplicities, measures, cover degrees, lattice saturation, quotient metrics, and determinant-line bases before aggregation.",
+      "invariant": "Every adapter is an equality, isometry, or a one-time quantified loss; abstract isomorphism or equal Smith data is insufficient.",
+      "status": "open",
+      "evidence": ["Formalism.DivisorInequality.slope_bounds"],
+      "gap": "II1 shifted lattices, II2 quotient metrics, II4 frame metrics, and III2 determinant lines still lack a common same-object isometric bridge.",
+      "exit_certificate": "A chain-indexed normalization certificate containing saturated lattice, based determinant line, quotient metric, transition isometries, and active terminal consumer."
+    },
+    {
+      "id": "L07_BUDGET",
+      "responsibility": "constant_error_and_once_paid_budget",
+      "method": "Assign tails, factors, ranks, divisors, metric defects, heights, and tower energy to typed owners; cancel common bulk before bounding the residual.",
+      "invariant": "Each loss is paid exactly once, every qualitative input used quantitatively has an explicit rate, and all constants obey the L02 dependency prefix.",
+      "status": "open",
+      "evidence": ["Deduction.zeroFree_of_rpow_window", "Formalism.DivisorInequality.slope_bounds"],
+      "gap": "Branch ledgers exist, but no final budget graph proves global uniqueness of charge ownership or closes the determinant/trace/geometry terminal estimate.",
+      "exit_certificate": "An active provider-typed budget DAG with symbolic telescoping, unique owners, shared thresholds, and a verified terminal inequality."
+    },
+    {
+      "id": "L08_CERTIFICATE",
+      "responsibility": "certificate_interface_and_consumption",
+      "method": "Express obligations as typed Props/structures and audit the advertised type, substantive supplier, and actual consumer as a triangle.",
+      "invariant": "A filename, import, constructor, True field, degenerate model, or thin adapter receives no proof credit beyond its normalized type and active projections.",
+      "status": "partial",
+      "evidence": ["UpperTheory.V.HV.CountV", "UpperTheory.FinalTheorems.everyCharacter_of_row", "UpperTheory.FinalTheorems.riemannHypothesis"],
+      "gap": "Representative interface-fidelity audits exist, but the full load-bearing corpus lacks a complete normalized type-supplier-consumer census.",
+      "exit_certificate": "For every load-bearing declaration, an S3-or-stronger triangle with normalized type, supplier closure, active projections, and semantic boundary."
+    },
+    {
+      "id": "L09_VERIFY",
+      "responsibility": "formal_and_computational_verification",
+      "method": "Separate source reading, compiled dependency slices, axiom closure, semantic fidelity, artifact identity, exact finite computation, and kernel replay.",
+      "invariant": "No evidence layer substitutes for another; resource or build failure is not classified as mathematical failure.",
+      "status": "partial",
+      "evidence": ["Main.riemannHypothesis"],
+      "gap": "Export replay is locally strong, but theorem-specific compiled edges, a full semantic census, and reproducible local build closure are incomplete.",
+      "exit_certificate": "Per top export: fixed artifact hash, minimal compiled edge slice, axiom ledger, semantic ledger, replay record, and reproducible environment."
+    },
+    {
+      "id": "L10_FAILURE",
+      "responsibility": "failure_certificate_and_recovery",
+      "method": "Turn failed candidates into typed no-go certificates: object drift, quantifier reversal, missing rate, duplicate charge, dead field, degenerate model, circular route, or resource failure.",
+      "invariant": "Every failure states its scope and cannot be generalized from a sampled absence to a corpus-wide impossibility.",
+      "status": "partial",
+      "evidence": ["Deduction.zeroFree_of_rpow_window", "UpperTheory.FinalTheorems.everyCharacter_of_row"],
+      "gap": "Failures are documented in branch audits, but there is no unified failure DAG that routes each unresolved edge back to its responsible lifecycle stage and active consumer.",
+      "exit_certificate": "A failure DAG with reproducible witness, scope, owning stage, downstream blocked consumer, and an explicit repair contract."
+    },
+    {
+      "id": "L11_CONSUME",
+      "responsibility": "active_top_chain_consumption",
+      "method": "Compose only active suppliers into VWin, EveryCharacter, and the final exported statement; remove provenance edges from unused parameters and inactive declarations.",
+      "invariant": "Every load-bearing edge is a real term-level use on the active route, not name similarity or import reachability.",
+      "status": "open",
+      "evidence": ["UpperTheory.FinalTheorems.everyCharacter_of_row", "UpperTheory.FinalTheorems.everyCharacter", "UpperTheory.FinalTheorems.riemannHypothesis"],
+      "gap": "The final three-term assembly is visible, but its deep row and VWin suppliers are not yet reconciled into a complete same-object, same-quantifier, once-paid active graph.",
+      "exit_certificate": "A minimal active proof-term route from each deep mathematical supplier to the final exports, joined to L01-L10 certificates."
+    }
+  ],
+  "lean_anchors": [
+    {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "tokens": ["theorem UpperTheory.FinalTheorems.everyCharacter_of_row", "theorem UpperTheory.FinalTheorems.riemannHypothesis"]
+    },
+    {
+      "file": "Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean",
+      "tokens": ["def VWinAt", "theorem exists_pageN"]
+    },
+    {
+      "file": "Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/Counts.lean",
+      "tokens": ["structure GD", "def CountShape", "def CountV"]
+    },
+    {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ZeroFreeOfRpowWindow.lean",
+      "tokens": ["theorem zeroFree_of_rpow_window"]
+    },
+    {
+      "file": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean",
+      "tokens": ["lemma ounram", "theorem ch_balance"]
+    },
+    {
+      "file": "Formalism/DivisorInequality/DivisorInequalityProofs/BaseLevelBoundsWithCovolumeHolds.lean",
+      "tokens": ["theorem slope_bounds"]
+    },
+    {
+      "file": "Main.lean",
+      "tokens": ["theorem riemannHypothesis"]
+    }
+  ],
+  "summary": {
+    "closed_local": 0,
+    "partial": 7,
+    "open": 4,
+    "first_systemic_blocker": "L05_GLOBAL",
+    "terminal_systemic_blocker": "L11_CONSUME"
+  }
+}

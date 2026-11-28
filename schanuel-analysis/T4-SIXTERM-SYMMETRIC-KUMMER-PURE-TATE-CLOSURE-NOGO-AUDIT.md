@@ -1,0 +1,313 @@
+# T4 symmetric Kummer to pure-Tate closure no-go audit
+
+Date: 2026-11-27
+
+## 0. Verdict
+
+Let
+
+```text
+L=log(3),   tau=2*pi*i,   P(L)=[[1,L],[0,tau]],
+U_n=[[1,n],[0,1]],        P(L+n tau)=U_n P(L).          (0.1)
+```
+
+The fully symmetric construction of the preceding audit is a legal mixed
+period matrix coefficient.  Pairing its open legs with fixed auxiliary
+vectors, the dual Kummer object, determinant, Poincare evaluation,
+biextension, or a `tau`-homogenization does **not** turn it into a natural
+pure Tate rational section while retaining `q(L)^H`.
+
+The obstruction is exact.  A motivic morphism to a pure Tate line is
+natural under the branch monodromy `U_n`.  Its period coordinate
+`F(L,tau)` must satisfy
+
+```text
+F(L+n tau,tau)=F(L,tau) for every n in Z.              (0.2)
+```
+
+For a polynomial in `L` (allowing Laurent powers of `tau`), (0.2) implies
+
+```text
+F in Q[tau,tau^(-1)].                                 (0.3)
+```
+
+If `q` is nonconstant and nonzero, `q(L+n tau)^H` is nonconstant in `n`.
+Hence the collar value
+
+```text
+det(G_Rees) (product j!) q(L)^H                        (0.4)
+```
+
+cannot be the period of a branch-natural pure Tate rational section through
+any of the tested closures.  The conclusion is functorial, not a numerical
+claim about algebraic independence of `log(3)` and `pi`.
+
+The only successful construction remains the open mixed Kummer matrix
+coefficient.  Closing its legs naturally removes the extension coordinate;
+closing them with a branch-dependent vector preserves the number but is not
+a morphism of rational realizations.
+
+```text
+RANK2_DETERMINANT_RETAINS_L:                 FALSE
+RANK2_PURE_WEIGHT_PROJECTIONS:               1_OR_TAU
+RANK4_END_MATRIX_CONTAINS_L:                 TRUE
+RANK4_NATURAL_INVARIANT_OUTPUTS:              PURE_1_AND_TAU
+POINCARE_EVALUATION_RETAINS_L:                FALSE
+BIEXTENSION_WITHOUT_SPLITTING_RETAINS_VALUE:  FALSE
+TAU_HOMOGENIZATION_IS_BRANCH_INVARIANT:       FALSE
+FIXED_CROSS_REALIZATION_VECTOR_IS_MOTIVIC:    FALSE
+PURE_TATE_SECTION_WITH_PERIOD_qL_POWER_H:     NO_FUNCTORIAL_CONSTRUCTION
+OPEN_MIXED_MATRIX_COEFFICIENT:                VALID
+SCHANUEL_PROVED:                              FALSE
+```
+
+## 1. Rank-two candidates
+
+Choose rational de Rham basis `(d_0,d_1)` and Betti basis `(b_0,b_1)` so
+that the comparison sends the columns to
+
+```text
+c_0=(1,0)^T,       c_1=(L,tau)^T.                     (1.1)
+```
+
+### 1.1 Determinant
+
+The only determinant line is
+
+```text
+det(P)=tau.                                            (1.2)
+```
+
+Thus `Lambda^2 K=Q(1)` is a genuine pure Tate line, but its period forgets
+`L`.  The often suggested expression `det(c_1,c_0)` is `-tau`, not `L`.
+
+One can obtain `L` formally as `det(c_1,e_1)` with `e_1=(0,1)^T`.  There
+are two distinct interpretations:
+
+1. If `e_1` is merely a fixed coordinate vector in the Betti complex
+   realization, this is a legal **open mixed matrix coefficient**, already
+   covered by the preceding audit.
+2. If the same symbol is declared simultaneously to be a de Rham vector and
+   a Betti vector, it is an illegal cross-realization identification.  A
+   de Rham vector must first be transported by `P`; after transport the
+   natural determinant is (1.2).
+
+Therefore the determinant intuition either returns `tau` or silently adds
+a non-motivic splitting.
+
+### 1.2 Weight projections
+
+The two pure graded pieces are `Q(0)` and `Q(1)`, with periods `1` and
+`tau`.  Applying `Gr^W` replaces `P` by `diag(1,tau)`.  There is no third
+rank-two pure projection containing `L`; `L` is precisely the extension
+coordinate between the two weights.
+
+The integral costs are units: `det U_n=1`, `det P=tau`, and the determinant
+lattice needs no denominator or index.  Unit cost is obtained by discarding
+the desired value.
+
+## 2. The complete rank-four `K tensor K^vee` calculation
+
+For the internal-dual normalization use
+
+```text
+P_dual=P^(-T)=[[1,0],[-L/tau,1/tau]].                 (2.1)
+```
+
+In the ordered tensor basis `(00,01,10,11)`, the rank-four comparison is
+
+```text
+P_End=P tensor P_dual
+ =[[1,       0,       L,       0],
+   [-L/tau,  1/tau,  -L^2/tau, L/tau],
+   [0,       0,       tau,     0],
+   [0,       0,      -L,       1]].                   (2.2)
+```
+
+It visibly contains `L` and `L^2/tau`; tensoring with the dual does not by
+itself lose the logarithm.  Branch monodromy is
+
+```text
+U_End=U_n tensor U_n^(-T)
+ =[[1,  0,  n,     0],
+   [-n, 1, -n^2,   n],
+   [0,  0,  1,     0],
+   [0,  0, -n,     1]].                               (2.3)
+```
+
+Solving `ell U_End=ell` for every `n` gives exactly
+
+```text
+ell=(a,0,b,a).                                         (2.4)
+```
+
+The two generators are the trace/evaluation row
+`(1,0,0,1)` and the pure off-diagonal Tate row `(0,0,1,0)`.  Applied to
+(2.2), they give respectively
+
+```text
+(1,0,0,1),                 (0,0,tau,0).               (2.5)
+```
+
+Thus all natural rank-four linear closures are generated by pure `1` and
+`tau`; none retains `L`.
+
+For the integral Cartier/Poincare normalization,
+
+```text
+Q=tau P^(-T)=[[tau,0],[-L,1]],
+P^T Q=tau I_2.                                         (2.6)
+```
+
+The canonical evaluation row satisfies
+
+```text
+(1,0,0,1)(P tensor Q)=tau(1,0,0,1).                   (2.7)
+```
+
+It is integral, perfect, and exactly label-blind.  The internal End matrix
+has determinant `1`; the Poincare tensor matrix has determinant `tau^4`.
+The comparison lattice and evaluation have unit integral index.  Again,
+there is no hidden denominator cost and no hidden logarithmic output.
+
+## 3. Fully symmetric powers and auxiliary dual vectors
+
+Let `d=AH` and let the Roy coefficient be represented in a direct sum or
+in a homogenized symmetric power.  The monodromy on `Sym^d K` is
+`Sym^d(U_n)`.  In the integral monomial/orbit-sum basis it is triangular
+with diagonal one and entries
+
+```text
+binom(j,k)n^(j-k).                                      (3.1)
+```
+
+Hence its determinant is one and its inverse is obtained by `n -> -n`.
+There is no denominator.  For fixed `n`, its entry height is at most
+`O(d log(|n|+1)+d)`.
+
+Pairing with an auxiliary dual vector has two possibilities.
+
+* A rational invariant dual vector factors through the monodromy
+  coinvariant.  It selects an endpoint/highest-weight coefficient and gives
+  a fixed Tate period.
+* A dual vector chosen so that its complex coordinates evaluate the whole
+  polynomial at `L` changes under `U_n^(-T)`.  It is a branch-framed open
+  leg, not a morphism to a pure Tate object.
+
+Symmetrizing the Roy coefficient does not change this dichotomy.  A closed
+contraction is monodromy invariant and satisfies (0.2); an evaluation row
+that returns `q(L)^H` is not invariant.
+
+## 4. Homogenization with `tau`
+
+The natural degree-`d` homogenization is
+
+```text
+F_q,H(X,Y)=Y^d q(X/Y)^H,
+F_q,H(L,tau)=tau^d q(L/tau)^H.                         (4.1)
+```
+
+This is a legitimate homogeneous symmetric-power period, but it is not
+`q(L)^H`.  Equalizing the terms of `q(L)^H` instead requires different
+negative Tate twists `tau^(-j)` term by term.  That recreates the direct-sum
+mixed matrix coefficient; it does not produce a pure quotient.
+
+Under branch translation,
+
+```text
+F_q,H(L+n tau,tau)=tau^d q(L/tau+n)^H.                (4.2)
+```
+
+It is invariant for every `n` only when `q` is constant (or the whole
+coefficient is zero).  Homogenization aligns weights but does not remove
+unipotent monodromy.
+
+## 5. Biextension boundary
+
+The Poincare biextension has the canonical closed evaluation (2.7), so its
+pure Tate period is `tau` and contains no `L`.  Pulling it back along chosen
+Kummer and dual sections can produce a nontrivial biextension coordinate or
+a real height depending on `L`.  That operation adds:
+
+```text
+a branch/splitting + two open sections + an archimedean metric.          (5.1)
+```
+
+The resulting scalar is a framed extension invariant, not a rational
+section obtained by a motivic morphism to `Q(r)`.  Changing the branch
+changes the splitting and adds the standard monodromy correction.  A real
+biextension height may be single-valued after combining conjugate and local
+corrections, but it is not the holomorphic number `q(L)^H` and it has no
+automatic identification with the collar determinant.
+
+Thus biextension theory does not evade (0.2).  It either uses the canonical
+label-blind contraction or retains extra framed mixed data.
+
+## 6. General naturality proof
+
+Work in
+
+```text
+R=Q[tau,tau^(-1),L].                                  (6.1)
+```
+
+Every period expression made by tensor/symmetric/exterior powers and
+rational contractions lies in `R`.  A morphism to one pure Tate line is
+unchanged by the unipotent automorphism of the extension, so its scalar
+belongs to the invariant ring
+
+```text
+R^Ga=Q[tau,tau^(-1)].                                 (6.2)
+```
+
+Indeed, write `F` as a polynomial in `L`.  The identity
+`F(L+n tau)=F(L)` for infinitely many integers `n` is a polynomial identity
+in `n`.  Its leading nonzero `L`-degree term would produce a nonzero leading
+power of `n`; hence the `L`-degree is zero.
+
+This proof covers all ranks, not just the minimal matrices.  The rank-two
+and rank-four calculations show concretely where the cancellation first
+occurs.  It also separates two statements:
+
+1. At a fixed chosen branch, `q(L)^H` is a valid mixed period coefficient.
+2. It is not the output of a branch-natural motivic morphism to a pure Tate
+   line when `q` is nonconstant.
+
+No claim is made that an accidental numerical equality
+`q(log 3)^H=c(2*pi*i)^r` can be excluded for every `q,r` by current
+transcendence theorems.  Such an equality would still not provide the
+required natural section.
+
+## 7. Remaining viable interface
+
+The exact surviving target remains mixed:
+
+```text
+BranchFramedKummerEtaComparison:
+  source          the finite symmetric/direct-sum Kummer tensor owner;
+  open_pair       the rational Betti--de Rham selectors for q(L)^H;
+  branch_frame    L with U_n transition law;
+  collar_factor   det(G_Rees) product j!;
+  eta_target      the complete mixed eta/Rees object before Gr^W;
+  finite_models   compatible integral realizations at every place;
+  comparison      a mixed filtered map preserving the open coefficient;
+  total_height    subcritical adelic comparison cost.
+```
+
+Replacing this record by a pure Tate projection necessarily loses the
+extension value.  No tested rank-two/rank-four closure constructs the
+missing interface.
+
+## 8. Reproduction
+
+Run
+
+```text
+python computations/check_t4_sixterm_symmetric_kummer_pure_tate_closure_nogo.py
+```
+
+The checker verifies the rank-two determinant, rank-four period and
+monodromy matrices, invariant contractions, Poincare cancellation,
+symmetric-power unimodularity, homogenization translation, and the bounded
+degree invariant-ring no-go.
+

@@ -1,0 +1,297 @@
+# T4 same-object cross-cutoff map: rank-two obstruction and minimal repair
+
+Date: 2026-11-27
+
+## 1. Verdict
+
+The exact T2 zero-curvature connection from cutoff `B` to cutoff `B+2`
+cannot be used as the missing same-object map
+
+```text
+J_s: Z p_(5+s)^prim -> r_s(F_T2(B_*))
+```
+
+even after changing the integral lattice.  The obstruction already occurs
+over `Q`, at the first odd step `B=5 -> 7`, and has rank exactly two.
+
+There is also an exact minimal repair.  The canonical four-coordinate
+connection can be changed by a rank-two operator so that it carries the old
+defect kernel isomorphically into the next defect kernel.  This repaired map
+does induce a two-term defect-complex comparison.  It is not the actual T2
+zero-curvature transport: the rank-two correction breaks the already fixed
+regular squares.  Equivalently, retaining the canonical transport requires
+adding a rank-two noncontractible residual.  Contractible stabilization,
+padding, a change of lattice, and an ordinary direct limit cannot remove the
+obstruction.
+
+Thus the first strict boundary is
+
+```text
+canonical B->B+2 regular transport through the defect       STRICT NO-GO;
+rational/integral lattice bundle repair of that transport   STRICT NO-GO;
+minimal central correction rank                             EXACTLY 2;
+rank-two corrected defect-complex comparison at B=5->7     CONSTRUCTED;
+contractible stabilization preserving canonical projection IMPOSSIBLE;
+actual fixed-cutoff residual map J_s                        NOT CONSTRUCTED.
+```
+
+The result narrows the viable route: a future cross-cutoff provider must
+realize the rank-two correction by an actual local T2 chain homotopy, or it
+must explicitly budget two new persistent defect coordinates per parity
+step.  Merely relabelling the moving `Q^45` fibres is not such a realization.
+
+## 2. The exact two-term defect complexes
+
+Let `V_B=[I_4;X_B]` be the canonical pre-defect four-frame and let `K_B` be
+the two missing-coordinate rows.  In the four-coordinate source put
+
+```text
+M_B=K_B V_B : E_B=Q^4 -> Q^2,
+H_B=ker M_B.                                           (2.1)
+```
+
+The actual post-defect two-plane is obtained from `H_B`.  The exact ambient
+zero-curvature connection `A_B` satisfies
+
+```text
+A_B V_B=V_(B+2) C_B,                                  (2.2)
+```
+
+where `C_B` is an invertible `4 x 4` coordinate change.  It would descend
+through the defect precisely if
+
+```text
+C_B H_B subset H_(B+2),                               (2.3)
+```
+
+or, equivalently, if there were a `2 x 2` map `S_B` with
+
+```text
+M_(B+2) C_B=S_B M_B.                                  (2.4)
+```
+
+This criterion is basis independent.  Clearing denominators or replacing
+the standard lattices by commensurable lattices cannot change it.
+
+## 3. Exact first-step obstruction
+
+At `B=5`, write
+
+```text
+M=M_5,       N=M_7 C_5.
+```
+
+The existing exact rational matrices satisfy
+
+```text
+rank M=rank N=2,
+rank [M;N]=4,
+rank(N|ker M)=2.                                      (3.1)
+```
+
+The stored independently checkable residues are
+
+```text
+det([M;N]) mod 1000003 = 846170,
+det(N Z)  mod 1000003 = 78393,                        (3.2)
+```
+
+where the columns of `Z` form the canonical kernel frame of `M`.  Hence the
+old admissible plane is sent isomorphically onto the complete next defect
+output, rather than into the next admissible plane.  In particular (2.4)
+fails as strongly as possible.
+
+This proves more than nonintegrality.  Any lattice bundle
+`Lambda_B subset E_B` spans the same rational spaces, so an integral map
+induced by `C_5` would still have to satisfy (2.3) after tensoring with `Q`.
+It does not.  Denominator clearing cannot repair a rational homology
+obstruction.
+
+## 4. Minimal rank-two correction
+
+Let `Z` and `Z'` be canonical bases of `H_5` and `H_7`, and let
+`E=[e_1,e_2]` be the fixed section.  The matrices
+
+```text
+Q =[Z | E],
+Q'=[Z' | C_5 E]                                      (4.1)
+```
+
+are invertible.  Define
+
+```text
+C_5^corr=Q' Q^(-1).                                  (4.2)
+```
+
+Then
+
+```text
+C_5^corr Z=Z',
+M_7 C_5^corr Z=0,
+rank(C_5^corr-C_5)=2,
+det C_5^corr !=0.                                    (4.3)
+```
+
+The rank is minimal.  Indeed, for any correction `D` for which
+`(C_5+D)H_5 subset H_7`, restriction to `H_5` gives
+
+```text
+M_7 D|H_5=-M_7 C_5|H_5.
+```
+
+The right side has rank two by (3.1), so `rank D>=2`.  Formula (4.2)
+attains this lower bound.
+
+Moreover kernel preservation implies a unique factorization
+
+```text
+M_7 C_5^corr=S_5 M_5                              (4.4)
+```
+
+for a `2 x 2` rational matrix `S_5`.  Thus `(C_5^corr,S_5)` is an honest
+comparison of the displayed two-term defect complexes.  On the ambient
+ten-space, if `P` selects the first four coordinates, then
+
+```text
+A_5^corr=A_5+V_7(C_5^corr-C_5)P                      (4.5)
+```
+
+has a rank-two correction and satisfies
+
+```text
+A_5^corr V_5=V_7 C_5^corr.                           (4.6)
+```
+
+It is not the established `A_5`: the latter is uniquely generated by the
+top shear and the regular zero-curvature conjugations.  Equation (4.5)
+therefore identifies the exact extra datum a genuine T2 construction would
+have to realize at the central defect.
+
+## 5. Why padding and contractible stabilization do not help
+
+A padding/stabilization that agrees with the actual regular bulk restricts
+on the pre-defect plane to `C_5`.  Chain compatibility at the defect then
+forces (2.4), contradicted by (3.1).  Hence every such padding scheme fails,
+regardless of how many zero coordinates are appended away from the defect.
+
+Adding contractible source/target pairs also cannot repair the map while
+retaining both the canonical map `C_5` on the original summand and the
+standard projection back to the T2 defect complex.  A chain map sends cycles
+to cycles.  The class of `Zx` is a defect cycle, but its prescribed original
+component has nonzero next differential `NZx`; (3.1) says this failure has
+rank two.  In a block-diagonal contractible extension the original-output
+component still forces (2.4).  Mixing the contractible pair into that
+component can hide the failure only by changing the projection, which is
+equivalent to replacing `C_5` by a corrected map such as (4.2), not to
+realizing the canonical transport.
+
+One can make the canonical connection commute only by changing the object.
+For example, adjoining a new residual `R=Q^2` and replacing the target
+differential by
+
+```text
+[M_7,-I]: E_7 direct-sum R -> Q^2                    (5.1)
+```
+
+allows a graph lift of `C_5`.  On `H_5` the required residual is exactly
+`N|H_5`, an isomorphism.  Therefore `R` is noncontractible in this
+construction: it contributes two persistent directions.  Iterating (5.1)
+is a coproduct of new defect data, not an identification inside the
+original fixed-cutoff T2 chain.
+
+## 6. Direct limits, Rees jets and the 28 directions
+
+The canonical parity-step connections are isomorphisms on a four-dimensional
+horizontal state.  Their ordinary direct limit consequently still has rank
+four.  Its horizontal exterior state has dimension at most
+
+```text
+dim Lambda^2 Q^4=6.                                  (6.1)
+```
+
+It cannot contain the 28 independent moving-cutoff Pluecker directions as
+independent same-object horizontal states.  The observed ambient rank 28 is
+created by the moving defect/output embeddings, not by 28 degrees of freedom
+in one transported four-state.
+
+A free Rees or parameter-jet module can enlarge the object.  For a length
+`H` coefficient jet of the horizontal exterior state,
+
+```text
+rank((Lambda^2 E) tensor Q[t]/(t^H))=6H.              (6.2)
+```
+
+Thus at least `H=5` is needed even to house 28 independent coefficient-jet
+directions.  Those positive jet coefficients are new source variables.
+If they are constrained to be horizontal prolongations of one initial
+four-state, the rank remains at most six.  Hence a Rees repair is valid only
+after an actual deformation complex supplies the extra jet coefficients,
+their integral lattice, endpoint maps and height bound; finite differences
+of separately rebuilt cutoffs do not supply that complex.
+
+The five-packet observability construction is consistent with this
+boundary.  It embeds future defect observations in one ten-dimensional
+state at the first step, but it does not create an unbounded family of
+independent residual slots.  Its all-parameter Casoratian nonvanishing also
+remains open.
+
+## 7. Consequence for `J_s`
+
+There are now three sharply separated objects.
+
+```text
+1. Arbitrary based rotations of p_B: integral after saturation, but not T2.
+2. Canonical zero-curvature transport: actual T2 bulk map, but fails defect
+   descent by the rank-two obstruction.
+3. Corrected/mapping-cone transport: a real two-term comparison after adding
+   rank-two data, but not yet realized by the actual T2 regular chain.
+```
+
+Therefore no actual map
+
+```text
+J_s:Z p_(5+s)^prim -> r_s(F_T2(B_*))
+```
+
+has been constructed.  The first viable theorem is now more precise:
+
+```text
+RankTwoDefectCorrectionRealization:
+  realize C_B^corr-C_B by a prefix-compatible integral local chain homotopy,
+  preserve the top and bottom endpoint rows,
+  and charge all correction lattices once with subcritical height.
+```
+
+Only after that theorem may the determinant of the rank-two residual be
+used as a same-object Pluecker-line slot.  At `B=5 -> 7` this determinant is
+nonzero exactly by (3.2), but an all-step provider would additionally need
+uniform nonvanishing and a common fixed-cutoff totalization.
+
+## 8. Checker
+
+Run
+
+```powershell
+python computations/check_t4_same_object_cross_cutoff_rank2_obstruction.py
+```
+
+The checker reconstructs only the `B=5 -> 7` exact rational data.  It
+verifies the rank-two obstruction, constructs the minimal corrected
+four-coordinate and ambient maps, proves the two-term factorization, and
+checks the direct-limit/Rees dimension ledger.  It does not scan growing
+cutoffs and makes no all-parameter claim.
+
+## 9. Status
+
+```text
+canonical cross-cutoff defect descent at B=5->7       DISPROVED;
+lattice-bundle-only repair                            DISPROVED;
+minimal correction rank                              2 PROVED;
+rank-two corrected rational defect comparison         CONSTRUCTED_FIRST_STEP;
+contractible repair preserving canonical T2 projection DISPROVED;
+free rank-two residual cone                           CHANGES_OBJECT;
+horizontal direct-limit Pluecker capacity             <=6;
+length-five free exterior Rees jet capacity           30;
+actual same-object J_s                                OPEN;
+Gate I / Schanuel                                     OPEN.
+```

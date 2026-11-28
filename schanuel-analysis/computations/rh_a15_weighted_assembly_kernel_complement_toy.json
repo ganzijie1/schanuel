@@ -1,0 +1,23 @@
+{
+  "claim_boundary": "TOY_CONTRACT_ONLY_NOT_T2_T4_RH_OR_SCHANUEL",
+  "source_lattice_key": "toy_L_rank_2",
+  "primitive_line_key": "toy_L_rank_2",
+  "fibre_grams": [
+    [["2"]]
+  ],
+  "assembly_components": [
+    [["1", "0"]]
+  ],
+  "kernel_complement_factor": [
+    ["0", "1"]
+  ],
+  "expected_global_gram": [
+    ["2", "0"],
+    ["0", "1"]
+  ],
+  "expected_trace": "3",
+  "expected_determinant": "2",
+  "finite_charge_ids": ["toy_finite_endpoint"],
+  "archimedean_charge_ids": ["toy_global_gram"]
+}
+

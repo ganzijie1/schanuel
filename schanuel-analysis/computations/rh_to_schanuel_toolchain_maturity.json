@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_TO_SCHANUEL_TOOLCHAIN_MATURITY",
+  "date": "2026-11-26",
+  "status_vocabulary": ["CLOSED", "OPEN", "NO_GO"],
+  "decision_rule": "SCHANUEL_MAIN_ATTACK_READINESS is READY iff every maturity gate is CLOSED on one common active transfer spine.",
+  "gates": [
+    {
+      "gate_id": "G1",
+      "name": "OBJECT_IDENTITY",
+      "status": "OPEN",
+      "exit_criteria": "Every load-bearing edge has a normalized object key and equality, based isometry, or controlled transport preserving lattice, basis, filtration, metric, primitive class, and terminal consumer.",
+      "evidence": ["RH-TOP-CHAIN-OBJECT-KEY-AUDIT-BATCH1.md", "T2-T4-WEIGHTED-GRAM-SAME-OBJECT-AUDIT.md"],
+      "checkers": ["computations/rh_top_chain_object_key_audit_batch1.py", "computations/t2_t4_weighted_gram_same_object_audit.py"],
+      "first_blocker": "RowToVWinObjectKeyCertificate and the all-window weighted T2-to-actual-T4 object bridge are absent.",
+      "local_closed": ["R2--R4 normalized key ledger", "finite raw coefficient packet index-3 isogeny"],
+      "no_go": ["Rank, Smith data, or theorem-name equality cannot identify a metrized filtered endpoint."]
+    },
+    {
+      "gate_id": "G2",
+      "name": "QUANTIFIER_CLOSURE",
+      "status": "OPEN",
+      "exit_criteria": "Supplier and consumer binder orders agree literally; every exchange has a finite provider or independent uniform bound and a dependency ledger.",
+      "evidence": ["RH-A2-OUTER-QUANTIFIER-PREFIX-AUDIT.md"],
+      "checkers": ["computations/rh_outer_quantifier_prefix_audit.py"],
+      "first_blocker": "No global witness moves branch constants or terminal thresholds before all characters, covers, and hidden components.",
+      "local_closed": ["fixed-character finite component uniformization"],
+      "no_go": ["forall character, exists C cannot be inverted to exists C, forall character without a new uniform supplier."]
+    },
+    {
+      "gate_id": "G3",
+      "name": "CONSTANT_OWNERSHIP",
+      "status": "OPEN",
+      "exit_criteria": "Every loss has one typed origin, one owner, one same-object active consumer, and one charge; exact identities cost zero.",
+      "evidence": ["RH-A3-GLOBAL-CHARGE-OWNER-AUDIT.md", "computations/rh_global_charge_owner_audit_a3.json", "ONCE-PAID-DETERMINANT-TOWER-THEOREM.md"],
+      "checkers": ["computations/rh_global_charge_owner_audit.py", "computations/once_paid_determinant_tower_audit.py"],
+      "first_blocker": "The global ledger retains 18 open rows and 17 orphan or terminal-omission rows.",
+      "local_closed": ["five exact zero-cost identities", "one locally verified active auxiliary-prime charge"],
+      "no_go": ["Numerically equal factors and alternate routes do not share ownership without the same typed origin and consumer."]
+    },
+    {
+      "gate_id": "G4",
+      "name": "LOCAL_TO_GLOBAL",
+      "status": "OPEN",
+      "exit_criteria": "Local suppliers commute into one global object and active consumer with cover, tower, branch, descent, and terminal compatibility.",
+      "evidence": ["RH-WHOLE-PROOF-METHODOLOGY-GAP-MATRIX.md", "RH-III2-F14-L3-TERMINAL-CONSUMER-AUDIT.md"],
+      "checkers": ["computations/rh_whole_methodology_gap_audit.py", "computations/rh_iii2_f14_l3_terminal_consumer_audit.py"],
+      "first_blocker": "End-to-end LG is open and the actual L3 row omits all six ChainCompositionCertificate fields.",
+      "local_closed": ["single-row direct L3 consumption without an extra row multiplier"],
+      "no_go": ["Absence of a local multiplier does not imply a lossless cross-cover tower theorem."]
+    },
+    {
+      "gate_id": "G5",
+      "name": "POSITIVE_METRIC",
+      "status": "OPEN",
+      "exit_criteria": "The actual saturated quotient carries an explicit positive Gram in its actual basis, with finite index and infinite Gram paired by one basis map and consumed by one weighted terminal estimate.",
+      "evidence": ["T2-T4-WEIGHTED-GRAM-SAME-OBJECT-AUDIT.md", "ONCE-PAID-DETERMINANT-TOWER-THEOREM.md"],
+      "checkers": ["computations/t2_t4_weighted_gram_same_object_audit.py", "computations/once_paid_determinant_tower_audit.py"],
+      "first_blocker": "No positive all-parameter falling/Birkhoff Gram is defined on the actual stabilized endpoint source.",
+      "local_closed": ["exact standard and raw-pullback Grams for one finite packet"],
+      "no_go": ["Scaling I to 2I preserves integral data but doubles leverage, so Smith data cannot recover the metric."]
+    },
+    {
+      "gate_id": "G6",
+      "name": "FINITIZATION",
+      "status": "OPEN",
+      "exit_criteria": "Every allowed outer parameter has a finite forward-closed adjacent-compatible based endpoint with saturated H0, primitive constant, Roy-small halo, and a unique finite-place owner.",
+      "evidence": ["CRC1-FINITE-FORWARD-CLOSURE-THEOREM.md", "SCHANUEL-COMMONROY-FIRST-BLOCKER-AUDIT.md"],
+      "checkers": ["computations/crc1_finite_forward_closure.py", "computations/schanuel_commonroy_first_blocker_audit.py"],
+      "first_blocker": "SATURATED-H0, PRIMITIVE-CONSTANT, ROY-HALO, ADJACENT-BULK, and FINITE-OWNER remain open on the same endpoint.",
+      "local_closed": ["finite forward closure for bounded finite-support complexes"],
+      "no_go": ["Finite closure can fail for a degree-preserving cyclic operator graph; bounded homological descent is essential."]
+    },
+    {
+      "gate_id": "G7",
+      "name": "FORMAL_AND_COMPUTATIONAL_CERTIFICATES",
+      "status": "OPEN",
+      "exit_criteria": "Each load-bearing bridge joins source, compiled proof term, axiom slice, semantic fidelity, exact computation, external provenance, version hash, and reproducibility boundary under one artifact key.",
+      "evidence": ["RH-LEAN-FULL-AUDIT.md", "RH-METHODOLOGY-COMPLETION-CONTRACT.md"],
+      "checkers": ["computations/rh_lean_corpus_index.py", "computations/rh_methodology_completion_contract_audit.py"],
+      "first_blocker": "All 18 methodology packages retain at least one incomplete completion gate; full source-compiled-semantic-axiom joins are absent.",
+      "local_closed": ["released export/kernel replay and multiple exact finite certificates"],
+      "no_go": ["No-sorry, import reachability, or a finite checker does not by itself prove semantic fidelity or a uniform theorem."]
+    },
+    {
+      "gate_id": "G8",
+      "name": "REGRESSION_COVERAGE",
+      "status": "OPEN",
+      "exit_criteria": "A versioned manifest reruns every positive and negative certificate for all nine gates in a clean bounded-memory environment and lowers a gate on failure.",
+      "evidence": ["RH-METHODOLOGY-FULL-INVENTORY.md", "RH-METHODOLOGY-CROSS-DOCUMENT-CONSISTENCY-AUDIT.md"],
+      "checkers": ["computations/rh_methodology_crossdoc_check.py", "computations/rh_methodology_depth_audit.py"],
+      "first_blocker": "The inventory records 29 baseline checkers but explicitly states they were not all rerun; the targeted rerun also found a stale III2 evidence hash in rh_global_charge_owner_audit.py, and no unified nine-gate manifest covers every active edge.",
+      "local_closed": ["structural completion, depth, cross-document, and selected theorem-specific checkers"],
+      "no_go": ["Checker count and historical PASS results cannot be converted into current mathematical coverage."]
+    },
+    {
+      "gate_id": "G9",
+      "name": "NO_GO_LEDGER",
+      "status": "CLOSED",
+      "exit_criteria": "Every rejected shortcut on the active transfer spine records assumptions, exact obstruction, scope, non-extrapolation boundary, and remaining fallback; new routes must consult the ledger.",
+      "evidence": ["RH-END-TO-END-FAILURE-DAG-AUDIT-A8.md", "RH-A2-OUTER-QUANTIFIER-PREFIX-AUDIT.md", "T2-T4-WEIGHTED-GRAM-SAME-OBJECT-AUDIT.md", "RH-III2-F14-L3-TERMINAL-CONSUMER-AUDIT.md"],
+      "checkers": ["computations/rh_end_to_end_failure_dag_a8.py", "computations/rh_outer_quantifier_prefix_audit.py", "computations/t2_t4_weighted_gram_same_object_audit.py", "computations/rh_iii2_f14_l3_terminal_consumer_audit.py"],
+      "exit_certificate": "Typed excluded/fallback/open DAG plus exact scoped certificates for quantifier inversion, metric non-identifiability, finite-packet extrapolation, and terminal omission.",
+      "local_closed": ["failure typing", "fallback acyclicity", "scope and non-extrapolation boundaries"],
+      "no_go": ["A no-go certificate never supplies the missing positive bridge and never rules out alternatives outside its stated scope."]
+    }
+  ],
+  "decision": {
+    "SCHANUEL_MAIN_ATTACK_READINESS": "NOT_READY",
+    "all_gates_closed": false,
+    "current_allowed_mode": "TRANSFER_PRESSURE_TESTS_ONLY",
+    "completion_claim": "NONE"
+  }
+}

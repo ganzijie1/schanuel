@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "audit_id": "RH_P0_COUNT_SUM_POINT_VWIN_LOCAL_GLOBAL",
+  "date": "2026-11-26",
+  "scope": "minimal active source slice Count/Sum/PointHV/VWin; methodology and interfaces, not a proof-completion claim",
+  "claim_boundary": {
+    "source_level_propositional_chain_closed": true,
+    "same_object_certificate_chain_closed": false,
+    "bidirectional_return_chain_closed": false,
+    "rh_proved_by_this_audit": false,
+    "checker_proves_mathematics": false
+  },
+  "source_root": "E:/schanuel/anthropic-rh-grh/lean-source",
+  "source_files": {
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/Counts.lean": "254c65905352f3e12e17dd89c95748a163c7b27eee2a79b377c7e7b8ca9e60ec",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/LayerLe.lean": "a38e1c93e69db5d8538cf33af60182e5f987a25f06f0d52fbd62b5de6a714a4f",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/FinalLe.lean": "73629ec4189b6264c37e6a256fc5c4628a464e945e9a6014f363bc870a99e4aa",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/SumOut.lean": "2c0ae2ecb17b92cc6a3b19e4f2c738e2cd5224a99ec109727f2dd99d299f7c3b",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/PointArith.lean": "8bcd57954f60c32d7c382d3d17581de937f05f2b5b99ccf684a0e7a0bcdf0ebf",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/ThmHV.lean": "faebd34896847d83eab6696c85f7eb5c058388b75069c70cc44610eab5d757e3",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/JointWinOfCounts.lean": "51e41fce97664e333ff6e3915640b1a4fd9ca88e06ec39fdcc7d89e4ff2ba41f",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/PrimeSetBoundDataOfPrimitiveChar.lean": "6e9e687165e1ffcdbd2122fbbf476602aedce49c65405a2fb5b90b13104ada77",
+    "src/Development/AutomorphicArithmetic/AutomorphicVarieties/CMFieldExponentialBounds/AdmissibleOfPageN.lean": "1550ce6d8df1b8d952b293fa10b099a188633adf217d5eb7c29193a2cb034611",
+    "src/Development/AutomorphicArithmetic/CharacterBoxes/ExistsPageN.lean": "23f52b7e8f46e703f0428983b2bf61ef205d8586a6b884bb6687bdb3faa28067"
+  },
+  "object_keys": [
+    {"id": "K0", "key": ["chi:PChar"], "role": "outer arithmetic family key", "preserved_until": "VWinAt"},
+    {"id": "K1", "key": ["chi", "h:Host", "h.chi=chi", "t", "h.Big t"], "role": "host-local count key", "preserved_until": "PointHV"},
+    {"id": "K2", "key": ["chi", "l", "j(l)", "t", "B", "LayerLe"], "role": "inside-Bchi local layer key", "preserved_until": "finite Bchi aggregation in point"},
+    {"id": "K3", "key": ["chi", "E", "IsChiField chi ... E", "ld", "S"], "role": "plus-Selmer sum key", "preserved_until": "VVplusLe"},
+    {"id": "K4", "key": ["chi", "eps", "e", "t", "q", "d", "x", "E"], "role": "window evaluation key", "preserved_until": "HVAt and VWinAt"}
+  ],
+  "active_edges": [
+    {"id": "E1", "from": "CountII+CountV+CountVs+CountIV", "to": "SumIn", "declaration": "UpperTheory.V.HV.sumIn", "status": "PROPOSITIONALLY_CLOSED", "transport": "same chi,l,j,host,t,B,E,ld; constants combined", "return": "none"},
+    {"id": "E2", "from": "CountI+CountZ+CountII+CountIII", "to": "SumOut", "declaration": "UpperTheory.V.HV.sumOut", "status": "PROPOSITIONALLY_CLOSED", "transport": "same chi,host,t,E,ld,S; r1,r2 retained from CountI", "return": "redPrime plus Chr.sumBack is a local comparison, not a reverse SumOut-to-Count map"},
+    {"id": "E3", "from": "SumIn+SumOut", "to": "PointHV", "declaration": "UpperTheory.V.HV.point", "status": "PROPOSITIONALLY_CLOSED", "transport": "same chi,j; split every finite S by membership in Bchi chi", "return": "membership split gives branch access, but aggregated exponent does not recover local constants"},
+    {"id": "E4", "from": "PointHV", "to": "ThmHV", "declaration": "UpperTheory.V.HV.thmHV", "status": "PROPOSITIONALLY_CLOSED", "transport": "specialize j(l)=Nat.log l (K.Rl l (Lchi chi l))+3 and build Host from chi,e(x),q,d", "return": "none"},
+    {"id": "E5", "from": "ThmBab+ThmHV", "to": "JointWin", "declaration": "UpperTheory.V.jointWin_of", "status": "PROPOSITIONALLY_CLOSED", "transport": "same chi and window variables; thresholds merged by max", "return": "none"},
+    {"id": "E6", "from": "JointWin+ThmBc", "to": "VWin", "declaration": "UpperTheory.V.vwin_of_joint", "status": "PROPOSITIONALLY_CLOSED", "transport": "same chi; plus/minus/two-place bounds merged and weakened by VVle.mono", "return": "none"},
+    {"id": "E7", "from": "CountI+CountII+CountIII+CountV+CountZ", "to": "VWin", "declaration": "UpperTheory.V.HV.vwin_of_counts", "status": "PROPOSITIONALLY_CLOSED", "transport": "composition of E1-E6 with published duality and LemmaK suppliers", "return": "none"}
+  ],
+  "quantifier_ledger": [
+    {"node": "CountShape", "prefix": "forall chi, exists C, forall host matching chi, forall t,...", "status": "SOURCE_PROVED"},
+    {"node": "CountI", "prefix": "forall chi, exists C r1 r2, forall host matching chi,...", "status": "SOURCE_PROVED"},
+    {"node": "SumIn", "prefix": "forall chi l j with l in Bchi chi, exists C, forall matching host,...", "status": "SOURCE_PROVED"},
+    {"node": "SumOut", "prefix": "forall chi, exists C r1 r2, forall matching host,...", "status": "SOURCE_PROVED"},
+    {"node": "PointHV", "prefix": "forall chi and j:N->N, exists C r1 r2, forall matching host,...", "status": "SOURCE_PROVED"},
+    {"node": "ThmHV", "prefix": "forall chi, exists C r1 r2, forall eps A1, exists X0, forall window data,...", "status": "SOURCE_PROVED"},
+    {"node": "VWinAt", "prefix": "forall eps, forall page selector e, exists J, exists X0, forall X,q,d, exists Y, forall x,...", "status": "SOURCE_PROVED"},
+    {"node": "VWin", "prefix": "forall chi, VWinAt chi 401", "status": "SOURCE_PROVED"}
+  ],
+  "finite_returns_and_costs": [
+    {"id": "F1", "site": "sumOut", "finite_operation": "S split into CaseI and non-CaseI; finite e and character sums commute", "return_or_comparison": "Chr.sumBack compares local Vn sums to plusLen", "cost": "Cout=C1+3*max(CZ,C2,C3)+4", "owner": "sumOut", "status": "CLOSED_FORWARD_ONLY"},
+    {"id": "F2", "site": "point", "finite_operation": "choose Cl(l) for l in finite Bchi(chi), then D=sum_{l in Bchi} Cl(l)", "return_or_comparison": "Finset filter split routes each prime to SumIn or SumOut", "cost": "Cpoint=C0+D+|Bchi|+|Bchi|*D", "owner": "point", "status": "CLOSED_FORWARD_ONLY"},
+    {"id": "F3", "site": "thmHV", "finite_operation": "specialize j to BConst root-loss profile and instantiate Host", "return_or_comparison": "hostCond rewrites conductor base", "cost": "no new exponent; X0=2^Jchi", "owner": "thmHV", "status": "CLOSED_FORWARD_ONLY"},
+    {"id": "F4", "site": "jointWin", "finite_operation": "merge finite bad-prime list into threshold P and max two X thresholds", "return_or_comparison": "shared window Y from ThmBab is consumed by ThmHV", "cost": "P=sum bad-prime list; X0=max(X_Bab,X_HV)", "owner": "jointWin_of", "status": "CLOSED_FORWARD_ONLY"},
+    {"id": "F5", "site": "VWin", "finite_operation": "max of analytic thresholds and J'=max(J,1)", "return_or_comparison": "VVle.mono transports bounds to target window", "cost": "threshold enlargement and bound monotonicity", "owner": "vwinAt_of_joint", "status": "CLOSED_FORWARD_ONLY"}
+  ],
+  "first_unclosed_edge": {
+    "id": "G1",
+    "location": "Count suppliers -> sumIn/sumOut witness-level assembly",
+    "status": "OPEN",
+    "precise_gap": "CountI and CountShape branches are Props. sumIn and sumOut destruct existential constants and repackage larger constants, but no normalized witness record carries producer identity, object key, charge owner, or a projection from the aggregate certificate back to the selected local certificates.",
+    "not_a_gap": "The Lean implications sumIn and sumOut themselves are proved; chi/host equality and all universal local data are propositionally preserved.",
+    "exit_certificate": "Define witness-bearing CountCert/SumCert records and checked maps assemble and project such that projections commute on chi, host, E, ld and local branch data; label every exponent increment with one owner."
+  },
+  "methodology": {
+    "new_ideas": [
+      "Treat existential constants as provenance-bearing objects rather than anonymous natural numbers.",
+      "Use finite filter decompositions as partial branch returns, while explicitly marking exponent recovery as noninvertible."
+    ],
+    "new_paradigms": [
+      "Propositionally closed is weaker than certificate-level same-object closed.",
+      "Consumer-backward key tracing: start at VWinAt and trace chi,E,ld and window variables backward before accepting a local estimate."
+    ],
+    "new_frameworks": [
+      "A five-key local-global spine K0-K4 with edgewise commuting-key obligations.",
+      "A forward/return/cost triple for every aggregation edge."
+    ],
+    "new_tools": [
+      "Source-hash and anchor checker separating theorem presence from witness-interface closure.",
+      "Quantifier-prefix and cost-owner lints suitable for low-memory incremental replay."
+    ]
+  },
+  "result": {
+    "active_edges": 7,
+    "propositionally_closed_edges": 7,
+    "certificate_closed_edges": 0,
+    "explicit_reverse_returns": 0,
+    "first_gap": "G1",
+    "p0_local_global_same_object": "PARTIAL",
+    "completion_claim": false
+  }
+}

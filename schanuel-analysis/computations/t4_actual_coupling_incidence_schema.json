@@ -1,0 +1,46 @@
+{
+  "schema": "T4ActualPostCommonBulkIncidence/v1",
+  "cutoff": {
+    "q_left": 1,
+    "q_right": 2,
+    "modes": 2,
+    "euler_orders": 3,
+    "ordinary_order": 1,
+    "colours": 1
+  },
+  "required": {
+    "t0_labels_after_cancellation": null,
+    "t1_labels_after_cancellation": null,
+    "raw_t0_labels": null,
+    "raw_t1_labels": null,
+    "extension_t0_labels": null,
+    "extension_t1_labels": null,
+    "i_raw_columns": null,
+    "i_extension_columns": null,
+    "p_raw_rows": null,
+    "p_extension_rows": null,
+    "differential_entries": null,
+    "recursive_lower_lift_entries": null,
+    "literal_to_actual_chain_comparison": null,
+    "lambda_raw": null,
+    "lambda_extension": null,
+    "source_augmentation": null,
+    "previous_degree_differential_entries": null,
+    "next_degree_differential_entries": null
+  },
+  "generated_when_complete": {
+    "P_N": "p_raw*d*i_raw",
+    "C_N": "p_raw*d*i_extension",
+    "R_N": "p_extension*d*i_extension",
+    "lower_left_check": "p_extension*d*i_raw == 0",
+    "evaluation_check": "lambda_raw*C_N + lambda_extension*R_N == 0",
+    "hom_cocycle_check": "uses previous/next degree differential entries",
+    "hom_class_order": "least positive d with d*C_N=P_N*X+Y*R_N"
+  },
+  "known_non_inputs": {
+    "split_prototype_C": "zero, not a nonzero general coupling supplier",
+    "spencer_return_12x6": "source-label incidence, not X_ext to Y_raw",
+    "literal_repair_added_labels": "38 labels per face lack a typed actual embedding"
+  },
+  "status": "MISSING_REQUIRED_INCIDENCE"
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "audit_id": "CRC1_ROY_HALO_ABSORPTION",
+  "parameter_tuple": {
+    "t0": "6/5",
+    "t1": "3/5",
+    "s0": "32/25",
+    "s1": "33/50",
+    "u": "27/20"
+  },
+  "exact_exponent_gap_u_minus_s0": "7/100",
+  "waldschmidt_input": {
+    "disk_radius": "1+c*N^s1",
+    "supremum_bound": "exp(-2*N^u)"
+  },
+  "closed_theorem": {
+    "name": "RoyHaloAbsorption",
+    "node_range": "abs(z_m)<=c*N^s1",
+    "derivative_range": "0<=k<=C*N^s0",
+    "coefficient_loss": "log(l1_norm)=O_p(N^s0*log(N))=o(N^u)",
+    "output_bound": "exp(-N^u)",
+    "status": "CLOSED"
+  },
+  "actual_supplier_audit": {
+    "displayed_spencer_preserves_mode": "CLOSED",
+    "raw_column_node_and_box_support": "CLOSED",
+    "raw_evaluation_B_raw_is_subcritical": "CLOSED",
+    "augmented_endpoint_change_H_change_is_subcritical": "OPEN"
+  },
+  "remaining_equation": "d_N*C_N=P_N*X'_N+Y'_N*R_N with d_N dividing D_fin(N) and subcritical X'_N,Y'_N height",
+  "crc1_subfield_status": "OPEN",
+  "gate_i": "OPEN",
+  "schanuel_proved": false,
+  "completion_claim": false
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "audit_id": "NODEWISE_HASSE_FUNCTORIALITY",
+  "generated_date": "2026-11-26",
+  "theorem": {
+    "name": "NodewiseHasseFunctoriality",
+    "scope": "arbitrary fixed finite based free complex, finite node set, node-dependent derivations and evaluations",
+    "construction": "direct_sum_x ev_x J_hx^delta_x(C)",
+    "criterion": "d e_x = e_x d for every node projector",
+    "status": "CLOSED"
+  },
+  "signed_totalization": {
+    "construction": "direct_sum_x Tot(P_x tensor ev_x J_hx^delta_x(C))",
+    "node_preserving": true,
+    "status": "CLOSED"
+  },
+  "necessary_interface": [
+    "integral_node_grading",
+    "all_differential_blocks_commute_with_node_projectors",
+    "fiberwise_hasse_decoration",
+    "node_graded_truncation_and_forward_closure",
+    "unfolded_evaluation_before_fold",
+    "controlled_fold_comparison_on_same_endpoint"
+  ],
+  "actual_supplier": {
+    "displayed_spencer_arrow_preserves_node": "CLOSED",
+    "literal_phi_target_has_node_label": false,
+    "literal_phi_is_node_graded": false,
+    "minimal_shared_row_witness": {
+      "parameters": {"q": 0, "M": 2, "E": 1, "B": 0, "R": 0},
+      "row": [0, 0, 0],
+      "columns": [[0, 0, 0], [0, 1, 0]],
+      "entries": [1, 1]
+    },
+    "node_unfolded_production_four_face_complex": "OPEN",
+    "controlled_comparison_to_actual_folded_endpoint": "OPEN"
+  },
+  "scope_boundary": {
+    "prolonged_complex_resolves_differential_H0": false,
+    "integral_saturation_closed": false,
+    "crc1_roy_halo": "OPEN",
+    "gate_i": "OPEN",
+    "schanuel_proved": false,
+    "completion_claim": false
+  }
+}
