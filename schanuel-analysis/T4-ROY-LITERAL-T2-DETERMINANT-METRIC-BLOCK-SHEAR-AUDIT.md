@@ -66,7 +66,8 @@ SCHUR_SMITH_NORMALIZED_VOLUME_INVARIANCE:           PROVED
 LITERAL_T4_SPLIT_WITH_TRANSPORTED_SCHUR_METRIC:     ACTUAL
 B5_TOP_DETERMINANT_DISTORTION:                      ZERO, ACTUAL
 B5_BOTTOM_INDEX_GRAM_ONCE_PAYMENT:                  PROVED, ACTUAL
-B5_LABEL_PRESERVING_COMPARISON:                     NOT CONSTRUCTED
+B5_OLD_LABEL_DICTIONARY_COMPARISON:                 NOT CONSTRUCTED
+B5_REWRITTEN_EXTENSION_LABEL_DIAGRAM:               CONSTRUCTED_FIXED_PACKET
 GLOBAL_ROY_TO_WEIGHTED_T2_BASED_MAP_AND_GRAM:       OPEN
 VECTOR_LEVEL_CONDITION_NUMBER_CONTROL:              OPEN
 SCHANUEL_PROVED:                                    FALSE
@@ -217,17 +218,32 @@ Gram are one normalized same-plane quantity.  Charging `24` and then also
 charging the full determinant factor `24^2` as an independent loss is a
 double count.
 
-This statement is actual for the unlabelled diagram (4.2).  The shear sends
-`E_1` to `-tau_5+sigma_*`; it does not preserve the declared label owners.
-Therefore it is only a conditional Roy/T2 bridge:
+This statement is actual for the unlabelled diagram (4.2).  In the old
+dictionary the shear sends `E_1` to `-tau_5+sigma_*`, so it does not preserve
+the old declared label owners.  The subsequent audit
+`T4-B5-SHEARED-EXTENSION-DIRECTION-ABSORPTION-AUDIT.md` repairs this at the
+fixed packet by declaring the actual rational extension direction
 
 ```text
-if the label/chain/evaluation map accepts A and the actual T2 metrics are
-pulled back through A and B, then the determinant-line comparison adds no
-extra B5 metric loss beyond the one finite normalized section.             (4.4)
+sigma_tilde=sigma_5^q-tau_5^prim,
+E_0 -> tau_5^prim,       E_1 -> sigma_tilde.
 ```
 
-The antecedent of (4.4) has not been proved.
+It constructs the fixed-packet label-preserving diagram and transports the
+actual local weighted Gram by `A^T G_wt A`.  Its source denominator is
+`197192`, only a factor four over the old normalized sigma direction.  The
+new direction is not integral in the old cap and no all-`B` stabilized chain
+is constructed.  Therefore the global Roy/T2 use remains conditional:
+
+```text
+if the growing label/chain/evaluation map extends the fixed-packet direction
+and the actual T2 metrics are pulled back through the same based maps, then
+the determinant-line comparison adds no extra shear metric loss beyond the
+one finite normalized section.                                             (4.4)
+```
+
+The fixed `B=5` instance of the antecedent is proved; its growing version is
+not.
 
 ## 5. Literal T4 and the two-node extension shear
 
@@ -304,7 +320,7 @@ Conditional:
 
 Open:
 
-- the label-preserving B5 chain map;
+- extension of the fixed-packet label-preserving B5 map to the growing chain;
 - the actual growing `S_I,T,J` and global weighted `G_T2,N`;
 - the residual determinant ratio (6.2) for Roy versus T2;
 - vector-level/evaluation compatibility and subcritical condition-number

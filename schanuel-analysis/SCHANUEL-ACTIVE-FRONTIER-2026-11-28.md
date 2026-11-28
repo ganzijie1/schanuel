@@ -109,10 +109,17 @@ return/normal Hermite pairs.  This is not yet (1.2): the product-formula
 consumer uses the specific truncated-log clean/boundary rows.  An injective
 intertwiner for the whole pool is impossible because its value half has rank
 `qK`, whereas all actual clean rows factor through only the next `A` jets.
-The viable interface is a rank-`r` projection/survival theorem.  At one
-depth `h=r`, a filtered common-label lemma reduces it to next-jet rank
-`(NJ_r)` on `S_short` and boundary-tail rank `(BT_r)` on
-`S_short intersect Lambda_(T+r)`; both actual restricted ranks remain open.
+The viable interface would be a rank-`r` projection/survival theorem, but its
+filtration anchor matters.  At the conservative corpus cutoff
+`T_cons=floor(U/(2 log U))`, Cauchy integrality forces
+`S_short subset Lambda_(T_cons+r)`, so the proposed next-jet block has rank
+zero.  Thus the filtered `(NJ_r)+(BT_r)` route is false at that anchor, not
+merely open.  After moving `T` to the intrinsic common-order edge, the clean
+flag-drop statement is open.  At such an adaptive boundary, an overcomplete
+pool of at least `B` distinct prime labels proves that boundary rank is
+exactly `dim E_r(S_short intersect Lambda_(T+r))`; hence prime selection and
+matroid intersection add no further loss, but this restricted-tail dimension
+bound remains open.
 
 For the different adjacent map `J_[T,T+q):F_T/F_(T+q)->Q^q`, rational
 splitting is now explicit.  Its integral image index is the determinantal
@@ -188,6 +195,35 @@ prove a subcritical bound.  The missing analytic theorem is a direct
 same-object conditional Schur/projected-slope estimate, or an equivalent
 signed mixed-determinant bound.
 
+The conditional factor is now separated exactly.  With
+`Sigma_R=A H^(-1)A^t`, `Sigma_L=B H^(-1)B^t`, and
+`W=A H^(-1)B^t`,
+
+```text
+det C_H=det(Sigma_L)
+        det(I-Sigma_L^(-1)W^t Sigma_R^(-1)W).       (1.3d)
+```
+
+The last determinant is the canonical-correlation angle missing from all
+marginal estimates.  On the first actual rank-three literal packet, no
+diagonal source reorientation makes the maximal minors of `L`, `R`, or
+`[R;L]` sign-regular; the conditional Gram is neither Toeplitz nor Hankel,
+and it and its inverse have full rank-three Toeplitz displacement.  Thus
+classical total positivity, scalar Toeplitz/Hankel theory, and a direct
+Christoffel--Darboux formula do not supply (1.3d).
+
+A sharp sufficient replacement is a controlled integral graph normal form
+
+```text
+[A;B]U=[A_0 A_1;0 B_1].                             (1.3e)
+```
+
+Then the normalized mixed determinant depends on `A_0`, `B_1`, and the
+once-paid determinant/Smith cost of `U`, but not on the potentially huge
+shear `A_1`.  Rational paired rank always gives an uncontrolled form of
+(1.3e); constructing it integrally with subcritical height on the actual
+Roy-short frame is open.
+
 The literal endpoint forces a second change.  Integral four-face elimination
 reduces it exactly to
 
@@ -213,11 +249,13 @@ There is nevertheless no determinant-line cost from a flag-preserving block
 shear.  If `G'=U^t G U` with `U=[[A,B],[0,D]]`, exact Schur covariance gives
 `S_(G')=D^t S_G D`; the arbitrarily large off-diagonal block `B` disappears.
 Moreover `sqrt(det(D^t S_G D))/Delta(D)=sqrt(det S_G)` for square integral
-`D`.  On the actual unlabelled two-node `B=5` plane this cancels the bottom
-index `24` against the pulled-back Gram factor `24^2` and the top shear has
-determinant one.  This deletes duplicate finite/metric charges, but does not
-construct the label-preserving growing Roy/T2 map or its global weighted
-Gram.
+`D`.  On the rewritten fixed `B=5` packet, the absorbed extension direction
+now gives an actual label-preserving diagram and transported weighted Gram;
+the shear has zero determinant cost.  This fixed-packet success does not
+construct the growing Roy/T2 map or its global weighted Gram.  Indeed, an
+exact `B=14` scan finds no primitive joint target among all 364 bounded
+elementary one-shear selectors, so that sparse fixed alphabet cannot be
+extrapolated to all `B`.
 
 For a DVR restriction `M`, let `K_j(M)` be the residual vectors that lift to
 contact order at least `j`.  Smith theory gives the exact certificate
@@ -374,8 +412,13 @@ been routed to the exact gates.
   `Omega_N=sum_i z_i(L_i wedge R_i)` on `S_short`.
   Overcomplete Hermite value/normal pairs now beat the short-space defect:
   `qK` labels give at least `qK-T-C` complete pairs.  A full-pool transport
-  to `(L_i,R_i)` is rank-impossible; what remains is the filtered
-  rank-`r` `(NJ_r)+(BT_r)` route on those actual rows.
+  to `(L_i,R_i)` is rank-impossible.  The former filtered
+  rank-`r` `(NJ_r)+(BT_r)` route is also impossible at the conservative
+  origin cutoff because its clean block is zero.  A repaired version must
+  re-anchor at the actual common-order edge, prove an `r`-step flag drop, and
+  then prove `dim E_r(S_short intersect Lambda_(T+r))>=r`.  Once the latter
+  holds, a pool of at least `B` distinct primes gives exact same-label
+  selection with no additional matroid loss.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -425,7 +468,8 @@ removed one proposed closure mechanism; same-line Arakelov saturation
 recovered its fixed scalar part, and adaptive selected-prime rank removed a
 different gate.  Overcomplete parity compression and exact Schur covariance
 remove the abstract pair-count and block-shear losses.  The risk is now
-concentrated in filtered rank-`r` Hermite-to-clean/boundary survival,
+concentrated in constructing an adaptive boundary with rank-`r` flag drop
+and restricted truncated-tail survival,
 the same-object conditional Schur/mixed-determinant bound, and the global
 Roy/weighted-T2 Gram comparison.  Individual short-kernel lifting is no
 longer a gate for the actual determinant consumer.
@@ -436,8 +480,9 @@ longer a gate for the actual determinant consumer.
    `2r` on the actual Roy-short span, equivalently
    `Omega_N(z)^r!=0` for the same-label parity form?  Concretely, can the
    proved overcomplete return/normal Hermite pool retain a common rank-`r`
-   set after the actual projections, equivalently can `(NJ_r)` and `(BT_r)`
-   be proved?
+   set after the actual projections?  The conservative `(NJ_r)` formulation
+   is now excluded; the replacement is an intrinsic/adaptive `r`-step flag
+   drop followed by `dim E_r(S_short intersect Lambda_(T+r))>=r`.
 2. Can the actual Roy/weighted-T2 norm be identified with the transported
    Schur metric on the literal saturated line, or can its determinant ratio
    be booked subcritically?
@@ -477,7 +522,11 @@ Failure of the second question ends the current literal exterior route.
 * `T4-ROY-SAME-LABEL-TWO-THETA-PAIRED-FRAME-AUDIT.md`
 * `T4-ACTUAL-SAME-LABEL-FILTERED-MATROID-INTERSECTION-AUDIT.md`
 * `T4-OVERCOMPLETE-HERMITE-PAIR-PARITY-COMPRESSION-AUDIT.md`
+* `T4-NEXT-JET-RANK-FILTRATION-GAUGE-AFFINE-FIBRE-AUDIT.md`
+* `T4-NEXT-JET-CONSTRAINED-DISCREPANCY-AUDIT.md`
+* `T4-BT-R-TRUNCATED-LOG-TAIL-PRIME-POOL-RESTRICTION-AUDIT.md`
 * `T4-ROY-SELECTED-PRIMITIVE-BOUNDARY-SCHUR-ENERGY-AUDIT.md`
+* `T4-ROY-LITERAL-CONDITIONAL-SCHUR-STRUCTURE-AUDIT.md`
 * `T4-ROY-LITERAL-T2-DETERMINANT-METRIC-BLOCK-SHEAR-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`

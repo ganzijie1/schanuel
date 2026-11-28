@@ -329,9 +329,13 @@ The updated catalogue yields four exact tasks, in order:
    Roy-short space.  Overcomplete value/normal Hermite pairs now give at
    least `qK-T-C` complete labels on that actual space when
    `qK>T+C`.  A full-pool intertwiner to the clean rows is impossible by
-   their rank-`A` cap; the missing step is rank-`r` survival under the actual
-   clean/boundary projections, for example the filtered `(NJ_r)+(BT_r)`
-   theorem.
+   their rank-`A` cap.  The former filtered `(NJ_r)+(BT_r)` target cannot use
+   the conservative origin cutoff: Cauchy integrality makes its clean block
+   identically zero.  It must first re-anchor at the intrinsic common-order
+   edge and prove an `r`-step flag drop.  At such an anchor the boundary half
+   reduces exactly to
+   `dim E_r(S_short intersect Lambda_(T+r))>=r`; a pool of at least `B`
+   distinct primes then solves same-label selection with no further loss.
 3. Build the metrized `LciContactDeterminantTriangle` and verify that the
    literal Roy/T2 comparison realizes equations (2.3)--(2.4) with `g=g_x`.
 4. On the resulting `2r` Roy-small frame, use primitive exterior contraction
@@ -367,9 +371,26 @@ content, rank and Gram data do not bound this quantity.  Average Bost slopes
 and Hadamard estimates therefore cannot replace an actual projected-slope or
 signed mixed-determinant theorem.  Conversely, flag-preserving block shears
 have zero Schur determinant cost, and a square Smith index cancels exactly
-against its pulled-back Gram determinant.  The actual unlabelled `B=5`
-comparison realizes this once-payment for index `24`; the global labelled
-Roy/weighted-T2 map and Gram remain open.
+against its pulled-back Gram determinant.  The rewritten fixed `B=5`
+comparison now realizes this once-payment with label ownership and its
+transported weighted Gram; the global growing Roy/weighted-T2 map and Gram
+remain open.
+
+The remaining angle is now the exact canonical-correlation factor
+
+```text
+det(I-Sigma_L^(-1)W^t Sigma_R^(-1)W).
+```
+
+An actual rank-three literal packet rules out diagonal sign-regularity,
+Toeplitz/Hankel structure, and low Toeplitz displacement for the conditional
+Gram, so total positivity and scalar Christoffel--Darboux do not directly
+bound it.  A controlled integral graph normal form
+`[A;B]U=[A_0 A_1;0 B_1]` is sufficient and deletes `A_1` exactly, but no
+subcritical integral `U` has been constructed on the Roy-short frame.  The
+rewritten `B=5` packet does have a label-preserving weighted bridge; an exact
+`B=14` scan refutes extension by any of 364 bounded elementary one-shear
+selectors, leaving the growing bridge open.
 
 Arakelov geometry closes the bookkeeping of the fixed scalar factor.  It
 does not yet close the metric bridge or the residual contact theorem.
@@ -377,7 +398,11 @@ does not yet close the metric bridge or the residual contact theorem.
 ## 6. Routing the optimized catalogue
 
 The revised catalogue sharpens the triage rather than changing the proof
-status.
+status.  A subsequent filtration audit changes one proposed interface: at
+the conservative origin cutoff the next-jet block is zero, so no BKF,
+Selmer, discrepancy, or patching language can make that particular block
+transverse.  These tools can only be applied after constructing an
+intrinsic/adaptive boundary object.
 
 | catalogue family | exact possible contribution | current status |
 |---|---|---|
@@ -495,12 +520,18 @@ The next refinement separates abstract parity from typed transport.
 Confluent Hermite interpolation plus parity compression proves
 `qK-T-C` complete return/normal pairs on the actual short span in the active
 multilevel window.  A filtered matroid-intersection lemma separately reduces
-the literal clean/boundary parity gate to `(NJ_r)` and `(BT_r)`.  On any
-resulting frame, the normalized mixed determinant has the exact conditional
+the literal clean/boundary parity gate to `(NJ_r)` and `(BT_r)`, but the
+conservative `T_cons` choice makes `(NJ_r)` rank zero.  On an adaptively
+re-anchored boundary, the clean flag drop and restricted truncated-tail rank
+remain open; after they hold, the prime pool and matroid selection are exact
+compilers.  On any resulting frame, the normalized mixed determinant has the exact conditional
 Schur formula above, while block Schur covariance deletes all
 flag-preserving shear cost and duplicate square-index Gram charges.  See
 `T4-OVERCOMPLETE-HERMITE-PAIR-PARITY-COMPRESSION-AUDIT.md`,
 `T4-ACTUAL-SAME-LABEL-FILTERED-MATROID-INTERSECTION-AUDIT.md`,
+`T4-NEXT-JET-RANK-FILTRATION-GAUGE-AFFINE-FIBRE-AUDIT.md`,
+`T4-BT-R-TRUNCATED-LOG-TAIL-PRIME-POOL-RESTRICTION-AUDIT.md`,
+`T4-ROY-LITERAL-CONDITIONAL-SCHUR-STRUCTURE-AUDIT.md`,
 `T4-ROY-SELECTED-PRIMITIVE-BOUNDARY-SCHUR-ENERGY-AUDIT.md`, and
 `T4-ROY-LITERAL-T2-DETERMINANT-METRIC-BLOCK-SHEAR-AUDIT.md`.
 
