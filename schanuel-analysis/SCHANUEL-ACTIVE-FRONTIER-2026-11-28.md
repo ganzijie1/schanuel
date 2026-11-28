@@ -20,7 +20,9 @@ ROY/T2 SCHUR-METRIC COMPARISON:                         OPEN
 LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
 ADJACENT IMAGE-LATTICE PLATEAU COMPILER:                PROVED
-SHORT GRADED-CONTENT GENERATORS:                        OPEN
+ADJACENT DETERMINANT-LINE EXTENSION BYPASS:              PROVED
+INTRINSIC ADJACENT SCHUR--SMITH BOUND:                  OPEN
+SHORT GRADED-CONTENT GENERATORS (VECTOR LEVEL):         OPEN
 SCHANUEL PROVED:                                        FALSE
 ```
 
@@ -75,6 +77,24 @@ in general.  The known common-denominator inverse has log-height exponent
 height theorem is therefore a redundancy-sensitive primitive small splitting,
 not algebraic surjectivity.  This adjacent map is zero on `F_(T+q)` and hence
 does not settle the truncated-log tail map above.
+
+There is now a strict determinant/vector-level separation.  With the
+orthogonal quotient metric, the intrinsic adjacent determinant is exactly
+
+```text
+covol(F_T/F_(T+q))
+ =[Delta_(T+q)/Delta_T]
+   sqrt(det(J_T J_T^t)/det(J_(T+q)J_(T+q)^t)).        (1.3a)
+```
+
+Equivalently it is the product of `g_s/sqrt(kappa_s)` over the graded
+levels.  The Bost--Kunnemann affine extension distances `delta_s` cancel
+identically after each lift is wedged with the complete deeper kernel.
+Therefore a same-object consumer which is literally the full determinant
+line may attack (1.3a) directly and must not charge `delta_s` again.
+Individual short lifts and paired rank on the actual Roy-short space do not
+follow: those vector-level tasks still require the distinguished
+discriminant-class estimate.
 
 The literal endpoint forces a second change.  Integral four-face elimination
 reduces it exactly to
@@ -182,6 +202,18 @@ been routed to the exact gates.
   the adjacent image lattice.  For each plateau end the shortest seed has
   exact squared norm `g_s^2/kappa_s+delta_s^2`.  No current bound makes this
   quantity subcritical uniformly at all required ends.
+  Here `delta_s` is now identified with the shortest representative of one
+  canonical class in `F_(s+1)^*/F_(s+1)`, with an explicit Gram-inverse
+  phase and Poisson theta formula.  It is not a generic covering point.
+  Primitive flags can still have unbounded distinguished-class distance, and
+  the literal packet `(A,B,s)=(1,3,6)` has `delta_s^2=794`; active
+  high-redundancy control remains open.
+  Reverse Minkowski gives the strongest generic compiler now located:
+  `mu(F_(s+1))` is at most a polylogarithmic factor times the maximum
+  normalized determinant of all projected quotient lattices.  Hence the
+  vector branch reduces to a same-lattice maximum projected-slope theorem
+  together with the rank-one bound `g_s/sqrt(kappa_s)`; average
+  Bombieri--Vaaler slope does not imply either worst-direction statement.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -207,6 +239,12 @@ been routed to the exact gates.
   experiments also show that large improvements in real singular values can
   coexist with a plateau in integral lift height; after `A>=T+q-1`, widening
   the `Z` box is provably invisible to the adjacent quotient.
+* Single explicit seed families do not close the vector-level gate.  A
+  Newton/Stepanov monomial reaches order at most `A+B<T`, while the standard
+  diagonal extremal Hermite--Pade seed has an unavoidable central-binomial
+  coefficient with logarithmic height `Omega(T)`.  Any positive explicit
+  construction must use multidirection integral cancellation in the
+  underdetermined kernel.
 
 ## 5. Research assessment
 
@@ -239,8 +277,12 @@ Roy plane.
 4. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
+5. Does the actual downstream consumer retain the complete deeper-kernel
+   determinant, so that (1.3a) replaces Question 4, and can that intrinsic
+   Schur--Smith ratio be bounded subcritically on the same Roy/T2 metric?
 
-A positive answer to all four makes product-formula closure the next gate.
+A positive answer to the first three and the applicable branch of Questions
+4--5 makes product-formula closure the next gate.
 Failure of the second question ends the current literal exterior route.
 
 ## 7. Direct supporting reports
@@ -259,6 +301,10 @@ Failure of the second question ends the current literal exterior route.
 * `T4-ORIGIN-JET-CYCLIC-DERIVATIVE-SPLITTING-AUDIT.md`
 * `T4-MAHLER-BALANCED-GAUGE-FIXED-LATTICE-HEIGHT-AUDIT.md`
 * `T4-ACTIVE-ADJACENT-PRIMITIVE-SMALL-SPLITTING-EXPERIMENT.md`
+* `T4-ORIGIN-JET-GRADED-DISCRIMINANT-CLASS-DUALITY-AUDIT.md`
+* `T4-ORIGIN-JET-EXPLICIT-SEED-FAMILY-BARRIER.md`
+* `T4-ORIGIN-JET-DETERMINANT-LINE-EXTENSION-BYPASS.md`
+* `T4-SHORT-GRADED-CONTENT-LITERATURE-SUPPLIER-AUDIT.md`
 * `T4-SAME-OBJECT-ARAK-SATURATION-ACTUAL-METRIC-BRIDGE-AUDIT.md`
 * `T4-PRIMITIVE-RESIDUAL-CONE-BOCKSTEIN-AUDIT.md`
 * `T4-FILTERED-PAIRED-INITIAL-MINOR-ACTUAL-AUDIT.md`

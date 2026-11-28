@@ -136,6 +136,49 @@ Thus `ActiveAdjacentPrimitiveSmallSplitting` reduces to bounding (1.7) by
 `exp(2N^(1+o(1)))` at all plateau ends.  This is the precise
 Bost--Kunnemann extension inequality that is still missing.
 
+That reduction is necessary only for a vector-level splitting.  If the
+downstream consumer retains the complete deeper-kernel determinant and the
+orthogonal quotient metric, determinant functor multiplicativity removes the
+extension class exactly:
+
+```text
+covol(F_T/F_(T+q))
+ =product_(s=T)^(T+q-1) g_s/sqrt(kappa_s)
+ =[Delta_(T+q)/Delta_T]
+   sqrt(det(J_TJ_T^t)/det(J_(T+q)J_(T+q)^t)).        (1.8)
+```
+
+No `delta_s` occurs in (1.8).  Arithmetic Riemann--Roch, Arakelov slopes,
+and determinant-of-cohomology should therefore target (1.8) directly when
+their output feeds the same full exterior line.  The affine extension
+distance must still be retained for individually short lifts, a standalone
+short quotient plane, or paired ownership on the actual Roy-short space.
+Using (1.8) in those vector-level settings would be invalid.
+
+For the latter branch, the torsor is now more specific than a generic CVP.
+At each plateau end it is one canonical discriminant class in
+`F_(s+1)^*/F_(s+1)`; its character is an explicit rational Gram-inverse
+phase and Poisson summation gives an exact phased theta formula.  This opens
+a target-class theta route, but neither primitivity nor the discriminant
+order bounds its minimum.  A literal small packet already has a nontrivial
+half-kernel class with squared distance `794`.
+
+For a worst-class upper bound, the strongest audited generic compiler is the
+reverse Minkowski theorem.  Up to a polylogarithmic factor it bounds the
+covering radius by
+
+```text
+mu_det(F_(s+1))
+ =max_W sqrt(dim W^perp)
+          det(pi_(W^perp)F_(s+1))^(1/dim W^perp).    (1.9)
+```
+
+Thus the vector branch would close from a same-lattice maximum
+projected-slope bound for (1.9), together with a bound for
+`g_s/sqrt(kappa_s)`.  This is narrower than arbitrary affine CVP but
+strictly stronger than an average Arakelov degree or a homogeneous Siegel
+lemma.
+
 Two proposed Archimedean shortcuts have also been separated.  A balanced
 Mahler gauge cancels paired determinant shear but leaves projective endpoint
 spread `Theta(T)=N^(27/20+o(1))` in the fixed ordinary lattice.  In exact
@@ -277,9 +320,10 @@ bookkeeping for inverse limits but cannot shorten Bockstein depth.
 
 The updated catalogue yields four exact tasks, in order:
 
-1. Prove `ShortGradedContentGenerators` by bounding (1.7) at the plateau
-   ends; equivalently, control the anisotropic integral extension distance
-   rather than only the quotient determinant or singular values.
+1. Decide which adjacent consumer is actually retained.  For a full
+   determinant-line consumer, bound the intrinsic Schur--Smith ratio (1.8).
+   For a vector-level consumer, prove `ShortGradedContentGenerators` by
+   bounding the distinguished discriminant-class theta minimum in (1.7).
 2. Search the multilevel-theta/Rees grading for a
    `FilteredPairedInitialMinor` on actual Roy-short integral vectors.
 3. Build the metrized `LciContactDeterminantTriangle` and verify that the
@@ -342,6 +386,14 @@ The exact plateau compiler and rank-one extension formula are in
 obstruction and exact finite experiments are recorded in
 `T4-MAHLER-BALANCED-GAUGE-FIXED-LATTICE-HEIGHT-AUDIT.md` and
 `T4-ACTIVE-ADJACENT-PRIMITIVE-SMALL-SPLITTING-EXPERIMENT.md`.
+The vector-level discriminant class, explicit-family barriers, and the exact
+determinant-line bypass are in
+`T4-ORIGIN-JET-GRADED-DISCRIMINANT-CLASS-DUALITY-AUDIT.md`,
+`T4-ORIGIN-JET-EXPLICIT-SEED-FAMILY-BARRIER.md`, and
+`T4-ORIGIN-JET-DETERMINANT-LINE-EXTENSION-BYPASS.md`.
+The theorem-supplier comparison, including reverse Minkowski, transference,
+inhomogeneous proximity, integer-valued polynomials, and Stepanov, is in
+`T4-SHORT-GRADED-CONTENT-LITERATURE-SUPPLIER-AUDIT.md`.
 
 ## 7. Reproduction
 
