@@ -64,6 +64,38 @@ It consists of:
 4. a based comparison with the actual weighted T2 determinant line;
 5. a product-formula comparison on this one integral metrized object.
 
+The contact clause now has an exact local formulation.  At every contact
+DVR, let the selected joint map have Smith exponents
+`alpha_1<=...<=alpha_r`.  Its contact cost is
+
+```text
+alpha_1+...+alpha_r
+ =length((coker M)_tors).                              (1.3)
+```
+
+Thus the ideal once-paid mechanism is `diag(1,...,1,pi)`: residual corank
+one and first-order transverse lifting.  Residual corank one alone is not
+enough, since `diag(1,...,1,pi^e)` costs `e`.  The actual local supplier is
+therefore the narrower `RoyShortSpaceBoundedContactLength`: bounded rank loss
+and bounded lifting depth on the literal short-space T4 map, summed over all
+contact divisors.
+
+The prescribed-row clause also has an exact form.  If `A_R` is the literal
+projection to the chosen production/Hasse rows, then the required exterior
+survives exactly when
+
+```text
+rank(A_R | S_short)=r,
+```
+
+or dually when the prescribed row space has zero intersection with
+`Ann(S_short)`.  The general lower bound is only
+`rank(A_R|S_short)>=rank(A_R)-codim(S_short)`, and it is sharp.  Since the
+known short-space codimension has exponent `17/10` while `r` has exponent
+`3/5`, pure dimension theory gives no positive fixed-row rank.  Multiple
+theta levels help only after proving their fixed-row images are transverse;
+matroid intersection selects witnesses but cannot create this rank.
+
 ## 2. Why this is the frontier
 
 Three tempting substitutes are now excluded by exact counterexamples.
@@ -90,6 +122,12 @@ its `r`-th power.  Hence a positive theorem must exploit a special correlation
 among the actual common Roy sampling operator and the chosen auxiliary
 subspace; sharing a curve or merely using independent small vectors is not
 enough.
+
+Even one shared operator is insufficient: the local model `pi I_r` has
+contact length `r`.  Horizontal blocks into one common target can pay only
+once when their joint reduction has one transverse missing direction, but
+the analytic exterior minor and that horizontal certificate must still be
+the same primitive determinant section.
 
 ## 3. Numerical margin
 
@@ -140,12 +178,31 @@ shared contact bound would raise it sharply.
 The next work should answer, in order:
 
 1. Does the fixed literal production/Hasse map have rank more than the
-   codimension of the Roy-small subspace by at least `N^(3/5+o(1))`?
+   codimension of the Roy-small subspace by at least `N^(3/5+o(1))`, or is
+   there a direct fixed-label transversality theorem beyond dimension count?
 2. Can the joint contact divisor be bounded before exteriorization by a
-   bounded-rank common subresultant or mapping-cone object?
+   bounded-rank, bounded-depth local Smith statement for the actual short
+   T4 map?
 3. Does that bound survive primitive normalization and the actual T4/T2
    comparison without changing the metric or the row labels?
 
 A negative answer to either of the first two questions ends the present
 exterior route.  A positive answer to both makes the product-formula closure
 the next exact gate.
+
+## 6. Direct supporting reports
+
+- `MULTIAUXILIARY-EXTERIOR-CONTACT-AMORTIZATION-AUDIT.md`: proved rank-`r`
+  analytic gain, contact direct-sum obstruction, and conditional ledger.
+- `JOINT-ALTERNATING-CONTACT-RETURN-LOCAL-SMITH-AUDIT.md`: exact local Smith
+  criterion for a once-paid contact divisor.
+- `T4-FIXED-ROWS-PRESCRIBED-LABEL-SURVIVAL-AUDIT.md`: exact fixed-row rank
+  criterion and the sharp failure of pure dimension counting.
+- `ROY-ADJACENT-PRODUCT-FORMULA-CLOSURE-SPEC.md`: rank-one same-object closure
+  formula and the standard-track exponent threshold.
+- `T4-H3-SATURATED-KERNEL-NONZERO-RETURN-SIEGEL-AUDIT.md` and
+  `T4-H3-LARGE-MULTIPLIER-BLOCK-TOEPLITZ-AUDIT.md`: counterexamples to the
+  generic saturated-kernel and large-cutoff shortcuts.
+- `A1-TOEPLITZ-BORDER-RESULTANT-RECURRENCE.md`: all-`B` reduction of the
+  finite A=1 selector determinant to an explicit open border-resultant
+  recurrence.
