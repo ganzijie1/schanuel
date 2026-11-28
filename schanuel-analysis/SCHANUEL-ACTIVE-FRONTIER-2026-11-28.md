@@ -52,8 +52,14 @@ NORMALIZED SCHUR DETERMINANT DEPENDS ON p:               FALSE
 FINITE HIGH-PRECISION ORBIT-TO-REPEATED-LINES ATTACHMENT: PROVED
 SELECTED-PRIME FINITE OWNER ON THOSE LINES:              PROVED
 FULL-2r REPEATED-LINE PRODUCT CONSUMER:                  PROVED
-ROY-SMALL ANALYTIC OWNER FOR THE SAME FULL-RANK MAP:     OPEN
-AMBIENT T4 FOUR-FACE CHAIN LIFT OF THAT MAP:             OPEN
+DERIVATIVE-ORBIT ROY-SMALL ANALYTIC TOP EXTERIOR:        PROVED
+FINITE/ANALYTIC PLUECKER RATIO ON THE SAME LINE:         OPEN
+LOW-ORIGIN FINITE/ANALYTIC TRANSITION:                   EXPLICIT_BUT_POWER_COLLAPSE
+BLACK-BOX TURAN--NAZAROV/REMEZ INVERSE BUDGET:           SUPERCRITICAL
+FINITE LABELLED T4 CHAIN-LIFT CRITERION:                 PROVED
+DECLARED ADJACENT-LABEL SMALL-PACKET T4 LIFT:            CONSTRUCTED
+GROWING CHANNEL-TO-T4 LABEL IDENTIFICATION:              OPEN
+UNIVERSAL GRAPH-CYLINDER CLOSES ACTUAL ENDPOINT:         FALSE
 SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
 FILTERED CLEAN/BOUNDARY COMMON-LABEL LEMMA:             PROVED
 OVERCOMPLETE RETURN/NORMAL HERMITE PAIRS ON S_SHORT:    PROVED
@@ -564,17 +570,61 @@ its actual bottom return has determinant `delta_*^(2r)`.  This does not build
 the missing Gram on the full raw Roy source; it bypasses that stronger object
 by retaining the determinant-valued grade endpoint.
 
+The derivative orbit now also has its own nonzero Roy-small analytic top
+exterior.  If `f(z)=P(z,e^z)`, `n=2r`, and
+`W_n(f)=det(f^(i+j))`, then exact order `nu` forces the minimal constant-
+coefficient ODE order to be at least `nu+1`, so `W_n` is not identically
+zero in the active range.  Its Cauchy loss is only
+`N^(6/5+o(1))`, below the gain `nU=N^(39/20+o(1))`.  This closes analytic
+rank and smallness on the derivative-orbit source columns, but not the norm
+ratio between this Wronskian coordinate and the finite `A_fin`/repeated-T2
+coordinate on the same primitive determinant line.
+
+Two natural shortcuts are now ruled out.  Retaining the low origin jets gives
+an exact block-antitriangular transition, but its normalized exterior is
+exactly `I^(2r)`, merely the individual Cauchy-integrality inequality raised
+to a power.  Treating the full Wronskian as a black-box exponential
+polynomial gives effective ODE/Remez order at most
+`(nB+1)(nA+1)=N^(3+o(1))`, which is supercritical relative to `nU`; its
+origin leading coefficient again power-collapses and has critical factorial
+cost.  Any viable inverse estimate must exploit determinant-specific
+alternation rather than a general Turan--Nazarov, Remez or Cartan bound.
+
+The chain-lift question is also sharper.  For declared finite free complexes,
+all maps `J_1,J_2,J_3` are governed by one integer system `Lx=b(J_0)`;
+rational rank, HNF membership and the torsion order give exact rational,
+integral and minimal-clearance criteria.  One actual adjacent-label `q=1`
+packet lifts integrally through every signed four-face total degree while
+preserving the nonunit Smith factors of `A_fin`; another actual label
+placement fails already over `Q`.  A universal graph-cylinder can absorb any
+graded map by a determinant-one shear, but its canonical return kills
+`A_fin`, while the raw endpoint projection is not a chain map and the graph
+metric becomes `I+A_fin^t A_fin`.  Thus the growing label identification and
+bounded local lift remain genuine, not formal, gates.
+
+The optimized arithmetic-algebraic-geometry catalogue was re-read from the
+current Feishu API and still reports revision 24 with no textual delta.  Its
+best exact assignments at these sharpened gates are unchanged: Arakelov is a
+conditional consumer of an already constructed same-line metric comparison;
+derived Hom/Ext is an obstruction compiler for the labelled lift;
+prismatic/Nygaard/BKF and motivic/syntomic theories are conditional common-
+owner realizations; condensed/solid methods provide exact transport.  None
+currently constructs the nonorigin Pluecker bridge or growing labelled lift.
+
 ## 6. Immediate decision tests
 
-1. Can the finite high-precision orbit attachment be lifted from its proved
-   coefficient-fibre square to labelled maps `J_0,J_1,J_2,J_3` on the literal
-   T4 relation/conormal/four-face complex?
-2. Can the same full-rank selected-prime matrix, whose exact depth is now
-   `2rT-r^2`, be given a nonzero complex top exterior with the required
-   Roy-small bound before any scalar fold?
+1. Can the proved finite `A_fin` attachment be equipped with a growing
+   channel-to-production label map and a bounded-stencil integral lift
+   `J_0,J_1,J_2,J_3`?  Finite liftability is decidable and one adjacent-label
+   packet lifts, but another label placement is rationally obstructed.
+2. Can one construct a predeclared nonorigin analytic metric owner and bound
+   its Pluecker transition to the actual finite `A_fin`/repeated-T2 metric by
+   `o(rU)`?  Analytic top-exterior nonvanishing and Roy smallness are proved;
+   low-origin and black-box Remez shortcuts fail.
 3. Can the old `F_T` owner, the relative `F_L/F_T` charge, the orbit Smith
-   index and the actual Roy metric be booked once on that same exterior
-   section?  The full `2r` repeated-line bottom consumer itself is proved.
+   index, the labelled chain lift and the actual Roy metric be booked once on
+   that same exterior section?  The full `2r` repeated-line bottom consumer
+   itself is proved.
 4. Can an `AntiConcentratedRoySelection` theorem select a short affine fibre
    that is not contained in long exact-jet colour classes?  No universal
    `O(U/log U)` escape follows from the current unspecified-largest-fibre
@@ -635,6 +685,11 @@ admissible orbit packet ends the current literal exterior route.
 * `T4-FILTERED-ORBIT-REPEATED-T2-LINE-ATTACHMENT-AUDIT.md`
 * `T4-FULL2R-REPEATED-LINE-PRODUCT-FORMULA-CONSUMER-AUDIT.md`
 * `T4-OLD-HIGH-LABELLED-MIXED-MINOR-EXCHANGE-AUDIT.md`
+* `T4-DERIVATIVE-ORBIT-ANALYTIC-TOP-EXTERIOR-AUDIT.md`
+* `T4-LOW-JET-FINITE-ANALYTIC-POWER-COLLAPSE-AUDIT.md`
+* `T4-WRONSKIAN-INVERSE-INEQUALITY-BUDGET-AUDIT.md`
+* `T4-MULTIAUXILIARY-TWOCHANNEL-REPEATED-LINE-REPLACEMENT-AUDIT.md`
+* `T4-COEFFICIENT-FIBRE-AFIN-LITERAL-CHAIN-LIFT-AUDIT.md`
 * `T4-LAMBERT-EDGE-EXACT-JET-COLOR-REFINEMENT-NOGO-AUDIT.md`
 * `T4-ROY-CONTROLLED-INTEGRAL-GRAPH-NORMAL-FORM-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
@@ -645,6 +700,7 @@ admissible orbit packet ends the current literal exterior route.
 * `T4-REV24-ARAK-HEIGHT-SLOPE-CHABAUTY-SINGLEPRIME-AUDIT.md`
 * `AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`
 * `AAG-REV24-FULLRANK-ANALYTIC-EXTERIOR-OWNER-SCREENING.md`
+* `AAG-REV24-CURRENT-PLUCKER-CHAINLIFT-INCREMENTAL-ROUTING-AUDIT.md`
 * `T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`
 * `T4-ORIGIN-JET-GRADED-CONTENT-PLATEAU-THEOREM.md`
 * `T4-ORIGIN-JET-MONOMIAL-SEED-EXTENSION-AUDIT.md`
