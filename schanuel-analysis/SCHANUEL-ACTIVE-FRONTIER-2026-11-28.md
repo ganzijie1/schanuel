@@ -19,12 +19,18 @@ LITERAL FIXED-SCALAR SATURATION COMPARISON:             PROVED
 ROY/T2 SCHUR-METRIC COMPARISON:                         OPEN
 LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
+SAME-PLANE RELATIVE SMITH DIVISOR FORMULA:              PROVED
+SAME-PLANE RELATIVE SMITH--SCHUR COVOLUME:              PROVED
 ADJACENT IMAGE-LATTICE PLATEAU COMPILER:                PROVED
 ADJACENT DETERMINANT-LINE EXTENSION BYPASS:              PROVED
 CURRENT CHAIN RETAINS COMPLETE DEEP-KERNEL DETERMINANT: FALSE
 INTRINSIC ADJACENT SCHUR--SMITH BOUND:                  OPEN
 SHORT GRADED-CONTENT GENERATORS (VECTOR LEVEL):         OPEN
 JET-KERNEL MAXIMUM PROJECTED SLOPE:                     OPEN
+SHORT-RELATION OBSERVABILITY REDUCTION:                 PROVED
+DERIVATIVE/HAHN PLUECKER MONOTONICITY INITIAL RANGE:    PROVED
+DISJOINT DERIVATIVE-WINDOW PLUECKER BOUND:              PROVED
+HALF-RATE HERMITE CORE MONOTONICITY:                    OPEN
 SCHANUEL PROVED:                                        FALSE
 ```
 
@@ -234,13 +240,38 @@ been routed to the exact gates.
   confluent-minor no-go does not refute the active redundant rectangle: its
   corresponding bad exponent is `N^(9/10+o(1))`, below the required
   `N^(1+o(1))` ceiling.  The rank-one upper bound remains open.
+  It is now enough to prove the weaker short-shell observability statement:
+  literal integral relations of norm at most `exp(N^(1+o(1)))` need only
+  span the jet kernel over `Q`; they need not form an integral basis.  This
+  gives `lambda_1(F^*)>=1/rho_obs(F)` and reduces the gate to finite
+  block-Toeplitz observability.  The present estimates can still miss
+  `N^(23/20+o(1))` additive channels.  A scalar high-order
+  Newton/Krawtchouk breaker cannot repair this: preserving order `T` forces
+  `(X-1)^r` and hence spectral degree at least `r`, while only
+  `N^(3/5+o(1))` node degree is available.
 * The intrinsic full adjacent determinant has a second exact formulation.
   With `H_s=det(J_s J_s^t)/Delta_s^2`, a positive integer primitive Pluecker
   energy, its squared ratio is `H_T/H_(T+q)`.  Low-rate monotonicity
   `H_(s+1)>=H_s` would give the determinant bound with no loss, while the
   weaker energy-drop bound `O((T^2/n) polylog n)` is already subcritical at
-  exponent `9/10`.  Both statements are open.  Exact small packets support
-  low-rate growth and show that global monotonicity eventually fails.
+  exponent `9/10`.  Differentiation now proves the exact transfer
+  `Q_s(A,B)>=Q_(s-1)(A-1,B)` for `Q_s=H_(s+1)/H_s`; the ordinary-value Hahn
+  formula then proves `H_(s+1)>=H_s` for
+  `s<=A+floor(B/2)`.  The active cutoff lies beyond that range.  The
+  Stronger disjoint-window additivity gives
+  `Q_s(A,B)>=sum_h m_h^2 Q_(s-r_h)(a_h,B)` with nonzero integers `m_h`.
+  Taking `a_*=ceil(2(s+1)/(B+1))-1` rigorously reduces the active problem to
+  Hermite cores of rate at most `1/2`; at the active powers
+  `a_*=N^(15/20+o(1))<A` and `N^(9/20+o(1))` disjoint windows are available.
+  The uniform half-rate core inequality `Q_d(a,B)>=1` remains open.
+* On the actual selected plane, the finite obstruction is now exact.  For
+  `R,L:S_Z->Z^r`, `rank R=r`, `rank[R;L]=2r`,
+  `[Z^r:L(ker_Z R)]=Delta_(2r)([R;L])/Delta_r(R)`.  With conditional Schur
+  matrix `C`, the minimum-representative quotient covolume is this relative
+  divisor divided by `sqrt(det C)`.  Thus Smith depth and Schur leverage
+  must be booked together on one determinant line.  This does not construct
+  short integral lifts and does not identify the Roy metric with the
+  literal T4/T2 metric.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -300,13 +331,18 @@ Roy plane.
    Schur metric on the literal saturated line, or can its determinant ratio
    be booked subcritically?
 3. Does the actual Roy lattice project to `source/ker(Phi_q)` with
-   subcritical Smith depth uniformly in `N`?
+   subcritical relative divisor
+   `Delta_(2r)([R_I;L_I])/Delta_r(R_I)` uniformly in `N`, and can its real
+   minimum representatives be lifted to short integral kernel vectors?
 4. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
 5. Can a new full-determinant consumer be constructed with all seven
    same-object fields in the consumer-trace audit, and can its intrinsic
-   Pluecker-energy drop be bounded by `O((T^2/n) polylog n)`?
+   Pluecker-energy drop be bounded by proving the half-rate Hermite core
+   inequality, or at least by `O((T^2/n) polylog n)`?
+6. Do the translated short local relation spaces span the entire literal
+   jet kernel over `Q` at height `exp(N^(1+o(1)))`?
 
 A positive answer to the first three and the applicable branch of Questions
 4--5 makes product-formula closure the next gate.
@@ -318,6 +354,9 @@ Failure of the second question ends the current literal exterior route.
 * `T4-ADAPTIVE-PLUCKER-CHART-ADELIC-CLOSURE-AUDIT.md`
 * `T4-LITERAL-MULTIAUXILIARY-LOCAL-SMITH-CONTACT-AUDIT.md`
 * `ROY-SHORT-SPACE-CONTACT-BOCKSTEIN-FITTING-CRITERION.md`
+* `T4-ROY-SELECTED-SAME-PLANE-RELATIVE-SMITH-METRIC-AUDIT.md`
+* `T4-ORIGIN-JET-DUAL-SHORT-RELATION-OBSERVABILITY-AUDIT.md`
+* `T4-ORIGIN-JET-DERIVATIVE-REDUNDANCY-HAHN-TRANSFER-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
 * `AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md`

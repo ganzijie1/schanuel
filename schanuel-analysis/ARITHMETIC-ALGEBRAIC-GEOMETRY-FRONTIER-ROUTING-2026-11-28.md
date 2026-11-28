@@ -332,6 +332,20 @@ The updated catalogue yields four exact tasks, in order:
    `source/ker(Phi_q)` has subcritical Smith depth.  A bounded contracting
    homotopy then follows mechanically.
 
+The selected-plane Smith target in item 4 is now canonical.  For the paired
+maps `R,L` on the based Roy-short lattice its exact index is
+
+```text
+[Z^r:L(ker_Z R)]=Delta_(2r)([R;L])/Delta_r(R).
+```
+
+With the conditional Schur matrix `C`, the same-plane quotient covolume is
+this index divided by `sqrt(det C)`.  Consequently the finite divisor and
+the Archimedean Schur leverage should be estimated as one combined degree;
+restricted invertibility or a large real minor alone cannot bound it.  The
+remaining integral-lift covering radius and Roy-to-literal metric transport
+are independent clauses.
+
 Arakelov geometry closes the bookkeeping of the fixed scalar factor.  It
 does not yet close the metric bridge or the residual contact theorem.
 
@@ -419,6 +433,22 @@ reductions are recorded in
 `T4-ACTUAL-ROY-DEEP-KERNEL-DETERMINANT-CONSUMER-TRACE-AUDIT.md`,
 `T4-ORIGIN-JET-INTRINSIC-SCHUR-SMITH-RATIO-AUDIT.md`, and
 `T4-ORIGIN-JET-MAXIMUM-PROJECTED-SLOPE-DUALITY-EXPERIMENT.md`.
+
+Three subsequent exact reductions sharpen these tests.  Rational spanning
+by all literal integral relations of height `exp(N^(1+o(1)))` suffices for
+the dual shortest-vector bound, so no short integral basis is required; the
+remaining statement is finite block-Toeplitz short-shell observability.
+For the full determinant branch, differentiation and the exact ordinary
+Hahn norm prove primitive Pluecker-energy monotonicity through
+`s<=A+floor(B/2)`.  Additivity over disjoint derivative windows further
+reduces the active cutoff to a repeated-node Hermite core of rate at most
+`1/2`, with `N^(9/20+o(1))` available windows; uniform monotonicity of that
+core remains open.  For the selected-plane branch, the exact relative
+Smith--Schur formula above identifies the one combined adelic invariant.
+These results and their checkers are recorded in
+`T4-ORIGIN-JET-DUAL-SHORT-RELATION-OBSERVABILITY-AUDIT.md`,
+`T4-ORIGIN-JET-DERIVATIVE-REDUNDANCY-HAHN-TRANSFER-AUDIT.md`, and
+`T4-ROY-SELECTED-SAME-PLANE-RELATIVE-SMITH-METRIC-AUDIT.md`.
 
 ## 7. Reproduction
 
