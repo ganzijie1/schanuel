@@ -219,3 +219,39 @@ comparison theorem, and a BKF polygon would still not identify the real
 Roy/T2 conditional Gram.  Accordingly the arithmetic-geometry route is now
 classified as a precise candidate for common-factor accounting, not as a
 proved height inequality.
+
+## 8. Recheck after the halo and exterior-content audits
+
+The Feishu document still reports revision `24`; this is a re-routing of the
+same catalogue, not a claim of a new source revision.  Two later exact audits
+sharpen its role.
+
+First, the hoped-for exterior-content identity
+`F_L^(r-1) | Delta_r(C_L)` is false.  Large primes `L/2<q<L` admit explicit
+Vandermonde unit minors, so primitive saturation does not turn the rowwise
+factorial into a once-paid scalar.  Arakelov degree, arithmetic
+Riemann--Roch, BKF slopes, and Nygaard filtration cannot be cited to reverse
+this literal Smith computation.
+
+Second, the relative precision extension is genuinely smaller.  With
+`F_M=(M-1)!`, `L=T+2r`, and `R=F_L/F_T`, the based coefficient tables satisfy
+`C_L[:,0:T]=R C_T`.  Conditional on an old `F_T^r` owner on the same based
+determinant line, the new clearing cost is only
+`r log R=O(r^2 log T)`.  The associated mapping cone is not acyclic: it has a
+free halo cokernel, a nontrivial node-fold kernel, and a new Schur metric.
+
+Thus the optimized arithmetic-geometry catalogue has one precise current
+assignment:
+
+```text
+ARITHMETIC RIEMANN--ROCH / ADELIC LINE:
+  own and compare the old F_T^r determinant line and its real metric;
+BKF / NYGAARD:
+  reproduce the literal finite-place Smith polygon, if a geometric owner
+  can be constructed;
+DERIVED / SIX-FUNCTOR FORMALISM:
+  provide a halo-return augmentation and node-fold comparison on the same
+  object;
+NONE OF THE ABOVE:
+  supplies these constructions merely from the catalogue.
+```

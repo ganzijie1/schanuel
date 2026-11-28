@@ -52,7 +52,7 @@ HIGH ROW IN OLD SAME-NODE DERIVATIVE ROW SPAN:          FALSE GENERICALLY
 GLOBAL OLD SQUARE STACK SPANS HIGH ROW OVER Q:           TRUE BUT NONLOCAL
 LABELWISE LARGE PRIME MODULUS AFTER PRIMITIVIZATION:     PROVED
 ONE FACTORIAL CLEARS ONE ROW:                            PROVED
-ONE FACTORIAL CLEARS AN r-WEDGE AT ONCE:                 NOT PROVED
+ONE FACTORIAL CLEARS AN r-WEDGE AT ONCE:                 FALSE (LATER AUDIT)
 LITERAL HIGH-PRECISION T4 TRANSPORT:                     OPEN
 ```
 
@@ -208,7 +208,12 @@ v_q(gcd maximal minors) >= (m-1)v_q(F_L)
 ```
 
 for every prime `q<=L`, or an equivalent saturated determinant-line
-identity.  No current theorem supplies these inequalities.
+identity.  The later report
+`T4-HIGH-PRECISION-EXTERIOR-DENOMINATOR-CONTENT-AUDIT.md` refutes this
+condition.  For primes `L/2<q<L` it constructs explicit maximal minors that
+are `q`-units, whereas the proposed divisibility requires valuation `m-1`.
+Thus one factorial still clears one row, but the corresponding `m`-row wedge
+has a genuinely rowwise raw clearing cost.
 
 Therefore the safe ledger is rowwise:
 

@@ -20,6 +20,14 @@ ROY/T2 SCHUR-METRIC COMPARISON:                         OPEN
 OLD-T4 LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:       OPEN
 HIGH-PRECISION COEFFICIENT-FIBRE OWNERSHIP:             PROVED
 HIGH-PRECISION ROW TRANSPORT TO LITERAL T4/T2:          OPEN
+RELATIVE 2r-HALO INTEGRAL TRANSPORT IDENTITY:            PROVED
+INCREMENTAL HALO CLEARING O(r^2 log T):                  PROVED
+OLD F_T^r DETERMINANT-LINE OWNER:                        OPEN
+RELATIVE HALO CONE ACYCLIC:                              FALSE
+NODE-FOLD/HALO-RETURN AUGMENTATION:                       OPEN
+ONCE-PAID FACTORIAL FROM EXTERIOR CONTENT:                FALSE
+EXACT ORDER T_cons+O(r polylog N):                       FALSE
+EXACT ORDER O(U/log U):                                  OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
 SAME-PLANE RELATIVE SMITH DIVISOR FORMULA:              PROVED
 SAME-PLANE RELATIVE SMITH--SCHUR COVOLUME:              PROVED
@@ -138,6 +146,24 @@ larger by `2r` cells.  A new based transport must preserve labels, prime
 factors, primitive exterior content and Gram.  Until that transport and its
 height ledger are proved, (1.2) remains open for the emitted old T4 maps even
 though its redesigned high-precision analogue is proved.
+
+The precision extension itself is now exact.  For `F_M=(M-1)!`,
+`L=T+2r`, and `R=F_L/F_T`, the coefficient tables satisfy
+`C_L[:,0:T]=R C_T`; the relative clearing cost on `r` rows is only
+`r log R=O(r^2 log T)`.  This statement is conditional on the same old
+`F_T^r` determinant-line owner.  The literal node-unfolded mapping cone has
+a free halo cokernel, the fold to shared nodes has a nontrivial kernel, and
+the halo Schur complement is not controlled by rank or Smith data.  Hence
+the new ratio is subcritical, but the old factorial owner, halo-return
+augmentation, node fold, and Roy/T2 Gram remain open.
+
+Primitive exterior content does not supply the missing owner.  For primes
+`L/2<q<L`, explicit Vandermonde minors are `q`-units, refuting
+`F_L^(r-1)|Delta_r(C_L)` and making the raw factorial ledger rowwise.  The
+alternative exact-order shortcut is also narrower than previously stated:
+Cauchy integrality forces all raw generators through
+`K_C=U/W(U/(eR))+O(1)`, so `nu=T_cons+O(r polylog N)` is false.  A usable
+`nu=O(U/log U)` jet-escape theorem remains open.
 
 For the different adjacent map `J_[T,T+q):F_T/F_(T+q)->Q^q`, rational
 splitting is now explicit.  Its integral image index is the determinantal
@@ -436,11 +462,13 @@ been routed to the exact gates.
   affine-box generator with `T_cons<=nu<=C_short`; differentiation costs only
   `o(N)` in coefficient height and `o(U)` in Cauchy smallness.  Thus the
   adaptive rank and matroid-selection gates are closed for this redesigned
-  packet.  What remains is a based `HighPrecisionThetaT4Transport` into the
-  literal T4/T2 determinant line and a subcritical primitive/adelic ledger
-  for the common `(L-1)!`, node factors, leading jet content and conditional
-  Gram.  Charging the factorial independently on all `r` rows is critical
-  or supercritical and is not an admissible closure.
+  packet.  Relative high-precision transport now has an exact integral halo
+  identity and only `O(r^2 log T)` new clearing, but only after an old
+  `F_T^r` owner is supplied.  The relative cone is not acyclic, and the node
+  fold and halo Schur metric are genuine additional interfaces.  Moreover,
+  explicit unit minors refute once-paid factorial cancellation from exterior
+  content: the raw rowwise factorial cost is real.  Charging it independently
+  is critical or supercritical and is not an admissible closure.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -452,6 +480,10 @@ been routed to the exact gates.
   `LiteralRoyBKFModification` whose HN polygon must equal the actual Smith
   polygon of `Phi_q|X_Roy`.  Such a modification and its Frobenius owner are
   not constructed, and it would not supply the real metric bridge by itself.
+  The Feishu source remains revision 24.  In light of the halo audit, its
+  sharp current assignment is to construct the old `F_T^r` owner and an
+  actual metrized halo-return comparison; its general height theories do not
+  override the exact unit-minor obstruction.
 * Ax--Schanuel and o-minimality can exclude characteristic-zero structural
   rank drops but do not provide effective integer height or primitive
   content.
@@ -496,40 +528,41 @@ contraction also shows that an integral graph chart exists without
 denominators and without constructing a tall complement; its irreducible
 cost is the intrinsic relative determinant, which on the consecutive orbit
 reduces to leading-jet content.  The risk is therefore concentrated in the
-high-precision T4/T2 transport, primitive cancellation of common factorial,
-node and leading-content factors, the same-object conditional Schur bound,
-and the global Roy/weighted-T2 Gram comparison.  Individual short-kernel
-lifting and abstract paired rank are no longer gates for this packet.
+old `F_T^r` determinant-line owner, halo return, node fold, node and
+leading-content factors, the same-object conditional Schur bound, and the
+global Roy/weighted-T2 Gram comparison.  Exterior-content cancellation of
+the factorial and a narrow exact-order collar are now ruled out.  Individual
+short-kernel lifting and abstract paired rank are no longer gates for this
+packet.
 
 ## 6. Immediate decision tests
 
-1. Can `HighPrecisionThetaT4Transport` carry the selected `L=nu+1`
-   derivative-orbit rows, their same labels, primitive clearing and Gram to
-   the literal T4/T2 determinant line?  The redesigned packet already has
-   rank `2r`; a transport that changes the source, labels, lattice or metric
-   does not consume that theorem.
-2. Can the actual Roy/weighted-T2 norm be identified with the transported
+1. Can the old `F_T^r` lattice be owned on the same primitive determinant
+   line, so the proved relative halo identity charges only
+   `r log(F_L/F_T)=O(r^2 log T)`?
+2. Can a based halo-return augmentation kill the free `2r` boundary cokernel,
+   commute with the node fold, preserve selected prime powers, and expose the
+   actual enlarged Schur metric?
+3. Can the actual Roy/weighted-T2 norm be identified with the transported
    Schur metric on the literal saturated line, or can its determinant ratio
    be booked subcritically?
-3. After primitive same-line cancellation, is the combined cost of the
-   common `(L-1)!`, evaluation nodes and leading derivative content `c`
-   subcritical?  Equivalently, can the actual normalized mixed determinant
-   be bounded through its conditional Schur identity while charging each
-   finite-place factor exactly once rather than once per selected row?
-4. At every graded-content plateau end, is
+4. Is there a jet-escape theorem after the exact Cauchy boundary
+   `K_C=U/W(U/(eR))+O(1)`, proving `nu=O(U/log U)` or escape within
+   `O(r polylog N)` of `K_C`?
+5. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
-5. Can a new full-determinant consumer be constructed with all seven
+6. Can a new full-determinant consumer be constructed with all seven
    same-object fields in the consumer-trace audit, and can its intrinsic
    Pluecker-energy drop be bounded by proving the half-rate Hermite core
    inequality, or at least by `O((T^2/n) polylog n)`?
-6. Do the translated short local relation spaces span the entire literal
+7. Do the translated short local relation spaces span the entire literal
    jet kernel over `Q` at height `exp(N^(1+o(1)))`, equivalently can a
    mixed-Forney/Fitting certificate with determinant `(x-1)^T` be emitted?
 
-A positive answer to the first three and the applicable branch of Questions
-4--5 makes product-formula closure the next gate.
-Failure of the second question ends the current literal exterior route.
+A positive answer to Questions 1--3 and the applicable height branch makes
+product-formula closure the next gate.  Failure of Question 3 ends the
+current literal exterior route.
 
 ## 7. Direct supporting reports
 
@@ -556,6 +589,10 @@ Failure of the second question ends the current literal exterior route.
 * `T4-MULTIDEPTH-TRUNCATED-LOG-TAIL-BUNDLE-Rainbow-AUDIT.md`
 * `T4-DERIVATIVE-ORBIT-HIGH-PRECISION-THETA-PAIRING-AUDIT.md`
 * `T4-HIGH-PRECISION-CONORMAL-LEGALITY-AND-CLEARING-AUDIT.md`
+* `T4-HIGH-PRECISION-RELATIVE-HALO-TRANSPORT-AUDIT.md`
+* `T4-HIGH-PRECISION-THETA-T4-TRANSPORT-MAPPING-CONE-AUDIT.md`
+* `T4-HIGH-PRECISION-EXTERIOR-DENOMINATOR-CONTENT-AUDIT.md`
+* `T4-EXACT-ORDER-CRITICAL-COLLAR-SELECTION-AUDIT.md`
 * `T4-ROY-CONTROLLED-INTEGRAL-GRAPH-NORMAL-FORM-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`

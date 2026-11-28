@@ -250,20 +250,32 @@ dimension, the raw bound is supercritical.  Likewise, evaluating degree
 `B+2r-1` polynomials at growing primes must be booked on the same line.
 For selected primes `p>L`, rowwise primitive reduction is a `p`-unit and
 therefore preserves the factors `p^(T-r)` and `p^T`; it does not remove the
-small-prime factorial cost.  Reducing `r log((L-1)!)` to a once-paid
-factorial requires a new maximal-minor-content or exterior-Smith saturation
-identity.
+small-prime factorial cost.  A direct maximal-minor-content calculation now
+shows that reducing `r log((L-1)!)` to one copy of the factorial is false for
+the emitted coefficient rows: for primes `L/2<q<L`, explicit Vandermonde
+unit minors have zero `q`-valuation.  The rigorous raw ledger is therefore
+rowwise.  Any improvement must instead identify an already-owned old
+`F_T^r` determinant line and charge only the relative halo ratio
+`F_L/F_T`; it cannot come from primitive content of these rows alone.
 
 Therefore the rank problem is solved for the new orbit packet, but the
 height theorem becomes:
 
 ```text
 DerivativeOrbitHighPrecisionHeight:
-  either bound the exact order nu in the critical Cauchy collar, or cancel
-  the common factorial/node factors adelically on the literal T4/T2 line;
+  prove jet escape giving nu=O(U/log U), and/or construct a literal common
+  F_T owner so only the relative halo ratio is new;
+  cancel the remaining node factors adelically on the literal T4/T2 line;
   control the primitive residual row heights and the canonical-correlation
   determinant after this cancellation.
 ```
+
+The sharper exact-order audit also rules out the narrower target
+`nu=T_cons+O(r polylog N)`: Cauchy integrality forces every raw generator to
+vanish through the Lambert-W boundary
+`K_C=U/W(U/(eR))+O(1)`, whose gap above `T_cons` is much larger than `r`.
+The still viable statement is `nu=O(U/log U)`, or more precisely a jet-escape
+theorem in a window of width `O(r polylog N)` after `K_C`.
 
 ## 7. Consequence
 
