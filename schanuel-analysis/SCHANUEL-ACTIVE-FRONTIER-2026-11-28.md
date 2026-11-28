@@ -49,7 +49,11 @@ REPEATED ACTUAL-T2-LINE HASSE BRIDGE:                    PROVED
 REPEATED-LINE OLD/HALO CROSS GRAM:                       EXPLICIT
 PROJECTED HALO SCHUR DETERMINANT:                        q_*^r
 NORMALIZED SCHUR DETERMINANT DEPENDS ON p:               FALSE
-HIGH-PRECISION ORBIT-TO-REPEATED-LINES ATTACHMENT:       OPEN
+FINITE HIGH-PRECISION ORBIT-TO-REPEATED-LINES ATTACHMENT: PROVED
+SELECTED-PRIME FINITE OWNER ON THOSE LINES:              PROVED
+FULL-2r REPEATED-LINE PRODUCT CONSUMER:                  PROVED
+ROY-SMALL ANALYTIC OWNER FOR THE SAME FULL-RANK MAP:     OPEN
+AMBIENT T4 FOUR-FACE CHAIN LIFT OF THAT MAP:             OPEN
 SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
 FILTERED CLEAN/BOUNDARY COMMON-LABEL LEMMA:             PROVED
 OVERCOMPLETE RETURN/NORMAL HERMITE PAIRS ON S_SHORT:    PROVED
@@ -562,18 +566,15 @@ by retaining the determinant-valued grade endpoint.
 
 ## 6. Immediate decision tests
 
-1. Can `HighPrecisionOrbitToRepeatedT2Lines` identify the literal old and
-   high-precision coefficient bases with the `2r` Hasse grade lattice while
-   preserving the selected `(p,k)` rows, primitive clearing and T4
-   relation/conormal/four-face maps?
-2. Can the full `2r` determinant consumer be retained through the product
-   formula, with the rowwise `F_L` clearing and old `F_T` ownership charged
-   on exactly the same labelled rows?  Finite samples show minimal high-row
-   augmentation equal to the old rank defect, but no uniform theorem is yet
-   proved.
-3. Does the restricted repeated-line endpoint consume the actual Roy packet
-   without an additional determinant ratio?  If not, can that ratio be
-   booked subcritically, or must the full raw-source weighted Gram be built?
+1. Can the finite high-precision orbit attachment be lifted from its proved
+   coefficient-fibre square to labelled maps `J_0,J_1,J_2,J_3` on the literal
+   T4 relation/conormal/four-face complex?
+2. Can the same full-rank selected-prime matrix, whose exact depth is now
+   `2rT-r^2`, be given a nonzero complex top exterior with the required
+   Roy-small bound before any scalar fold?
+3. Can the old `F_T` owner, the relative `F_L/F_T` charge, the orbit Smith
+   index and the actual Roy metric be booked once on that same exterior
+   section?  The full `2r` repeated-line bottom consumer itself is proved.
 4. Can an `AntiConcentratedRoySelection` theorem select a short affine fibre
    that is not contained in long exact-jet colour classes?  No universal
    `O(U/log U)` escape follows from the current unspecified-largest-fibre
@@ -590,8 +591,8 @@ by retaining the determinant-valued grade endpoint.
    mixed-Forney/Fitting certificate with determinant `(x-1)^T` be emitted?
 
 A positive answer to Questions 1--3 and the applicable height branch makes
-product-formula closure the next gate.  Failure of Question 3 ends the
-current literal exterior route.
+product-formula closure the next gate.  Failure of Question 2 for every
+admissible orbit packet ends the current literal exterior route.
 
 ## 7. Direct supporting reports
 
@@ -630,6 +631,10 @@ current literal exterior route.
 * `T4-POLARIZED-GLOBAL-WEIGHTED-HALO-REALIZATION-CONSTRUCTION-NOGO-AUDIT.md`
 * `T4-SINGLEPRIME-WEIGHTED-HALO-LITERAL-PACKAGE-AUDIT.md`
 * `T4-OLD-FACTORIAL-SINGLEPRIME-HASSE-ATTACHMENT-EXPERIMENT.md`
+* `T4-HIGH-PRECISION-ORBIT-TO-REPEATED-T2-LINES-AUDIT.md`
+* `T4-FILTERED-ORBIT-REPEATED-T2-LINE-ATTACHMENT-AUDIT.md`
+* `T4-FULL2R-REPEATED-LINE-PRODUCT-FORMULA-CONSUMER-AUDIT.md`
+* `T4-OLD-HIGH-LABELLED-MIXED-MINOR-EXCHANGE-AUDIT.md`
 * `T4-LAMBERT-EDGE-EXACT-JET-COLOR-REFINEMENT-NOGO-AUDIT.md`
 * `T4-ROY-CONTROLLED-INTEGRAL-GRAPH-NORMAL-FORM-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
@@ -639,6 +644,7 @@ current literal exterior route.
 * `AAG-FEISHU-REV24-SINGLEPRIME-WEIGHTED-HALO-PADIC-GRAM-AUDIT.md`
 * `T4-REV24-ARAK-HEIGHT-SLOPE-CHABAUTY-SINGLEPRIME-AUDIT.md`
 * `AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`
+* `AAG-REV24-FULLRANK-ANALYTIC-EXTERIOR-OWNER-SCREENING.md`
 * `T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`
 * `T4-ORIGIN-JET-GRADED-CONTENT-PLATEAU-THEOREM.md`
 * `T4-ORIGIN-JET-MONOMIAL-SEED-EXTENSION-AUDIT.md`

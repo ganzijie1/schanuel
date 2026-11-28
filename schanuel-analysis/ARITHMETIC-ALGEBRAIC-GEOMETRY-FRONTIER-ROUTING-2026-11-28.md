@@ -25,8 +25,41 @@ ACTUAL ROY-PLANE SMITH TRANSVERSALITY:             OPEN
 PRISMATIC REALIZATION OF THE LITERAL T4 CONE:     NOT CONSTRUCTED
 TAYLOR--WILES DATA FOR THE T4 CONE:               ABSENT
 CONDENSED REPACKAGING SHORTENS SMITH DEPTH:       FALSE
+SOLID EXTERIOR/COMPLETION EXACTNESS INTERFACE:     NOT CONSTRUCTED
+DERIVED T4 OBSTRUCTION CLASS:                      NOT COMPUTED
+ARAKELOV FULL-2r ADELIC LEDGER:                    PARTIALLY CONSTRUCTED
 SCHANUEL PROVED:                                  FALSE
 ```
+
+### Updated catalogue routing: three literal interfaces
+
+The expanded catalogue sharpens three routes, but none is an automatic
+inequality.
+
+1. **Arakelov/Hermitian determinant line.**  The selected-prime two-channel
+   map and the complete `2r` repeated-line return now live on one explicit
+   adelic determinant line.  Arithmetic intersection, determinant of
+   cohomology, or Bost slopes are relevant only if they bound the complex
+   norm of this same `A_fin`; an average slope on a reselected quotient is
+   insufficient.
+2. **Solid/condensed completion.**  Solid tensor products may provide a
+   clean exact category in which completion commutes with the required top
+   exterior and mapping cone.  The needed theorem is an explicit
+   comparison proving that the integral lattice, saturation indices, and
+   determinant norm are unchanged.  Condensed repackaging alone cannot
+   reduce a Smith exponent or create Roy smallness.
+3. **Derived/prismatic obstruction bookkeeping.**  The cotangent complex
+   can package the missing `J_1,J_2,J_3` lifts as an obstruction class, and
+   a prismatic or syntomic realization could compare finite and filtered
+   realizations.  This becomes useful only after constructing the literal
+   T4 object and proving the obstruction vanishes with a subcritical height
+   bound.  No such realization is currently emitted.
+
+Coleman/Chabauty, Langlands/Shtuka, and unlikely-intersection machinery do
+not presently act on the required coefficient determinant.  They remain
+conditional routes until a concrete functor sends the derivative orbit and
+its four-face complex to their native geometric objects while preserving
+the selected labels and metrics.
 
 ## 1. Paired analytic ownership and multilevel theta
 

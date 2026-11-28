@@ -208,7 +208,7 @@ does not attack the integer-height inequality.
 Although the remote document has not changed, the local target has.  The
 revision-24 report proposed BKF, derived deformation and Selmer owners before
 the exact halo-return rank obstruction was isolated.  The later result forces
-three refinements:
+four refinements:
 
 1. A finite-place owner must be **relative in precision**, simultaneously
    owning the old `F_T^r` line and the increment `R=F_L/F_T`.  Owning only
@@ -221,6 +221,11 @@ three refinements:
    one-prime construction supplies the algebraic rank-`2r` shared-halo
    consumer, but a valid global owner must still expose its actual weighted
    T2 Gram.
+4. The finite part is now literal: the two-channel Hasse multiplication
+   matrix has selected-prime depth `2rT-r^2`, attaches to actual repeated T2
+   lines, and the full-`2r` bottom consumer preserves its determinant.  The
+   first missing comparison is therefore the Roy-small complex top exterior
+   for that same matrix, followed by its ambient T4 chain lift.
 
 These are new obligations on the old catalogue routes; they are not new
 theorems obtained from the catalogue.
@@ -228,8 +233,12 @@ theorems obtained from the catalogue.
 ## 8. Actionable priority
 
 ```text
-P0  construct the rank-2r shared-halo consumer and weighted T2 Gram;
+DONE construct the finite rank-2r repeated-line consumer and its exact
+     q_* determinant ledger;
 P0  identify the old F_T^r determinant owner on the same based line;
+P0  construct a nonzero Roy-small analytic top exterior for the same
+    selected-prime full-rank matrix;
+P0  lift that map through the literal T4 relation/conormal/four-face chain;
 P1  ask whether a literal BKF/Shtuka modification reproduces the exact
     relative Smith polygon without losing prime labels;
 P2  use derived/condensed formalisms to verify cone, Cech and completion

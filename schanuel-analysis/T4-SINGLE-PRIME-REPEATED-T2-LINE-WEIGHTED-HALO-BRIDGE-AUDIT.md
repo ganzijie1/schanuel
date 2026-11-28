@@ -53,7 +53,8 @@ PROJECTED HALO SCHUR DETERMINANT:                    q_*^r
 DEPENDENCE OF NORMALIZED SCHUR DETERMINANT ON p:     NONE
 ACTUAL BOTTOM EXTERIOR RETURN:                       NONZERO
 MULTINODE OR SCALAR FOLD REQUIRED:                   FALSE
-HIGH-PRECISION ORBIT-TO-GRADE ATTACHMENT:            OPEN
+FINITE HIGH-PRECISION ORBIT-TO-GRADE ATTACHMENT:     CONSTRUCTED
+LITERAL T4 CHAIN LIFT OF THAT ATTACHMENT:            OPEN
 ROWWISE FACTORIAL/ADELIC LEDGER:                     OPEN
 SCHANUEL PROVED:                                     FALSE
 ```
@@ -183,16 +184,18 @@ until exteriorization, so that obstruction does not apply.
 ## 5. Remaining interface
 
 This bridge closes the weighted metric problem for the native Hasse grade
-object.  It does not by itself prove that the high-precision derivative orbit
-and the literal T4 totalization use this grade basis.  The next theorem is
+object.  The finite coefficient-fibre attachment has since been constructed:
+the two-channel derivative orbit maps integrally to these actual repeated
+lines, and Hasse multiplication owns selected-prime depth `2rT-r^2`.  It
+does not yet prove that the literal T4 totalization uses this grade basis.
+The remaining theorem is
 
 ```text
 HighPrecisionOrbitToRepeatedT2Lines:
-  identify the old and halo coefficient bases with the grade lattice in
-  (2.1), preserving the selected (p,k) rows and primitive clearing;
   attach the literal T4 relation/conormal/four-face maps to (2.2);
-  retain the full 2r determinant consumer through the product formula;
-  book the rowwise F_L clearing and the remaining coefficient factors.
+  give the same full-rank matrix a nonzero Roy-small analytic top exterior;
+  book the old F_T owner, relative F_L/F_T charge, orbit Smith index and
+  metric comparison once on that same adelic section.
 ```
 
 This is strictly narrower than constructing a positive weighted Gram on the
