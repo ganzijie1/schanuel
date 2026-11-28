@@ -54,11 +54,22 @@ SELECTED-PRIME FINITE OWNER ON THOSE LINES:              PROVED
 FULL-2r REPEATED-LINE PRODUCT CONSUMER:                  PROVED
 DERIVATIVE-ORBIT ROY-SMALL ANALYTIC TOP EXTERIOR:        PROVED
 FINITE/ANALYTIC PLUECKER RATIO ON THE SAME LINE:         OPEN
+PREDECLARED HARDY/BERGMAN ANALYTIC OWNER:                CONSTRUCTED
+POST-HOC NONZERO ANALYTIC POINT NEEDED:                  FALSE
+COMMON ORBIT ADELIC DETERMINANT LINE:                    CONSTRUCTED
+DIRECT HARDY/A_fin COMPARISON COST o(nU):                IMPOSSIBLE
+CANONICAL GEOMETRIC ADELIC-DEGREE UPPER BOUND:           OPEN
 LOW-ORIGIN FINITE/ANALYTIC TRANSITION:                   EXPLICIT_BUT_POWER_COLLAPSE
 BLACK-BOX TURAN--NAZAROV/REMEZ INVERSE BUDGET:           SUPERCRITICAL
+EXACT HANKEL EXTERIOR WEIGHT/JORDAN PROFILE:             PROVED
+GENERIC DETERMINANT-SPECIFIC ODE ORDER:                  N^(3+o(1))
+LINEAR-PROFILE ROY SELECTION WITH M_ext=o(nU):           FALSE_BY_FARKAS
+EXCEPTIONAL NONLINEAR EXTERIOR ROY SELECTOR:             OPEN
 FINITE LABELLED T4 CHAIN-LIFT CRITERION:                 PROVED
 DECLARED ADJACENT-LABEL SMALL-PACKET T4 LIFT:            CONSTRUCTED
 GROWING CHANNEL-TO-T4 LABEL IDENTIFICATION:              OPEN
+LABELWISE TRANSLATED A_fin GROWING LIFT:                 FALSE_OVER_Q
+HALO-DELETED WINDOW-NATURAL REPAIR:                      FALSE
 UNIVERSAL GRAPH-CYLINDER CLOSES ACTUAL ENDPOINT:         FALSE
 SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
 FILTERED CLEAN/BOUNDARY COMMON-LABEL LEMMA:             PROVED
@@ -580,6 +591,30 @@ rank and smallness on the derivative-orbit source columns, but not the norm
 ratio between this Wronskian coordinate and the finite `A_fin`/repeated-T2
 coordinate on the same primitive determinant line.
 
+The post-hoc complex point is no longer part of that gate.  Fixed-circle
+Hardy, Bergman and Jensen norms are predeclared, nonzero by the exact leading
+Wronskian coefficient, and Roy-small.  Their exact origin lower-bound cost is
+nevertheless `nU(1+o(1))`; Gaussian localization in Fock space pays the same
+cost, while a full fixed sampling grid has ambient order `N^(3+o(1))`.
+Thus radial analytic metrics close ownership but create no strict surplus.
+
+The finite and analytic owners can now be placed, without rescaling, on the
+same rational orbit determinant line.  If `H` is its Hardy exterior norm,
+the literal finite pullback gives the exact arithmetic degree
+
+```text
+deg_hat=log(|det A_fin|/H)
+       >=nU+(2rT-r^2)log p-o(nU).                   (5.1)
+```
+
+Exterior primal/dual Cauchy--Schwarz proves that every direct Hilbert or
+period comparison has at least this cost.  Consequently the former target
+of an `o(nU)` direct Hardy-to-`A_fin` transition is false.  A viable
+two-sided Arakelov route now needs a genuinely independent
+`CanonicalRoyOrbitDegreeBound`, supplied by a canonical algebraic or
+exponential-geometric family, giving `deg_hat=o(nU)`; ordinary determinant
+formalism only records (5.1).
+
 Two natural shortcuts are now ruled out.  Retaining the low origin jets gives
 an exact block-antitriangular transition, but its normalized exterior is
 exactly `I^(2r)`, merely the individual Cauchy-integrality inequality raised
@@ -589,6 +624,20 @@ polynomial gives effective ODE/Remez order at most
 origin leading coefficient again power-collapses and has critical factorial
 cost.  Any viable inverse estimate must exploit determinant-specific
 alternation rather than a general Turan--Nazarov, Remez or Cartan bound.
+
+That determinant-specific complexity is now exact at the profile level.  If
+the exponential-polynomial coefficient space has chain lengths `m_j`, an
+occupation profile `c` contributes nilpotent degree
+`sum_j c_j(m_j-c_j)`, and the generic effective order is the sum of the
+resulting weight envelopes.  It can still be `N^(3+o(1))`.  More strongly,
+every predeclared linear coefficient profile of rank `N^ell` satisfies the
+best-case floor `M_profile>=n(L-n)+1`.  Roy selection requires
+`ell>2u-1`, whereas uniform `M_ext=o(nU)` requires `ell<u`; since `u>1`,
+these are Farkas-incompatible for every admissible parameter tuple.  Sparse,
+nonuniform, block and random supports therefore cannot close the gate.  The
+remaining possibility is an `ExceptionalExteriorRoySelector` forcing the
+actual Roy point onto a nonlinear cancellation locus with only a logarithmic
+little-oh margin; exact contact rules out a fixed power margin.
 
 The chain-lift question is also sharper.  For declared finite free complexes,
 all maps `J_1,J_2,J_3` are governed by one integer system `Lx=b(J_0)`;
@@ -602,6 +651,17 @@ graded map by a determinant-one shear, but its canonical return kills
 metric becomes `I+A_fin^t A_fin`.  Thus the growing label identification and
 bounded local lift remain genuine, not formal, gates.
 
+Translation does not extend the positive left-boundary packet to a growing
+family.  The production and conormal/four-face packets are equivariant under
+simultaneous label translation, but the right halo has an annihilator
+`e_(q+1,0,0)^t Phi_q=0` for which the copied finite map gives
+`e_(q+1,0,0)^t J_A Phi_q(q,1,0)=A_fin[0,1]=69972`.
+Hence literal labelwise repetition fails over `Q` for every `q>=1`.
+Deleting the halo repairs only one finite window and is incompatible with
+the next-window inclusion; repetition also multiplies the selected-prime
+Smith owner instead of paying it once.  Any positive lift must use a sparse,
+absolute, window-stable label set with an explicit Spencer collar homotopy.
+
 The optimized arithmetic-algebraic-geometry catalogue was re-read from the
 current Feishu API and still reports revision 24 with no textual delta.  Its
 best exact assignments at these sharpened gates are unchanged: Arakelov is a
@@ -611,24 +671,38 @@ prismatic/Nygaard/BKF and motivic/syntomic theories are conditional common-
 owner realizations; condensed/solid methods provide exact transport.  None
 currently constructs the nonorigin Pluecker bridge or growing labelled lift.
 
+The catalogue can now be typed more narrowly.  Arakelov/Hermitian theory
+packages the common orbit line and its large degree; it does not supply the
+opposite degree bound.  Ordinary motives do not yet realize the exponential
+Hardy metric, while prismatic/BKF/Fargues--Fontaine objects do not yet
+specialize literally to `A_fin` in the declared bases.  The closest new
+tool target is an exponential/irregular-Hodge adelic determinant comparison
+whose complex realization is exactly the fixed Hardy exterior and whose
+finite realization is exactly the repeated-T2 owner.  Its substantive new
+content must be a canonical geometric degree upper bound, not a renamed
+comparison period.
+
 ## 6. Immediate decision tests
 
-1. Can the proved finite `A_fin` attachment be equipped with a growing
-   channel-to-production label map and a bounded-stencil integral lift
-   `J_0,J_1,J_2,J_3`?  Finite liftability is decidable and one adjacent-label
-   packet lifts, but another label placement is rationally obstructed.
-2. Can one construct a predeclared nonorigin analytic metric owner and bound
-   its Pluecker transition to the actual finite `A_fin`/repeated-T2 metric by
-   `o(rU)`?  Analytic top-exterior nonvanishing and Roy smallness are proved;
-   low-origin and black-box Remez shortcuts fail.
+1. Can the proved finite `A_fin` attachment be equipped with a sparse,
+   absolute, window-stable channel-to-production label map and a
+   bounded-stencil integral lift `J_0,J_1,J_2,J_3`?  Finite liftability is
+   decidable and one left packet lifts, but labelwise translation fails over
+   `Q` for every growing window and halo deletion is not window-natural.
+2. Can a canonical arithmetic/exponential-geometric family identify the
+   constructed common Hardy/`A_fin` adelic line and prove the independent
+   upper bound `deg_hat=o(rU)`?  The predeclared Hardy owner and common line
+   are constructed, while a direct subcritical comparison is now proved
+   impossible by exterior duality.
 3. Can the old `F_T` owner, the relative `F_L/F_T` charge, the orbit Smith
    index, the labelled chain lift and the actual Roy metric be booked once on
    that same exterior section?  The full `2r` repeated-line bottom consumer
    itself is proved.
-4. Can an `AntiConcentratedRoySelection` theorem select a short affine fibre
-   that is not contained in long exact-jet colour classes?  No universal
-   `O(U/log U)` escape follows from the current unspecified-largest-fibre
-   hypotheses.
+4. Can an `ExceptionalExteriorRoySelector` place the actual Roy point on a
+   nonlinear exterior-cancellation locus with `M_ext=o(nU)` while preserving
+   the labelled `A_fin` coordinate?  Every predeclared linear sparse or
+   nonuniform profile is ruled out by the Roy-capacity Farkas certificate;
+   only a logarithmic, not fixed-power, margin is compatible with contact.
 5. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
@@ -688,8 +762,13 @@ admissible orbit packet ends the current literal exterior route.
 * `T4-DERIVATIVE-ORBIT-ANALYTIC-TOP-EXTERIOR-AUDIT.md`
 * `T4-LOW-JET-FINITE-ANALYTIC-POWER-COLLAPSE-AUDIT.md`
 * `T4-WRONSKIAN-INVERSE-INEQUALITY-BUDGET-AUDIT.md`
+* `T4-HANKEL-WRONSKIAN-EXTERIOR-SPECTRUM-NORMING-AUDIT.md`
+* `T4-ACTUAL-ROY-EXTERIOR-PROFILE-SELECTION-FARKAS-AUDIT.md`
+* `T4-PREDECLARED-ANALYTIC-METRIC-OWNER-AUDIT.md`
+* `T4-HARDY-FINITE-ADELIC-DETERMINANT-PERIOD-COMPARISON-AUDIT.md`
 * `T4-MULTIAUXILIARY-TWOCHANNEL-REPEATED-LINE-REPLACEMENT-AUDIT.md`
 * `T4-COEFFICIENT-FIBRE-AFIN-LITERAL-CHAIN-LIFT-AUDIT.md`
+* `T4-GROWING-LABEL-TRANSLATION-EQUIVARIANCE-NOGO-AUDIT.md`
 * `T4-LAMBERT-EDGE-EXACT-JET-COLOR-REFINEMENT-NOGO-AUDIT.md`
 * `T4-ROY-CONTROLLED-INTEGRAL-GRAPH-NORMAL-FORM-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
@@ -701,6 +780,7 @@ admissible orbit packet ends the current literal exterior route.
 * `AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`
 * `AAG-REV24-FULLRANK-ANALYTIC-EXTERIOR-OWNER-SCREENING.md`
 * `AAG-REV24-CURRENT-PLUCKER-CHAINLIFT-INCREMENTAL-ROUTING-AUDIT.md`
+* `AAG-REV24-PREDECLARED-PERIOD-COMPARISON-ROUTING-AUDIT.md`
 * `T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`
 * `T4-ORIGIN-JET-GRADED-CONTENT-PLATEAU-THEOREM.md`
 * `T4-ORIGIN-JET-MONOMIAL-SEED-EXTENSION-AUDIT.md`
