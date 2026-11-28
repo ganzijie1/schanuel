@@ -17,6 +17,9 @@ candidate inequalities, open proof gates, and exact checkers. Claims marked
 - `schanuel-analysis/SCHANUEL-PROOF-ASSEMBLY-GATES.md`: proof-chain gates.
 - `schanuel-analysis/SCHANUEL-MISSING-INEQUALITY-CLASSIFICATION-2026-11-28.md`:
   classification of the remaining integer-height inequality.
+- `schanuel-analysis/SCHANUEL-ACTIVE-FRONTIER-2026-11-28.md`: current
+  same-object exterior route, exact missing theorem, exponent margin, and
+  research probability assessment.
 - `schanuel-analysis/INTEGER-HEIGHT-INEQUALITY-RESEARCH-MAP-2026-11-28.md`:
   current research map.
 - `schanuel-analysis/INTEGER-HEIGHT-INEQUALITY-LITERATURE-ROUTING-2026-11-28.md`:
