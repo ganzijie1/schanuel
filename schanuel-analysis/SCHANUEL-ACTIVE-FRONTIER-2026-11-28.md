@@ -21,8 +21,10 @@ LABEL-COMPATIBLE CLEAN ANALYTIC OWNERSHIP:              OPEN
 ACTUAL ROY-PLANE SMITH TRANSVERSALITY:                  OPEN
 ADJACENT IMAGE-LATTICE PLATEAU COMPILER:                PROVED
 ADJACENT DETERMINANT-LINE EXTENSION BYPASS:              PROVED
+CURRENT CHAIN RETAINS COMPLETE DEEP-KERNEL DETERMINANT: FALSE
 INTRINSIC ADJACENT SCHUR--SMITH BOUND:                  OPEN
 SHORT GRADED-CONTENT GENERATORS (VECTOR LEVEL):         OPEN
+JET-KERNEL MAXIMUM PROJECTED SLOPE:                     OPEN
 SCHANUEL PROVED:                                        FALSE
 ```
 
@@ -95,6 +97,16 @@ line may attack (1.3a) directly and must not charge `delta_s` again.
 Individual short lifts and paired rank on the actual Roy-short space do not
 follow: those vector-level tasks still require the distinguished
 discriminant-class estimate.
+
+The actual Roy -> T4 -> T2 consumer has now been traced through every emitted
+map.  It retains a selected rank-`r` plane
+`U subset S_short intersect ker R_I` and `det(L_I|U)`, not the complete
+factor `det F_(T+q)`.  Hence the cancellation in (1.3a) is not directly
+available to the current proof chain.  A legal full-determinant reroute must
+also emit the full quotient analytic exterior map, the deep-kernel
+determinant exact-sequence isometry, the integral index owner, based T4 and
+weighted-T2 maps, and one common adelic section.  Otherwise the selected
+section still needs `delta_s`-type control or an equivalent direct theorem.
 
 The literal endpoint forces a second change.  Integral four-face elimination
 reduces it exactly to
@@ -214,6 +226,21 @@ been routed to the exact gates.
   vector branch reduces to a same-lattice maximum projected-slope theorem
   together with the rank-one bound `g_s/sqrt(kappa_s)`; average
   Bombieri--Vaaler slope does not imply either worst-direction statement.
+  Exact quotient duality sharpens this further: at logarithmic exponent
+  scale the maximum over every projected rank is equivalent, within a
+  polynomial factor, to the shortest vector of the dual jet-kernel lattice.
+  The worst vector can be a dense confluent Pade direction rather than a
+  coordinate projection or the full determinant.  The older square
+  confluent-minor no-go does not refute the active redundant rectangle: its
+  corresponding bad exponent is `N^(9/10+o(1))`, below the required
+  `N^(1+o(1))` ceiling.  The rank-one upper bound remains open.
+* The intrinsic full adjacent determinant has a second exact formulation.
+  With `H_s=det(J_s J_s^t)/Delta_s^2`, a positive integer primitive Pluecker
+  energy, its squared ratio is `H_T/H_(T+q)`.  Low-rate monotonicity
+  `H_(s+1)>=H_s` would give the determinant bound with no loss, while the
+  weaker energy-drop bound `O((T^2/n) polylog n)` is already subcritical at
+  exponent `9/10`.  Both statements are open.  Exact small packets support
+  low-rate growth and show that global monotonicity eventually fails.
 * Arithmetic Riemann--Roch could compute the adjacent determinant only after
   a based PD-jet direct-image model reproduces the literal jet lattice and
   Schur/Quillen metric anomaly; it would still control a sum of slopes, not
@@ -277,9 +304,9 @@ Roy plane.
 4. At every graded-content plateau end, is
    `log sqrt(g_s^2/kappa_s+delta_s^2)<=N^(1+o(1))` in the active anisotropic
    rectangle?
-5. Does the actual downstream consumer retain the complete deeper-kernel
-   determinant, so that (1.3a) replaces Question 4, and can that intrinsic
-   Schur--Smith ratio be bounded subcritically on the same Roy/T2 metric?
+5. Can a new full-determinant consumer be constructed with all seven
+   same-object fields in the consumer-trace audit, and can its intrinsic
+   Pluecker-energy drop be bounded by `O((T^2/n) polylog n)`?
 
 A positive answer to the first three and the applicable branch of Questions
 4--5 makes product-formula closure the next gate.
@@ -304,6 +331,9 @@ Failure of the second question ends the current literal exterior route.
 * `T4-ORIGIN-JET-GRADED-DISCRIMINANT-CLASS-DUALITY-AUDIT.md`
 * `T4-ORIGIN-JET-EXPLICIT-SEED-FAMILY-BARRIER.md`
 * `T4-ORIGIN-JET-DETERMINANT-LINE-EXTENSION-BYPASS.md`
+* `T4-ACTUAL-ROY-DEEP-KERNEL-DETERMINANT-CONSUMER-TRACE-AUDIT.md`
+* `T4-ORIGIN-JET-INTRINSIC-SCHUR-SMITH-RATIO-AUDIT.md`
+* `T4-ORIGIN-JET-MAXIMUM-PROJECTED-SLOPE-DUALITY-EXPERIMENT.md`
 * `T4-SHORT-GRADED-CONTENT-LITERATURE-SUPPLIER-AUDIT.md`
 * `T4-SAME-OBJECT-ARAK-SATURATION-ACTUAL-METRIC-BRIDGE-AUDIT.md`
 * `T4-PRIMITIVE-RESIDUAL-CONE-BOCKSTEIN-AUDIT.md`

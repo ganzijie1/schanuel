@@ -395,6 +395,31 @@ The theorem-supplier comparison, including reverse Minkowski, transference,
 inhomogeneous proximity, integer-valued polynomials, and Stepanov, is in
 `T4-SHORT-GRADED-CONTENT-LITERATURE-SUPPLIER-AUDIT.md`.
 
+The subsequent same-object trace fixes the scope of this routing.  The
+current Roy -> T4 -> T2 chain consumes a selected Roy-short determinant, not
+the complete adjacent quotient determinant.  Thus arithmetic
+Riemann--Roch, BKF/Fargues--Fontaine slopes, or (1.8) can replace the
+extension-class estimate only after a new full-determinant consumer is
+constructed.  On the intrinsic full quotient one now has the exact energy
+ratio
+
+```text
+H_s=det(J_s J_s^t)/Delta_s^2 in Z_(>0),
+covol(F_T/F_(T+q))^2=H_T/H_(T+q).
+```
+
+A low-rate Pluecker-energy growth theorem would therefore be a direct
+Archimedean/finite-place compiler for that hypothetical consumer.  For the
+existing selected-plane route, exact projected-lattice duality instead
+reduces every-rank slope control to one dual shortest-vector inequality.
+Neither theorem is presently supplied by revision 24; both are concrete
+tests that any proposed Arakelov, prismatic, BKF, or derived realization
+must reproduce on the literal lattice.  The consumer trace and the two exact
+reductions are recorded in
+`T4-ACTUAL-ROY-DEEP-KERNEL-DETERMINANT-CONSUMER-TRACE-AUDIT.md`,
+`T4-ORIGIN-JET-INTRINSIC-SCHUR-SMITH-RATIO-AUDIT.md`, and
+`T4-ORIGIN-JET-MAXIMUM-PROJECTED-SLOPE-DUALITY-EXPERIMENT.md`.
+
 ## 7. Reproduction
 
 Run:
