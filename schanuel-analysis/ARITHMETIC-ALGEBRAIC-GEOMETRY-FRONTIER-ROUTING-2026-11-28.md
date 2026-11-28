@@ -84,6 +84,28 @@ map; it is full rank in the tested packets but open in general.  More
 importantly, none of these calculations proves the same paired rank after
 restriction to the actual Roy-short space.
 
+The adjacent origin-jet quotient is now separated from that tail map.  The
+minimal boundary-box Hermite inverse gives a common-denominator rational
+right inverse for
+
+```text
+J_[T,T+q):F_T/F_(T+q) -> Q^q,                       (1.4)
+```
+
+and return to the ordinary monomial lattice costs one extra `(m-1)!`, where
+`m=ceil((T+q)/(B+1))`.  Its integral image index is exactly
+
+```text
+Delta_(T+q)(J_(T+q))/Delta_T(J_T).                  (1.5)
+```
+
+Thus rational algebraic splitting is proved and a unit integral right inverse
+is false in general.  The available splitting has log height
+`N^(27/20+o(1))`; the active individual-lift target is `N^(1+o(1))`.
+`ActiveAdjacentPrimitiveSmallSplitting` is therefore still open.  This does
+not imply `TruncatedLogTailSurjectivity`, because (1.4) vanishes on
+`F_(T+q)`, precisely where the truncated-log boundary map is defined.
+
 ## 2. The fixed conormal factor is an exact adelic owner
 
 Let `A` be a DVR, `E,F` finite free, and let
@@ -242,12 +264,35 @@ status.
 | Langlands, Shtuka, motives | supply compatible realizations when a geometric object already exists | no object matching the present exponential auxiliary packet |
 | Chabauty/anabelian methods | constrain rational points through Selmer or fundamental-group data | no direct owner for the active determinant gate |
 
-Accordingly the optimized list supports two narrowly formulated invention
-targets: `RoyShortMultinodeTailTransversality`, a filtered/prismatic
-realization that proves `RoyKernelTransversality`, and an Arakelov comparison
-that identifies the Roy norm with the transported literal Schur metric.
-Merely renaming the cone in any of these languages does not supply these
-theorems.
+Revision 24 makes three narrower object-level interfaces worth retaining.
+
+1. `AdjacentJetExtensionEstimate` metrizes
+   `0 -> F_(T+q) -> F_T -> Q' -> 0` as a Bost--Kunnemann Hermitian
+   extension.  A short lift requires simultaneous control of the intrinsic
+   metric of `Q'`, the finite index `Q_sat/Q'`, and the distance of the real
+   orthogonal splitting from integral splittings.  Average Bost slope alone
+   controls none of these three worst directions.
+2. `PDJetDeterminantRealization` asks for a proper arithmetic/PD model whose
+   based restriction complex is literally `J_T` and whose quotient metric is
+   the transported Schur metric.  Arithmetic Riemann--Roch could then compute
+   the adjacent determinant degree and the Quillen anomaly, but not the last
+   successive minimum.
+3. `LiteralRoyBKFModification` asks for a BKF/Fargues--Fontaine modification
+   whose integral specialization is literally `Phi_q|X_Roy` and whose HN
+   polygon is its Smith polygon.  This is the sharpest new finite-place
+   candidate, but it has neither a canonical Frobenius owner nor an
+   Archimedean metric at present.
+
+Accordingly the optimized list supports these three interfaces together with
+`RoyShortMultinodeTailTransversality` and the Arakelov comparison identifying
+the Roy norm with the transported literal Schur metric.  Merely renaming the
+cone in any of these languages does not supply the required inequalities.
+
+The detailed revision-24 delta and mature-theorem audit are recorded in
+`AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md` and
+`AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`.  The adjacent quotient
+height calculation is in
+`T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`.
 
 ## 7. Reproduction
 

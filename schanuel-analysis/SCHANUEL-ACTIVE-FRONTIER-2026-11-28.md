@@ -65,6 +65,15 @@ tested packets.  This positive statement stops at the ambient origin kernel:
 general `TruncatedLogTailSurjectivity` and, decisively, the same paired rank
 on the actual Roy-short span remain open.
 
+For the different adjacent map `J_[T,T+q):F_T/F_(T+q)->Q^q`, rational
+splitting is now explicit.  Its integral image index is the determinantal
+divisor ratio `Delta_(T+q)/Delta_T`, so a unit integral right inverse is false
+in general.  The known common-denominator inverse has log-height exponent
+`27/20`, while the required individual-lift exponent is `1`.  The remaining
+height theorem is therefore a redundancy-sensitive primitive small splitting,
+not algebraic surjectivity.  This adjacent map is zero on `F_(T+q)` and hence
+does not settle the truncated-log tail map above.
+
 The literal endpoint forces a second change.  Integral four-face elimination
 reduces it exactly to
 
@@ -162,9 +171,21 @@ been routed to the exact gates.
 * Arakelov saturation exactly removes the fixed `g_x^r` on the literal
   Schur-metrized line; it does not identify a separately defined Roy/T2
   metric.
+* Bost--Kunnemann extension theory types the adjacent jet lifting problem
+  exactly: the intrinsic quotient metric, the saturated Smith index, and the
+  distance from the orthogonal splitting to integral splittings are three
+  separate charges.  No current bound makes all three subcritical.
+* Arithmetic Riemann--Roch could compute the adjacent determinant only after
+  a based PD-jet direct-image model reproduces the literal jet lattice and
+  Schur/Quillen metric anomaly; it would still control a sum of slopes, not
+  the last minimum.
 * Integral p-adic Hodge and prismatic/Nygaard methods become quantitative
   only after the Roy-selected literal cone is realized with its integral
   lattice and a bounded-width filtration.
+* The optimized arithmetic-geometry catalogue refines that proposal to a
+  `LiteralRoyBKFModification` whose HN polygon must equal the actual Smith
+  polygon of `Phi_q|X_Roy`.  Such a modification and its Frobenius owner are
+  not constructed, and it would not supply the real metric bridge by itself.
 * Ax--Schanuel and o-minimality can exclude characteristic-zero structural
   rank drops but do not provide effective integer height or primitive
   content.
@@ -215,6 +236,9 @@ Failure of the second question ends the current literal exterior route.
 * `ROY-SHORT-SPACE-CONTACT-BOCKSTEIN-FITTING-CRITERION.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
 * `ARITHMETIC-ALGEBRAIC-GEOMETRY-FRONTIER-ROUTING-2026-11-28.md`
+* `AAG-FEISHU-REV24-INCREMENTAL-GATE-AUDIT-2026-11-28.md`
+* `AAG-MATURE-THEOREM-SUPPLIER-AUDIT-2026-11-28.md`
+* `T4-ORIGIN-JET-ADJACENT-QUOTIENT-HEIGHT-AUDIT.md`
 * `T4-SAME-OBJECT-ARAK-SATURATION-ACTUAL-METRIC-BRIDGE-AUDIT.md`
 * `T4-PRIMITIVE-RESIDUAL-CONE-BOCKSTEIN-AUDIT.md`
 * `T4-FILTERED-PAIRED-INITIAL-MINOR-ACTUAL-AUDIT.md`
