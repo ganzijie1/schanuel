@@ -95,7 +95,8 @@ def main() -> None:
     check_arbitrary_halo_scale()
     print("algebraic data permit arbitrary halo Schur scaling: PASS")
     print("WEIGHTED_T2_CROSS_PAIRING=REQUIRED")
-    print("HIGH_PRECISION_WEIGHTED_T2_METRIC_BRIDGE=OPEN")
+    print("RAW_OR_UNTYPED_HIGH_PRECISION_WEIGHTED_T2_METRIC_BRIDGE=OPEN")
+    print("REPEATED_ACTUAL_T2_LINE_METRIC_BRIDGE=PROVED_IN_SEPARATE_CHECKER")
 
 
 if __name__ == "__main__":

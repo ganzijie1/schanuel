@@ -269,3 +269,16 @@ The checker verifies (0.1)--(0.3) on exact derivative-orbit packets, finds a
 single prime above `L` with a `p`-unit boundary determinant, proves the clean
 and full-halo Hasse translation matrices unimodular, checks the exact Hasse
 divisibility in (3.1), and verifies paired rank `2r`.
+
+## 8. Post-audit weighted endpoint
+
+`T4-SINGLE-PRIME-REPEATED-T2-LINE-WEIGHTED-HALO-BRIDGE-AUDIT.md`
+constructs the metric endpoint anticipated in Section 6 on a restricted but
+actual determinant source: take one copy of the genuine `B=5` weighted T2
+exterior line for each of the `2r` Hasse grades.  The resulting Gram is
+`q_* U_p^t U_p`, and its projected halo determinant is exactly `q_*^r`.
+
+Thus the weighted cross-pairing is no longer open for this repeated-line
+grade object.  What remains open is the literal high-precision orbit/T4 map
+into that grade object and its rowwise factorial/adelic ownership.  The
+stronger full raw-source weighted Gram remains unconstructed.

@@ -297,3 +297,13 @@ python computations/check_t4_high_precision_halo_weighted_t2_gram_pullback.py
 The checker uses constant-size exact rational matrices.  It verifies the
 projected-halo Schur identity, all invariant data in the counterexample,
 the arbitrary `K^m` graph-volume ratio, and arbitrary halo scaling.
+
+## 8. Post-audit restricted resolution
+
+The counterexample still rules out deriving cross terms from marginal data.
+It is bypassed, not contradicted, by
+`T4-SINGLE-PRIME-REPEATED-T2-LINE-WEIGHTED-HALO-BRIDGE-AUDIT.md`:
+there the source is a direct sum of actual T2 exterior lines and the assembly
+map itself emits the full Gram `q_* U_p^t U_p`.  Consequently the cross block
+and projected determinant are computed rather than inferred.  The attachment
+of the literal high-precision orbit to that restricted source remains open.

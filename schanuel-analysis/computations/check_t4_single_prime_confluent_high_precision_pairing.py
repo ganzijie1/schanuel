@@ -104,7 +104,8 @@ def main():
     print("clean and shared-halo Hasse translations are unimodular: PASS")
     print("same-label confluent paired rank 2r: PASS")
     print("MULTINODE_FOLD_REQUIRED=FALSE")
-    print("SINGLE_PRIME_WEIGHTED_HALO_BRIDGE=OPEN")
+    print("RAW_SOURCE_SINGLE_PRIME_WEIGHTED_HALO_BRIDGE=OPEN")
+    print("REPEATED_ACTUAL_T2_LINE_BRIDGE=PROVED_IN_SEPARATE_CHECKER")
 
 
 if __name__ == "__main__":

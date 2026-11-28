@@ -44,7 +44,12 @@ CURRENT MARGINAL DATA FORCE SUBCRITICAL MIXED DET:      FALSE
 BLOCK-TRIANGULAR SCHUR METRIC COVARIANCE:               PROVED
 GLOBAL LABELLED ROY/WEIGHTED-T2 GRAM BRIDGE:            OPEN
 WEIGHTED-T2 CROSS PAIRING FROM MARGINAL DATA:           FALSE
-SINGLE-PRIME WEIGHTED HALO BRIDGE:                       OPEN
+RAW-SOURCE SINGLE-PRIME WEIGHTED HALO BRIDGE:            OPEN
+REPEATED ACTUAL-T2-LINE HASSE BRIDGE:                    PROVED
+REPEATED-LINE OLD/HALO CROSS GRAM:                       EXPLICIT
+PROJECTED HALO SCHUR DETERMINANT:                        q_*^r
+NORMALIZED SCHUR DETERMINANT DEPENDS ON p:               FALSE
+HIGH-PRECISION ORBIT-TO-REPEATED-LINES ATTACHMENT:       OPEN
 SAME-LABEL TWO-THETA PAIRED-RANK EQUIVALENCE:           PROVED
 FILTERED CLEAN/BOUNDARY COMMON-LABEL LEMMA:             PROVED
 OVERCOMPLETE RETURN/NORMAL HERMITE PAIRS ON S_SHORT:    PROVED
@@ -536,9 +541,10 @@ contraction also shows that an integral graph chart exists without
 denominators and without constructing a tall complement; its irreducible
 cost is the intrinsic relative determinant, which on the consecutive orbit
 reduces to leading-jet content.  The risk is therefore concentrated in
-attaching the old `F_T^r` owner to the actual selected plane, the same-object
-conditional Schur bound, the actual weighted-T2 cross pairing, and the global
-Roy/weighted-T2 Gram comparison.  The single-prime confluent design removes
+attaching the old `F_T^r` owner and the high-precision orbit to the actual
+selected repeated-line determinant, the rowwise factorial/adelic ledger, and
+the global Roy/weighted-T2 comparison if the restricted determinant endpoint
+does not suffice.  The single-prime confluent design removes
 the multinode fold: the Hasse jet translation on `Poly_<2r` is unimodular,
 and the high-tail Hasse Wronskian is a unit at a selectable prime `p>L`.
 Exterior-content cancellation of the factorial, a narrow exact-order collar,
@@ -546,18 +552,28 @@ and a universal `O(U/log U)` escape from the present existence-only Roy
 module are ruled out.  Individual short-kernel lifting and abstract paired
 rank are no longer gates for this packet.
 
+There is now also a restricted positive metric result.  Repeating the actual
+`B=5` primitive weighted T2 exterior line once for every Hasse grade gives a
+literal direct-sum chain with Gram `q_* U_p^t U_p`.  Its old/halo Schur
+determinant is exactly `q_*^r`, independent of `p` after normalization, and
+its actual bottom return has determinant `delta_*^(2r)`.  This does not build
+the missing Gram on the full raw Roy source; it bypasses that stronger object
+by retaining the determinant-valued grade endpoint.
+
 ## 6. Immediate decision tests
 
-1. Can the literal old-T4 and high-precision maps be based on the same
-   single-prime Hasse labels `(p,0),...,(p,r-1)`, so that the abstract
-   `F_T^r` owner actually attaches to the selected plane?
-2. For those based maps, can the actual weighted-T2 cross block
-   `S_0^t G_T2 S_H` and projected halo map be computed and bounded, together
-   with the quotient divisor?  Marginal Grams, Smith data and the halo Schur
-   complement alone do not determine this comparison.
-3. Can the resulting actual Roy/weighted-T2 norm be identified with the
-   transported Schur metric on the literal saturated line, or can its
-   determinant ratio be booked subcritically?
+1. Can `HighPrecisionOrbitToRepeatedT2Lines` identify the literal old and
+   high-precision coefficient bases with the `2r` Hasse grade lattice while
+   preserving the selected `(p,k)` rows, primitive clearing and T4
+   relation/conormal/four-face maps?
+2. Can the full `2r` determinant consumer be retained through the product
+   formula, with the rowwise `F_L` clearing and old `F_T` ownership charged
+   on exactly the same labelled rows?  Finite samples show minimal high-row
+   augmentation equal to the old rank defect, but no uniform theorem is yet
+   proved.
+3. Does the restricted repeated-line endpoint consume the actual Roy packet
+   without an additional determinant ratio?  If not, can that ratio be
+   booked subcritically, or must the full raw-source weighted Gram be built?
 4. Can an `AntiConcentratedRoySelection` theorem select a short affine fibre
    that is not contained in long exact-jet colour classes?  No universal
    `O(U/log U)` escape follows from the current unspecified-largest-fibre
@@ -610,6 +626,10 @@ current literal exterior route.
 * `T4-HALO-RETURN-NODE-FOLD-AUGMENTATION-AUDIT.md`
 * `T4-SINGLE-PRIME-CONFLUENT-HIGH-PRECISION-PAIRING-AUDIT.md`
 * `T4-HIGH-PRECISION-HALO-WEIGHTED-T2-GRAM-PULLBACK-AUDIT.md`
+* `T4-SINGLE-PRIME-REPEATED-T2-LINE-WEIGHTED-HALO-BRIDGE-AUDIT.md`
+* `T4-POLARIZED-GLOBAL-WEIGHTED-HALO-REALIZATION-CONSTRUCTION-NOGO-AUDIT.md`
+* `T4-SINGLEPRIME-WEIGHTED-HALO-LITERAL-PACKAGE-AUDIT.md`
+* `T4-OLD-FACTORIAL-SINGLEPRIME-HASSE-ATTACHMENT-EXPERIMENT.md`
 * `T4-LAMBERT-EDGE-EXACT-JET-COLOR-REFINEMENT-NOGO-AUDIT.md`
 * `T4-ROY-CONTROLLED-INTEGRAL-GRAPH-NORMAL-FORM-AUDIT.md`
 * `ANALYTIC-TRANSCENDENCE-FRONTIER-ROUTING-2026-11-28.md`
