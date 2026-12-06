@@ -1,0 +1,8 @@
+{'D': 21, 'p': 23, 'h': 9, 'T': 123, 'R': 5, 'width': 7, 'excess': 2, 'ranks': [4, 4, 5, 5, 5], 'kernels': [[14, 10, 13, 1, 0]], 'root_multiplicities': [1], 'linear_factors': [[(9, 1)]]}
+{'D': 21, 'p': 109, 'h': 9, 'T': 123, 'R': 5, 'width': 6, 'excess': 1, 'ranks': [4, 5, 5, 5, 5], 'kernels': [[24, 78, 34, 20, 1]], 'root_multiplicities': [0], 'linear_factors': [[]]}
+{'D': 24, 'p': 37, 'h': 10, 'T': 159, 'R': 6, 'width': 7, 'excess': 1, 'ranks': [5, 6, 6, 6, 6], 'kernels': [[24, 30, 9, 1, 14, 1]], 'root_multiplicities': [0], 'linear_factors': [[(8, 1)]]}
+{'D': 24, 'p': 73, 'h': 10, 'T': 159, 'R': 6, 'width': 7, 'excess': 1, 'ranks': [5, 6, 6, 6, 6], 'kernels': [[3, 61, 57, 47, 47, 1]], 'root_multiplicities': [0], 'linear_factors': [[(70, 1)]]}
+{'D': 27, 'p': 37, 'h': 10, 'T': 200, 'R': 7, 'width': 8, 'excess': 1, 'ranks': [6, 7, 7, 7], 'kernels': [[18, 16, 26, 21, 24, 28, 1]], 'root_multiplicities': [0], 'linear_factors': [[]]}
+{'D': 27, 'p': 59, 'h': 10, 'T': 200, 'R': 7, 'width': 8, 'excess': 1, 'ranks': [6, 7, 7, 7], 'kernels': [[12, 38, 39, 23, 23, 51, 1]], 'root_multiplicities': [0], 'linear_factors': [[(8, 1), (31, 1)]]}
+{'finite_range': (21, 30), 'prime_cases': 319, 'max_excess': 2, 'exceptional_cases': 6}
+PASS (finite only): central primitive Pascal resonance scan

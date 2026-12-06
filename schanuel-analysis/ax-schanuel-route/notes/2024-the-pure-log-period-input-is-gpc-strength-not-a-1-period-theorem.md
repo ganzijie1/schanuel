@@ -1,0 +1,227 @@
+# Note 2024. The pure-log period input is GPC-strength, not a 1-period theorem
+
+## 1. Scope and verdict
+
+Let
+
+\[
+ a=(a_1,\ldots,a_n)\in\mathbf C^n,\qquad
+ \beta_i=e^{a_i}\in\overline{\mathbf Q}^{*},
+\]
+
+and suppose that the (a_i) are linearly independent over \(\mathbf Q\).
+The residual problem is to exclude
+
+\[
+ F(a_1,\ldots,a_n)=0                         \tag{1.1}
+\]
+
+for every nonzero (F\in\overline{\mathbf Q}[X_1,\ldots,X_n]).
+
+The audit has a sharp answer.
+
+1. Huber--Wüstholz proves the required statement when (F) has degree one.
+   Its theorem describes \(\overline{\mathbf Q}\)-linear relations between
+   (1)-periods and the dimension of their *linear period space*.
+2. It does not prove (1.1) for degree at least two.  Rewriting a polynomial
+   relation as a linear relation among monomials only moves the problem to
+   products of periods; those products are not the original (1)-period
+   vector space.
+3. The exact assertion excluding (1.1) is the algebraic-logarithm
+   Schanuel statement (ALS).  A suitable Grothendieck/generalized period
+   conjecture for the associated toric (1)-motive implies it.  That input
+   is conjectural, not a theorem of Huber--Wüstholz.
+4. Ax's theorem is functional/differential.  At the isolated fibre
+   (e^a=\beta), the parameter and derivative ranks are zero, so it supplies
+   no arithmetic specialization theorem.
+
+Thus the period route gives a clean conditional closure and an exact name
+for the missing theorem, but no unconditional nonlinear advance.
+
+## 2. The exact exceptional-intersection statement
+
+Define **PLEI\(_n\)** (pure-log exceptional intersection) as follows:
+
+> If \(\beta\in(\overline{\mathbf Q}^{*})^n\),
+> (a\in\exp^{-1}(\beta)\), and
+> \(\dim_{\mathbf Q}\langle a_1,\ldots,a_n\rangle=n\), then no proper
+> \(\overline{\mathbf Q}\)-closed subvariety of \(\mathbf A^n\) contains
+> (a\).
+
+Equivalently, in the graph of coordinatewise exponentiation,
+
+\[
+ \Gamma_{\exp}\cap(B\times\{\beta\})
+\]
+
+contains no \(\mathbf Q\)-linearly free point whenever
+(B\subsetneq\mathbf A^n_{\overline{\mathbf Q}}).
+
+The following equivalences are immediate:
+
+\[
+\begin{aligned}
+\mathrm{PLEI}_n
+&\Longleftrightarrow
+  \text{every nonzero }F\in\overline{\mathbf Q}[X]
+  \text{ satisfies }F(a)\ne0\\
+&\Longleftrightarrow
+  \operatorname {trdeg}_{\overline{\mathbf Q}}
+  \overline{\mathbf Q}(a_1,\ldots,a_n)=n\\
+&\Longleftrightarrow \mathrm{ALS}_n .                  \tag{2.1}
+\end{aligned}
+\]
+
+Indeed, a proper affine closed set has a nonzero polynomial in its ideal,
+and a tuple of (n) elements has transcendence degree below (n) exactly
+when it satisfies a nonzero polynomial relation.  This is the exact missing
+zero-dimensional exceptional-intersection theorem; calling it a geometric
+bridge does not reduce its arithmetic strength.
+
+## 3. What the (1)-period theorem proves, and where it stops
+
+Huber and Wüstholz's monograph [HW] gives complete answers for
+transcendence and \(\overline{\mathbf Q}\)-linear relations of (1)-periods
+and a dimension formula for the linear space of periods of a fixed
+(1)-motive.  Applied to logarithms of algebraic numbers, this includes
+Baker's linear-independence theorem.  Consequently it excludes
+
+\[
+ c_0+c_1a_1+\cdots+c_na_n=0,
+ \qquad c_i\in\overline{\mathbf Q},                  \tag{3.1}
+\]
+
+apart from the functorial relations described by the theorem.
+
+For a polynomial of degree (d\), however, (1.1) is a linear relation among
+
+\[
+ \{a^\nu:|\nu|\le d\},\qquad
+ \#\{\nu:|\nu|\le d\}=\binom{n+d}{n}.               \tag{3.2}
+\]
+
+These are products of (1)-periods.  The theorem that the period map is
+injective on the relevant *linear* formal-period space does not say that
+the induced multiplication map on its symmetric algebra is injective.
+In elementary algebra, the tuple
+
+\[
+ (t,t^2,\ldots,t^n),qquad t\text{ transcendental},  \tag{3.3}
+\]
+
+is \(\overline{\mathbf Q}\)-linearly independent but has transcendence
+degree one and satisfies (X_j-X_1^j=0\).  This is a logic model, not a
+claim that the entries in (3.3) are the relevant periods.  It pinpoints the
+invalid inference: linear independence does not imply algebraic
+independence.
+
+The phrase "Kontsevich's period conjecture in this case" in [HW] refers to
+the stated (1)-period/linear-relation setting.  It must not be silently
+upgraded to the Grothendieck period conjecture's assertion about all
+polynomial relations and transcendence degree.
+
+## 4. The toric (1)-motive and the conjectural closure
+
+The logarithms can be placed in the period matrix of a toric (1)-motive,
+for example the map
+
+\[
+ M_\beta=[u:\mathbf Z^n\longrightarrow\mathbf G_m],
+ \qquad u(e_i)=\beta_i.                              \tag{4.1}
+\]
+
+Its periods include choices of \(\log\beta_i=a_i\) and the Tate period
+(2\pi i\).  The Grothendieck period conjecture predicts that the
+transcendence degree of the field generated by a motive's periods equals
+the dimension of its motivic Galois group.  Its generalized version over a
+base field gives the analogous lower bound.
+
+Bertolin--Philippon--Saha--Saha [BPSS, Conjectures 1.1--1.2 and Section 4]
+state that Schanuel's conjecture is equivalent to the generalized period
+conjecture applied to (1)-motives without abelian part.  Therefore:
+
+\[
+ \boxed{\text{appropriate toric generalized period conjecture}}
+ \Longrightarrow
+ \boxed{\mathrm{PLEI}_n=\mathrm{ALS}_n}
+ \Longrightarrow
+ \boxed{F(a)\ne0}.                                  \tag{4.2}
+\]
+
+For the algebraic anchors considered here, (4.2) uses only the
+algebraic-logarithm specialization of that period lower bound.  The
+uniform statement for toric (1)-motives over arbitrary exponential base
+fields has full Schanuel strength, as [BPSS] explicitly records.  Neither
+version is supplied by the known linear (1)-period theorem.
+
+This also prevents a terminology error.  A theorem describing all linear
+relations of (1)-periods is unconditional.  The transcendence-degree
+equality predicted by Grothendieck for the same motive is a different,
+conjectural assertion.
+
+## 5. Why Ax--Schanuel does not specialize to PLEI
+
+Ax [Ax] proves Schanuel-type bounds in a differential-algebraic setting.
+Such a bound receives arithmetic force from nonconstant functions and
+their derivative rank.  The fibre
+
+\[
+ \{(z,e^z):e^z=\beta\}
+\]
+
+near one selected lift (a\) is zero-dimensional.  A constant map into
+that fibre has derivative rank zero.  Hence the functional theorem has no
+positive-dimensional input from which to infer
+\(\operatorname {trdeg}_{\overline{\mathbf Q}}\overline{\mathbf Q}(a)=n\).
+
+A valid Ax route would first have to construct a positive-dimensional
+algebraic/analytic family through the selected point with controlled
+exponential graph and positive differential rank.  Notes 2014 and 2019
+explain why a selected zero or its formal radial homogenization does not
+provide the needed family.  Ax--Schanuel and PLEI are therefore distinct
+statements; the former is proved, while the latter is ALS and remains open.
+
+## 6. Audit of arXiv:2611.01273
+
+The identifier is valid, but it is not a Grothendieck-period paper.  It is
+Yuxin Lin's *Artinian reduction applied to the Largest Intersection
+Problem* [Lin], submitted 31 October 2026.  It studies zero-dimensional
+intersections of degree-(d) hypersurfaces, generalized Hamming weights of
+projective Reed--Muller codes, Artinian reductions, and Hilbert-function
+bounds.  Its "intersection" terminology is unrelated to exponential
+exceptional intersections, motives, or periods.  No implication from that
+paper enters (4.2).
+
+## 7. Status ledger
+
+| assertion | status | usable consequence |
+|---|---|---|
+| all \(\overline{\mathbf Q}\)-linear relations among (1)-periods are controlled | proved [HW] | excludes degree-one (F\) |
+| PLEI\(_n\) | open; exactly ALS\(_n\) | excludes every nonzero (F\) |
+| generalized period conjecture for the required toric (1)-motive | conjectural | conditionally gives PLEI/ALS |
+| generalized period conjecture for all (1)-motives without abelian part | conjectural; equivalent to Schanuel in [BPSS] | much stronger uniform package |
+| differential Ax--Schanuel | proved [Ax] | applies after a positive-dimensional differential family exists |
+| arithmetic specialization of Ax at the isolated algebraic fibre | not a theorem | this is precisely the missing step |
+| arXiv:2611.01273 as period input | inapplicable [Lin] | none |
+
+The accompanying checker verifies only the finite algebra and the logical
+ledger: monomial counts, the linear/nonlinear countermodel, the
+hypersurface transcendence-degree drop, and the absence of an allowed edge
+from a linear theorem to PLEI.  It does not computationally certify any
+literature theorem or conjecture.
+
+## 8. Primary sources
+
+- [HW] A. Huber and G. Wüstholz,
+  [*Transcendence and linear relations of 1-periods*](https://arxiv.org/abs/1805.10104),
+  arXiv:1805.10104, final draft of Cambridge Tracts in Mathematics 227.
+- [BPSS] C. Bertolin, P. Philippon, B. Saha, and E. Saha,
+  [*Semi-abelian analogues of Schanuel Conjecture and applications*](https://arxiv.org/abs/2010.15170),
+  J. Algebra 596 (2022), 250--288.
+- [Ax] J. Ax,
+  [*On Schanuel's conjectures*](https://annals.math.princeton.edu/1971/93-2/p03),
+  Ann. of Math. 93 (1971), 252--268.
+- [Lin] Y. Lin,
+  [*Artinian reduction applied to the Largest Intersection Problem*](https://arxiv.org/abs/2611.01273),
+  arXiv:2611.01273.
+

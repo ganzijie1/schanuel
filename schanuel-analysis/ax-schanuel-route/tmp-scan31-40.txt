@@ -1,0 +1,6 @@
+{'D': 32, 'p': 73, 'h': 12, 'T': 277, 'R': 8, 'width': 9, 'excess': 1, 'ranks': [7, 8, 8, 8, 8], 'kernels': [[23, 52, 71, 27, 14, 48, 50, 1]], 'root_multiplicities': [0], 'linear_factors': [[(22, 1), (54, 1)]]}
+{'D': 33, 'p': 73, 'h': 12, 'T': 294, 'R': 8, 'width': 9, 'excess': 1, 'ranks': [7, 8, 8, 8, 8], 'kernels': [[69, 28, 12, 48, 4, 3, 47, 1]], 'root_multiplicities': [0], 'linear_factors': [[(9, 1), (30, 1), (59, 1)]]}
+{'D': 37, 'p': 59, 'h': 13, 'T': 367, 'R': 9, 'width': 10, 'excess': 1, 'ranks': [8, 9, 9, 9, 9], 'kernels': [[32, 8, 8, 35, 27, 15, 3, 0, 1]], 'root_multiplicities': [0], 'linear_factors': [[]]}
+{'D': 40, 'p': 73, 'h': 13, 'T': 428, 'R': 10, 'width': 12, 'excess': 2, 'ranks': [9, 9, 10, 10], 'kernels': [[54, 12, 15, 71, 50, 1, 24, 2, 53, 1]], 'root_multiplicities': [0], 'linear_factors': [[]]}
+{'finite_range': (31, 40), 'prime_cases': 569, 'max_excess': 2, 'exceptional_cases': 4}
+PASS (finite only): central primitive Pascal resonance scan

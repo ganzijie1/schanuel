@@ -1,0 +1,163 @@
+# The middle cross-Fitting quotient metric cannot retain its finite gain
+
+Status: NO-GO THEOREM for absorbing the two adjugate factors into an
+intrinsic adelic quotient/covolume metric while retaining the `4S` finite
+term; EXACT COUNTEREXAMPLE already in rank two; REFINED TARGET for any
+future middle cross-Fitting product-formula argument.
+
+## 1. Product-formula normalization
+
+Use the standard absolute values on `Q`:
+
+    |x|_infinity=the usual absolute value,
+    |x|_p=p^(-v_p(x)),
+    product_v |x|_v=1.                                 (1.1)
+
+Over a number field the same statements hold after inserting the usual
+local-degree weights.  These weights are essential: omitting them only
+moves the discrepancy between conjugate archimedean places.
+
+Let `r=2k`, let `K` be integral and generically invertible, and put
+
+    Q_mid(K)=det(K) I_k(K)^(-2).                        (1.2)
+
+At every finite DVR, with Smith exponents
+`a_1<=...<=a_r`, its valuation is
+
+    v(Q_mid(K))=A-2A_bottom=2S_(r,k)>=0.                (1.3)
+
+Thus `Q_mid(K)` is an integral ideal locally.  Its square has selected
+`p=7` valuation `4S_(r,k)`.
+
+For the cross-adjugate
+
+    C=-adj(K) D adj(K),                                 (1.4)
+
+and aligned bottom-half row and column planes, Note 989 proves
+
+    b(C)=u_K b(D),
+    v_7(u_K)=4S_(r,k),                                  (1.5)
+
+where `b(M)=det(M[I,J])^2/det(M)`.  Intrinsically, `u_K` is a local
+coordinate of `Q_mid(K)^tensor 2`.
+
+## 2. The metric trilemma
+
+There are only three possible readings of (1.5).
+
+### Raw metric
+
+Keep the ordinary absolute values of `b(C)`.  Then the selected finite
+valuation really is `4S`.  But the product formula also keeps the
+archimedean and other-place height of `u_K`.  If the other finite
+valuations are nonnegative, then
+
+    log |u_K|_infinity
+       =sum_p v_p(u_K)log p
+       >=4S_(r,k)log 7.                                (2.1)
+
+Hence the complex bound is not merely the MacMahon term for `b(D)`; it
+contains the full Katz term as well.
+
+### Genuine quotient/covolume metric
+
+Normalize by the `Q_mid(K)^2` coordinate at every place:
+
+    b_norm(C)_v=b(C)_v/u_(K,v)=b(D)_v.                 (2.2)
+
+This is the intrinsic adelic quotient metric.  It removes the adjugate
+height at infinity, but it also removes its finite valuation:
+
+    v_7(b_norm(C))=v_7(b(D)).                           (2.3)
+
+At a primitive endpoint the right side is zero, not `4S`.
+
+### Hybrid metric
+
+Divide by `u_K` at infinity but not at `7`.  This produces the desired
+local ledger syntactically, but the metric now has nonzero adelic degree
+
+    deg_hat(hybrid)-deg_hat(raw)
+      =4S_(r,k)log 7 + contributions from other primes. (2.4)
+
+The term in (2.4) is exactly the proposed finite surplus.  Applying the
+product formula as if this metrized line had degree zero double-counts it.
+An `o(r^2)` transition cannot repair (2.4), since for the complete Katz
+ordering it is
+
+    4S_(r,k)log 7
+      =(7/12)log(7) r^2+O(r log r).                    (2.5)
+
+This proves that the proposed absorption is impossible under a correctly
+normalized adelic metric.
+
+## 3. Rank-two counterexample
+
+The obstruction does not depend on difficult component geometry.  Take
+
+    r=2, k=1, K=diag(1,7^a), D=I_2, I=J={1}.           (3.1)
+
+Then
+
+    adj(K)=diag(7^a,1),
+    C=adj(K)^2=diag(7^(2a),1),
+    Q_mid(K)=7^a Z,
+    b(C)=7^(2a), b(D)=1.                               (3.2)
+
+Here `4S=2a`.  The raw coordinate has finite valuation `2a` and
+archimedean logarithm `2a log 7`.  Dividing by `Q_mid(K)^2` at both
+places gives the unit `1` at both places.  Dividing only at infinity
+leaves a metric defect `2a log 7`.  Therefore no choice of intrinsic
+quotient/covolume terminology can realize simultaneously
+
+    finite v_7=4S,       archimedean adjugate cost=0,
+    adelic degree=o(r^2).                              (3.3)
+
+The same diagonal example in every even rank gives (1.5) exactly, so this
+is not a low-rank accident.
+
+## 4. Consequence for the MacMahon window
+
+Let the complex Pade factor satisfy
+
+    log |b(D)|_infinity=c_P r^2+O(r log r),
+    c_P=(9/4)log 3-3log 2.                             (4.1)
+
+The raw cross-adjugate then has the lower-bound contribution
+
+    log |b(C)|_infinity
+      >=4S log 7 + log |b(D)|_infinity                 (4.2)
+
+in the integral one-prime model.  If one uses the normalized quotient
+metric so that (4.1) is the only complex main term, the selected finite
+term from `Q_mid(K)^2` is zero by (2.3).  The formal window
+
+    (7/12)log 7-c_P                                    (4.3)
+
+therefore cannot be obtained from `Q_mid(K)^2` by a metric choice.
+
+This does not rule out every middle-compound argument.  It rules out
+counting the same `Q_mid(K)^2` once as finite divisibility while quotienting
+it away only where its product-formula compensation appears.  A valid
+replacement needs a global section with additional horizontal/circuit
+vanishing not generated by `K` itself, or a comparison theorem whose
+finite gain remains after normalization by `Q_mid(K)^2`.  Equivalently,
+one must prove a positive valuation of the normalized class `b(D)`, not
+reuse the vertical valuation of the metric line.
+
+## 5. Precise correction to the remaining target
+
+The MIDDLE CROSS-FITTING METRIC THEOREM requested in Note 989 is false if
+it requires all three of:
+
+1. finite `v_7=4S` coming from `Q_mid(K)^2`;
+2. archimedean main term only `c_P r^2` after quotienting the adjugates;
+3. all metric degrees and other-place terms `o(r^2)`.
+
+A consistent theorem may choose either (1) or (2), but not both, unless a
+new normalized cross-class supplies an independent `4S+o(r^2)` zero.
+
+The checker `tools/check_middle_cross_fitting_metric_no_go.py` verifies
+the general diagonal identity, the rank-two counterexample, standard
+product-formula normalization, and the quadratic constant mismatch.
+

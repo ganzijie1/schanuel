@@ -1,0 +1,234 @@
+# Note 1809. Arithmetic-Gevrey mixing does not yet specialize exponential and logarithm
+
+## 1. Question and verdict
+
+This note audits whether the arithmetic-Gevrey framework of
+Fischler--Rivoal, together with the latest 2025--26 work on E- and
+G-functions, supplies a mixed Beukers theorem strong enough to prove
+
+\[
+                         e=e^1\quad\hbox{and}\quad\log2              \tag{1.1}
+\]
+
+algebraically independent.  The answer, as of 2026-12-05, is **no**.
+
+There are now genuine theorems mixing the rings of E-, G-, and divergent
+arithmetic-Gevrey values, and genuine (p)-adic algebraic-independence
+theorems mixing classes of E- and G-functions.  Neither is a complex
+specialization theorem for polynomial relations between an E-value and a
+G-value.  In the Fischler--Rivoal paper the closest mixed Beukers analogue
+is explicitly conditional and only linear.  The paper explicitly says
+why its method does not give the transcendence degree of a field generated
+by mixed values.
+
+## 2. What Fischler--Rivoal prove unconditionally
+
+Write \(\mathbf E\) for values of E-functions at algebraic points,
+\(\mathbf G\) for analytically continued G-values at algebraic points, and
+\(\mathbf D\) for 1-summed values of arithmetic Gevrey series of order
+(+1).  Theorem 1 of Fischler--Rivoal (arXiv PDF pp. 2 and 9; journal
+pp. 37 and 44) proves unconditionally that every element of
+\(\mathbf G\) is a polynomial over \(\overline{\mathbf Q}\) in elements
+of \(\mathbf E\) and \(\mathbf D\).  It also identifies \(\mathbf G\)
+with convergent integrals of E-functions and with finite directional
+limits at infinity of E-functions.
+
+This is a ring-generation theorem, not a theorem preserving algebraic
+relations under specialization.  In particular, it does not say that a
+given G-value is itself an E-value or a D-value, and it does not compute
+the transcendence degree of the E- and D-values appearing in a
+decomposition.
+
+The paper's explicit logarithmic identity is Eq. (3.2), on arXiv PDF p. 8
+(journal p. 43): in a large sector,
+
+\[
+ \log2=F(z)+e^{-z}f_{1;0}(1/z)+e^{-2z}f_{2;0}(1/z),                 \tag{2.1}
+\]
+
+where (F) is an E-function and (f_1,f_2) are arithmetic-Gevrey
+series of order (+1), interpreted by 1-summation.  At a positive
+algebraic (z), (2.1) expresses (log2) as a polynomial in E- and
+D-values.  But a relation (P(e,\log2)=0), after substituting (2.1),
+becomes a polynomial relation involving (e), several E/D-values, and
+products such as (e^{-1}f_{1;0}(1)).  Theorem 1 supplies no independence
+statement for that tuple.
+
+The warning immediately following Eq. (3.2), arXiv PDF pp. 8--9
+(journal pp. 43--44), is structural: the displayed functions can be
+linearly dependent over \(\mathbf C\) without any visible linear
+dependence over \(\overline{\mathbf Q}\), so they need not lie in a
+Picard--Vessiot extension over the arithmetic base.  Thus (2.1) does not
+put (e^z) and (log(1+z)) into an ordinary Siegel--Shidlovsky system.
+
+## 3. The three conjectures and exactly what they would give
+
+The conjectural content of the paper is separated as follows.
+
+* **Conjecture 1**, arXiv PDF p. 3 (journal p. 38), is the ring-intersection
+  statement
+  \[
+                              \mathbf E\cap\mathbf D
+                              =\overline{\mathbf Q}.                 \tag{3.1}
+  \]
+  Even if true, (3.1) does not forbid a nontrivial polynomial relation
+  between one E-value and a polynomial in several E- and D-values.
+
+* **Conjecture 2**, arXiv PDF pp. 3--4 (journal pp. 38--39), is the
+  order-(+1) analogue of André--Beukers zero division: if an
+  arithmetic-Gevrey series (f), 1-summed in an allowed direction,
+  satisfies (f_\theta(1)=0), then (f(z)/(z-1)) is again an
+  arithmetic-Gevrey series of order (+1).  Conditional Theorem 3 on
+  arXiv PDF p. 4 gives the corresponding Beukers lifting and equality of
+  transcendence degrees for a vector consisting **only** of these
+  order-(+1) series.  It is not an E/D mixed theorem.
+
+* **Conjecture 3**, arXiv PDF p. 6 (journal p. 41), makes the same
+  zero-division assertion for a mixed formal function
+  \(\Psi(z)=F(z)+f(1/z)\), with (F) an E-function and (f) of order
+  (+1).  Proposition 2 shows conditionally that a vanishing mixed value
+  splits into algebraic E- and D-parts.  Conjecture 3 implies both
+  Conjectures 1 and 2.
+
+The mixed analogue actually deduced from Conjecture 3 is **Theorem 4**,
+arXiv PDF pp. 6--7 (journal pp. 41--42).  It lifts linear relations and
+equates the \(\overline{\mathbf Q}\)-rank of mixed values with the
+\(\overline{\mathbf Q}(z)\)-rank of the mixed functions.  It does not
+lift arbitrary homogeneous polynomial relations.
+
+The decisive sentence follows Theorem 4 on arXiv PDF p. 7 (journal
+p. 42): a product of mixed functions is not in general mixed; therefore
+the polynomial end of Beukers' proof does not adapt, and this route does
+not yield a result on the transcendence degree of the field generated by
+mixed-function values.  Consequently, **even Conjecture 3 by itself is
+not enough to deduce the algebraic independence of (e) and (log2)**.
+A further multiplicatively closed mixed specialization theorem would be
+needed.  Fischler--Rivoal mention on arXiv PDF p. 5 that one could use a
+much more complicated polynomial generalization of Conjecture 2, but they
+do not formulate or prove a named theorem with hypotheses that can be
+checked for (1.1).
+
+## 4. Why the literal functions (e^z,\log(1+z)) do not form a solved case
+
+The functions (e^z) and (log(1+z)) satisfy a common rational
+differential system after adjoining (1), and they are algebraically
+independent over \(\mathbf C(z)\).  For example, along the positive real
+axis, a polynomial relation written as a finite sum of powers of (e^z)
+would have a dominant exponential term whose coefficient has only
+algebraic--logarithmic growth.
+
+This functional fact does not specialize at (z=1).  The obstruction is
+not the differential system but the arithmetic class:
+
+* (e^z) is an E-function;
+* (log(1+z)=\sum_{n\ge1}(-1)^{n+1}z^n/n) is a G-function of order
+  zero, not a mixed function (F(z)+f(1/z)) in Definition 1 of
+  Fischler--Rivoal;
+* the replacement (2.1) represents the **value** (log2) by E/D
+  products but leaves the multiplicative-closure obstruction of Section 3.
+
+Thus neither Theorem 3 nor conditional Theorem 4 has a specialization
+whose inputs are simply (e^z,log(1+z)) and whose output is (1.1).
+
+## 5. The 2026 (p)-adic E/G theorems are function-field results
+
+Vargas-Montoya's Parts I and II were both revised on 2026-11-16.  They
+give genuine algebraic-independence criteria for E- and G-**functions**
+over (p)-adic fields of analytic elements.
+
+Part I, Definition 2.2 and Theorems 2.3--2.4 (PDF pp. 6--7), defines
+\(\mathcal{MF}(K)\) using three strong conditions: normalization in
+(1+zK[[z]]), a differential operator having maximal order multiplicity
+(MOM) at zero, and a strong Frobenius structure.  Theorem 2.3 reduces
+algebraic dependence over the analytic-elements field to a multiplicative
+relation modulo that field.  Part II makes the criterion effective;
+Theorems 2.8--2.9 and Corollary 6.10 prove several mixed E/G functional
+independence statements.
+
+These results do not contain the desired pair:
+
+1. The E-function admitted as the basic exponential example is Dwork's
+   scaled (\exp(\pi_p z)\), not ordinary (\exp z\); see Part I PDF
+   pp. 9--10.  Ordinary (\exp z\) has (p)-adic radius
+   (p^{-1/(p-1)}<1) and coefficients (1/n!) are not integral, whereas
+   Theorem 3.1(i) forces members of \(\mathcal{MF}(K)\) into
+   (1+z\mathcal O_K[[z]]).  Part II, p. 2, also notes that
+   \(\exp(\pi_pz)\) is algebraic over its analytic-elements base because
+   its (p)-th power belongs to that base.
+
+2. The normalized logarithm (1+\log(1+z)) is not MOM at zero.  Its
+   minimal homogeneous operator in \(\delta=z\,d/dz\) is
+   \[
+             \delta^2-{1\over1+z}\delta,                             \tag{5.1}
+   \]
+   whose \(\delta\)-coefficient has value (-1), not (0), at the
+   origin.  This violates Part I's MOM definition on PDF p. 6.  Equivalently,
+   the minimal equation has two independent analytic solutions (1) and
+   (log(1+z)), whereas the MOM argument used in Part I gives a
+   one-dimensional space of power-series solutions.
+
+3. Most importantly, Parts I--II prove algebraic independence over a
+   (p)-adic **function field**.  They contain no theorem specializing
+   such independence to complex values at (z=1).  A (p)-adic
+   functional identity or nonidentity cannot by itself rule out a
+   polynomial relation between the complex numbers (e) and (log2).
+
+Hence the titles “algebraic independence of E- and G-functions” must not
+be read as “algebraic independence of arbitrary complex E- and G-values.”
+
+## 6. Other 2026 papers do not close the gap
+
+Fischler--Rivoal's arXiv:2604.20332 proves an interpolation/singularity
+statement for E-functions: an E-value can be represented at (1) by an
+E-function whose minimal differential equation is regular there.  It
+does not turn a G-value such as (log2) into an E-value or give a mixed
+specialization theorem.
+
+Adamczewski--Faverjon's arXiv:2611.02907 recovers Siegel--Shidlovsky,
+Beukers lifting, and algebraic-independence measures for algebraically
+independent E-values.  Its scope remains E-functions; the abstract even
+emphasizes that its proof of André's theorem avoids recourse to
+G-functions.  It therefore does not apply to the logarithmic member of
+(1.1).
+
+No later relevant arXiv theorem found through 2026-12-05 supplies the
+missing complex, polynomial, mixed E/G specialization.
+
+## 7. Proof-status ledger
+
+| statement | status | enough for (e,\log2)? |
+|---|---|---|
+| (\mathbf G\subset\overline{\mathbf Q}[\mathbf E,\mathbf D]), FR Theorem 1 | proved | no; ring generation only |
+| explicit Eq. (3.2) for (log2) | proved | no; introduces E/D products |
+| (\mathbf E\cap\mathbf D=\overline{\mathbf Q}), FR Conjecture 1 | conjectural | no; intersection is weaker than joint independence |
+| order-(+1) zero division, FR Conjecture 2 | conjectural | no mixed E/D conclusion |
+| pure D Beukers analogue, FR Theorem 3 | conditional on Conjecture 2 | no |
+| mixed zero division, FR Conjecture 3 | conjectural | no polynomial closure |
+| mixed rank lifting, FR Theorem 4 | conditional on Conjecture 3 | linear only |
+| mixed transcendence-degree lifting | not supplied; product obstruction explicit | would be relevant, but is missing |
+| Vargas-Montoya Parts I--II | proved (p)-adic function-field criteria | no complex special-value theorem |
+| 2026 E-function papers | proved within E-class | no G-value input |
+
+The remaining bridge is therefore precise: one needs a complex
+specialization theorem for polynomial relations in a multiplicatively
+closed class containing both E-functions and the G-function logarithm,
+or an equivalent theorem directly controlling E/D products in (2.1).
+That bridge is neither one of the proved 2024/2026 theorems nor a
+consequence of Fischler--Rivoal Conjecture 3 as currently formulated.
+
+## 8. Primary sources
+
+* S. Fischler and T. Rivoal,
+  [*Relations between values of arithmetic Gevrey series, and applications to values of the Gamma function*](https://arxiv.org/abs/2301.13518),
+  *J. Number Theory* **261** (2024), 36--54.
+* D. Vargas-Montoya,
+  [*On the Algebraic Independence of E- and G-Functions, I: A p-adic Criterion*](https://arxiv.org/abs/2502.00768),
+  v3, 2026-11-16.
+* D. Vargas-Montoya,
+  [*On the Algebraic Independence of E- and G-Functions, II: An Effective Version*](https://arxiv.org/abs/2507.20429),
+  v2, 2026-11-16.
+* S. Fischler and T. Rivoal,
+  [*On the singularities of differential equations satisfied by E-functions*](https://arxiv.org/abs/2604.20332), 2026.
+* B. Adamczewski and C. Faverjon,
+  [*The Siegel--Shidlovskii Method Revisited*](https://arxiv.org/abs/2611.02907), 2026.
+
